@@ -1,0 +1,47 @@
+#usda 1.0
+
+over "World"
+{
+    over "TaskArea"
+    {
+        over "Stations"
+        {
+            over "AClass"
+            {
+                over "BiosafetyCabinet"
+                {
+                    over "Joints"
+                    {
+                        over "sash"
+                        {
+                            custom float drive:linear:physics:damping = 80
+                            custom float drive:linear:physics:maxForce = 300
+                            custom float drive:linear:physics:stiffness = 2000
+                        }
+                    }
+                }
+            }
+
+            over "ThermalCycler"
+            {
+                over "joints"
+                {
+                    over "lid"
+                    {
+                        custom float drive:angular:physics:damping = 20
+                        custom float drive:angular:physics:maxForce = 400
+                        custom float drive:angular:physics:stiffness = 200
+                    }
+
+                    over "lid_lever"
+                    {
+                        custom float drive:angular:physics:damping = 6
+                        custom float drive:angular:physics:maxForce = 80
+                        custom float drive:angular:physics:stiffness = 60
+                    }
+                }
+            }
+        }
+    }
+}
+

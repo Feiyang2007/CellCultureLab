@@ -1,0 +1,444 @@
+<!doctype html><html lang="zh"><head><meta charset="utf-8"><title>细胞培养仿真环境 · 阶段汇报</title><style>
+body{font-family:"Microsoft YaHei","Segoe UI",sans-serif;max-width:920px;margin:2em auto;
+     padding:0 1.2em;line-height:1.75;color:#1c1c1c}
+h1{border-bottom:3px solid #2b6cb0;padding-bottom:.3em}
+h2{border-left:5px solid #2b6cb0;padding-left:.5em;margin-top:2em}
+table{border-collapse:collapse;width:100%;margin:1em 0}
+th,td{border:1px solid #c8c8c8;padding:.45em .6em;font-size:.95em}
+th{background:#eef3fa}
+img{max-width:100%;height:auto;display:block;margin:.8em auto;border:1px solid #ddd}
+video{width:100%;max-width:760px;display:block;margin:1em auto;border:1px solid #ccc;background:#000}
+code,pre{font-family:Consolas,monospace;background:#f5f5f5;border-radius:4px}
+pre{padding:.8em;overflow-x:auto}
+figcaption,.cap{text-align:center;color:#555;font-size:.9em}
+</style></head><body><h1 id="细胞培养仿真环境--阶段汇报2026-12-01">细胞培养仿真环境 ·
+阶段汇报（2026-12-01）</h1>
+<p>这一份只写我做了什么、做出来的东西在哪、用什么数字验收。</p>
+<hr />
+<h2 id="1-做了哪些东西">1. 做了哪些东西</h2>
+<table>
+<thead>
+<tr class="header">
+<th>产出</th>
+<th>位置</th>
+<th>验收数字</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>细胞培养实验场景（可交互，非摆件）</td>
+<td><code>assets/scenes/biolab_main_v09.usda</code>（+ 台式机
+<code>v10</code>）</td>
+<td>222 刚体 / 388 槽位 / 13 组槽位 / 6 台仪器 / 488 条语义标签</td>
+</tr>
+<tr class="even">
+<td>40 道题的任务套件生成器</td>
+<td><code>scripts/task_defs.py</code> →
+<code>outputs/task_suite/tasks_v01.4_seed0.json</code></td>
+<td>四组各 10 题，全部 by-suite 落盘</td>
+</tr>
+<tr class="odd">
+<td>成功判定器</td>
+<td><code>scripts/eval_task_goal.py</code></td>
+<td>40/40 well-formed；reachable / unsolved 双向体检跑通</td>
+</tr>
+<tr class="even">
+<td>批量取数（含图像）</td>
+<td>台式机 <code>C:\CellCultureLab\outputs\demo_data\</code></td>
+<td><strong>77 条 LIBERO 式 hdf5</strong>（seed0 26 / seed1 25 / seed2
+26），另 27 条按规格剔除</td>
+</tr>
+<tr class="odd">
+<td>机械臂样本</td>
+<td>台式机 <code>outputs/demo_robot_grasp/</code></td>
+<td>12 条带 12 关节位置 + 末端位姿 + 关节/末端动作列</td>
+</tr>
+<tr class="even">
+<td>闭环回放评测</td>
+<td><code>--mode policy --policy replay/noop</code>（台式机）</td>
+<td>spatial_02：replay 判成功、noop 判失败</td>
+</tr>
+<tr class="odd">
+<td>GUI 评审入口</td>
+<td><code>scripts/open_scene.py</code>、<code>scripts/manual_robot_gui.py</code></td>
+<td>12-01 实测本机 4060 打得开 v09（41 s
+出画面、视口在渲染），一次只开一个 Isaac 实例</td>
+</tr>
+<tr class="even">
+<td>演示视频</td>
+<td><code>docs/汇报_20261201/videos/</code></td>
+<td>本机出片 3 条原生 1200x800（111 / 65 / 116
+帧），<code>qa_videos.py</code> 闸口 <strong>3/3 PASS</strong>，判据同步
+well-formed（见 §6）</td>
+</tr>
+</tbody>
+</table>
+<p><img src="figs/fig6_时间线.png"
+alt="推进节奏：2026-10 起资产与物理，11 上交互与判据，11 下旬起取数与评测" /></p>
+<hr />
+<h2 id="2-场景把工位搭起来并修到能跑">2.
+场景：把工位搭起来并修到能跑</h2>
+<p>搭的内容：生物安全柜（前窗 sash、滑落式）、CO2
+培养箱（箱门、气阀旋钮）、5430 离心机（机盖、转子）、Tiangen mini
+离心机、C1000
+移液器（机盖、压杆）、涡旋振荡器（开关）、计数仪（仓盖），加上管架 /
+冻存盒 / 枪头盒 / 液氮罐提筒 / 培养皿位 /
+实验台面，全部按实测坐标落位。</p>
+<p><img src="figs/fig1_场景俯视布局.png"
+alt="场景俯视，坐标来自运行期实测盘点" /></p>
+<p><img src="figs/shot_场景总览.png"
+alt="GUI 里打开 v09 的实拍画面" /></p>
+<p>我修掉的物理问题（每一条都是先复现、再定位、再验证）：</p>
+<ol type="1">
+<li><strong>整站被焊到世界原点</strong>：ART 工位的
+<code>physics:body0</code> 是空的，PhysX
+把它当"锚到世界"，一站上去整个工位飞掉。改法 = <code>body0=/World</code>
+且 <code>localPos0/localPos1</code>
+两侧都写值，四组对照实验定死机制。</li>
+<li><strong>接触容量溢出（W3）</strong>：按 aggregate pairs +
+<code>gpuCollisionStackSize=536870912</code> 两笔账配平，B 批运行期验收
+0 条 <code>Invalid PhysX transform</code>。</li>
+<li><strong>±inf 限位</strong>：USD 里直接写无穷大限位会一次性产生 1000
+条 PhysX 错误 + CUDA context 重建 + 进程直接死。改成有限值。</li>
+<li><strong>机械臂 bad joint</strong>：<code>robot_gripper_joint</code>
+是空 body1 上的固定关节，导致 12 自由度装配读 NaN。用 prim metadata
+<code>active=false</code> 关掉，出新场景 <code>v10</code>。</li>
+<li><strong>Renderer 抢占</strong>：RTX 报
+<code>Out of resource descriptors</code>，根因是渲染线程被物理饿死 47.8
+s，不是场景太大。判据脚本因此加了 <code>--no-render</code>。</li>
+</ol>
+<p>场景明确做不到的 10
+件事我也写成了机器可读的清单（<code>tasks_v01.4</code> 里的
+<code>blocked_capabilities</code>），并且按最新实测把"关节执行端"从"未解决"改成"已解决"：</p>
+<p><img src="figs/fig7_能力边界.png" alt="能力边界清单" /></p>
+<hr />
+<h2 id="3-交互驱动通道和搬运通道都量过">3.
+交互：驱动通道和搬运通道都量过</h2>
+<ul>
+<li><strong>关节驱动</strong>：运行期写 USD
+<code>drive:targetPosition</code>，7 根轴（5430 盖、mini 盖、mini
+转子、C1000 盖、C1000 压杆、培养箱门、安全柜 sash）<strong>7/7
+真的动了</strong>，角度读回值写进
+<code>outputs/task_suite/probe_*.json</code>。之前"读了不动"的根因是 PD
+重力静差，不是符号写反；把 kps 提到 3000/2500 之后 IK 收敛到 3–6
+mm。</li>
+<li><strong>搬运</strong>：做了 A/B/C/D 四组对照——只写 xform 跟 +25/80
+mm，打开 <code>physics:kinematicEnabled=True</code> 后跟 +105
+mm。取数脚本按后者实现"抬—平移—落"逐帧插值（<code>--transport 14 --lift 0.06</code>）。</li>
+<li><strong>相机</strong>：<code>Camera(prim_path=..., resolution=...)</code>，30/30
+帧出图，<code>(240,320,4)</code> uint8，约 4 fps。</li>
+<li><strong>脏数据拦截</strong>：<code>|coord|&gt;1e3 m</code>
+的甩飞轨迹不落盘。拦下来的两条（<code>Tip_B12</code>→台面 −5795
+m、<code>Tip_D07</code>→枪头盒 +37757
+m）经复核是<strong>枪头题的落点规格问题</strong>（tip→in_volume
+这一类不可解），不是搬运机制的问题，于是批量口径定为：跳过
+tip→in_volume、每进程 4–5 题。</li>
+</ul>
+<p>下面这张是从演示片里按时间抽的连续四帧（原生分辨率，未放大），管子在两架之间真的走过：</p>
+<p><img src="figs/shot_spatial_02.png"
+alt="搬运过程的原生分辨率抽帧" /></p>
+<hr />
+<h2 id="4-任务与判据40-题--只读-physx-的裁判">4. 任务与判据：40 题 +
+只读 PhysX 的裁判</h2>
+<p><code>task_defs.py</code>
+从场景清单里按正则匹配槽位/容器体积，生成四组各 10 题（spatial / object
+/ goal / long_horizon），每题带中文指令、初态、goal 谓词。</p>
+<p><code>eval_task_goal.py</code> 的判据<strong>只读 PhysX
+运行期刚体位姿</strong>，不信 USD 里写的 authored
+pose——这条是必须的：authored pose 在飞站样本里读到过 −5964 m（真值约
+8153 km 外的坐标），读 USD 就等于给脏数据盖章。</p>
+<p>双向体检：</p>
+<ul>
+<li><code>--mode reachable</code>：应该做成的题，判据必须判成功；</li>
+<li><code>--mode unsolved</code>：故意做成做不成的题，判据必须判失败（否则判据是摆设）。</li>
+</ul>
+<p>40 题结果 40/40 well-formed。</p>
+<p><img src="figs/fig2_任务套件构成.png" alt="任务套件构成" /></p>
+<hr />
+<h2 id="5-数据从场景到能喂给下游的样本">5.
+数据：从场景到能喂给下游的样本</h2>
+<p>管线：资产 → 盘点清单 → 任务规格 → 判据/取数 → hdf5 → 闭环评测。</p>
+<p><img src="figs/fig4_数据生成管线.png" alt="取数管线" /></p>
+<p>样本字段（LIBERO
+式）：<code>obs/agent_pos</code>、<code>actions</code>、<code>obs/image</code>，属性里带
+<code>language_instruction</code>、<code>task_name</code>、<code>success_verdict</code>、<code>sim_backend</code>、<code>oracle</code>
+说明（老师是解析解，不是策略）。</p>
+<p>规模进展与可用率：</p>
+<p><img src="figs/fig3_数据规模增长.png" alt="5 → 26 → 25 → 26" /></p>
+<p>机器人样本另外带
+<code>obs/joint_positions(12)</code>、<code>obs/joint_velocities</code>、<code>obs/eef_pos/quat</code>、<code>actions_joint(7)</code>、<code>actions_eef(7)</code>。当前夹取是
+kinematic 附着（不是真摩擦夹持），这一点在样本属性里写明了。</p>
+<hr />
+<h2 id="6-演示视频与现场演示">6. 演示视频与现场演示</h2>
+<p>出片通道是
+<code>eval_task_goal.py --video</code>：采集到的相机帧直接用 cv2 编成
+mp4，不经过 hdf5—— 本机没装
+h5py，而汇报要的是能放的片子，所以这条通道不能依赖
+hdf5（<code>--record</code> 那条仍然要，落台式机）。</p>
+<p>第一版片子（640x480、26/27/39
+帧）被打回，理由是"太低清、全是静态"。我把这两条各自查到根因，
+每条都有数字，不是主观感觉：</p>
+<ol type="1">
+<li><strong>糊</strong>：源就是 640x480，我又裁小窗用 Lanczos
+放大成"高清"，放大不产生信息。 现在改成渲染窗口
+<code>--rec-size 800x1200</code>，片子原生 1200x800，不做任何放大。</li>
+<li><strong>静止</strong>：三个独立原因叠在一起。
+<ul>
+<li>录制没开
+<code>--transport</code>，物体是瞬移的，帧与帧之间当然一样；</li>
+<li>作者相机离工位 1.4–1.6 m，画面宽 1.15 m/m（半幅比
+<code>apw/2/fl = 0.5774</code>）， 96 孔板在这个距离只占画面宽度的 7
+%（1200 px 里约 87 px）；特写把画面宽压到 0.44 m 后 它占 27 %（约 327
+px）。焦距是按"画面半幅"反算写进 <code>focalLength</code> 的（这台 build
+的相机内参 <strong>没有 <code>camera:</code> 前缀</strong>，按文档写
+<code>camera:focalLength</code>
+取到的是空属性，写了也不报错、就是不动）， 实测写 44.04 读回
+44.04；</li>
+<li>真正决定"看着动不动"的是<strong>每帧位移（px/帧）</strong>，不是总位移。<code>--transport 70</code>
+把 0.113 m 的 移动摊到 70 帧上，特写后每帧只走 1–3
+px，加上白管架放在白台面上，逐帧平均差只有 0.3； 改成
+<code>--transport 24</code> 后同样的位移每帧走 3–4 px，判据立刻从 FAIL
+变 PASS。
+跟拍（<code>--cam-follow</code>）会把物体自己的像面位移换成背景位移，物体在画面里近乎不动——
+96 孔板那题开跟拍就是这个现象，所以演示片子改成不跟拍；50 mL
+管那题开跟拍反而好， 因为它抬升 0.08
+m、物体在空中的那几帧本身就占画面大半。</li>
+</ul></li>
+</ol>
+<p>验收用
+<code>qa_videos.py</code>，不达标就不往报告里放。判据口径也换过一次：原先用"整幅逐帧平均灰度差"，
+这个口径在白管架放白台面上时会骗人（板子实测在画面里走了 226
+px，逐帧平均却只有 0.31）， 现在按人眼真正关心的两件事判：</p>
+<table>
+<thead>
+<tr class="header">
+<th>数字</th>
+<th>含义</th>
+<th>门槛</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>首末净变化</td>
+<td>首帧与末帧的整幅平均灰度差：这片子讲完一件事，前后画面必须不一样</td>
+<td>≥ 3.0</td>
+</tr>
+<tr class="even">
+<td>有变化的帧对占比</td>
+<td>逐帧差 ≥0.5 的帧对比例：防止"跳一下然后一动不动"蒙混过关</td>
+<td>≥ 25 %</td>
+</tr>
+<tr class="odd">
+<td>宽度</td>
+<td>原生宽度，低于这条线就是 upscale 出来的假高清</td>
+<td>≥ 960</td>
+</tr>
+</tbody>
+</table>
+<p>取景是先在 CPU 上算好再开机渲染的（<code>probe_free_cam.py</code> /
+特写投影核对），原因是本机一次只能开 一个 Isaac 实例、每次启动 70 s
+起，不能拿 GPU 试错。这一步顺带查出三个真问题：</p>
+<ul>
+<li><strong>计数仪根本不在任何作者相机的画面里</strong>：<code>cnt_lid</code>
+投到三台作者相机的像面横坐标分别是 −656 / −349 / +133
+px，全在框外。所以长程题原先用 <code>--cam global_pipette</code>
+是注定拍不到的， 而特写的"横移对准质心"会把相机一路推进仪器内部——第 50
+帧之后整幅就是一张白面板特写。 改法是在计数仪周围扫半球（半径 0.45–1.1 m
+× 仰角 12–70° × 方位每 15°），
+只保留<strong>不落在任何碰撞体世界盒内</strong>且目标点全部投影进框的机位。</li>
+<li><strong>包围盒体检不够，还要看取景中心对的是谁</strong>：第一次扫出来的机位
+(−0.314, 0.219, 1.264) 确实
+不在几何体里、仓盖也"在框内"，渲染出来却是一整块白色机身。原因是
+<code>--cam-aim cnt_lid</code> 拿的是 prim 原点 (−0.78, −0.10,
+<strong>0.872</strong>)，而仓盖本体在 z = 1.201——差 33
+cm，取景中心对到了机身， 盖子跑到画面外。于是加了
+<code>--cam-target</code>，直接给世界坐标，按仓盖碰撞盒中心 (−0.78,
+−0.13, 1.201) 取景。再叠加一条几何事实：计数仪外壳开口朝 −Y、仓盖绕 X 转
+−100° 后是 <strong>竖起来</strong>的（自由边到 (−0.78, −0.009,
+1.378)），机位必须在<strong>前上方</strong>， 最后取 (−0.78, −0.513,
+1.522)、仰角 40°、画面宽 0.58 m，仓盖在画面里跨 610
+px（占画面一半）。</li>
+<li><strong>相机是跨任务复用的同一个 render product</strong>，运行期改
+USD 变换后的第一帧拿到的还是上一题的取景
+（实测长程题首帧就是上一题的台面，首帧跳变 40.95 是后续中位差的 973
+倍）。出片时裁掉这一帧； hdf5 不裁，因为那里 <code>obs/image</code>
+必须和 <code>actions</code> 逐帧对齐，少一帧就是投毒。</li>
+</ul>
+<p>三条片子（本机 Isaac Sim 5.1，每题判据同步给
+<code>well-formed</code>）：</p>
+<table>
+<thead>
+<tr class="header">
+<th>片子</th>
+<th>题</th>
+<th>判据读数</th>
+<th>规格</th>
+<th>QA</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>50 mL 管换架</td>
+<td><code>spatial_02</code></td>
+<td><code>ok:true</code>，落位 (−1.4214, −1.6514, 0.9023)，dxy
+0.0/0.0，dz 0.02</td>
+<td>1200x800 / 111 帧 / 3.7 s</td>
+<td>净变化 29.24、变化帧对 65 % <strong>PASS</strong></td>
+</tr>
+<tr class="even">
+<td>96 孔板取放</td>
+<td><code>object_02</code></td>
+<td><code>ok:true</code>，落位 (−1.5793, −0.6772, 0.8818)，dxy
+0.0/0.0，dz −0.002</td>
+<td>1200x800 / 65 帧 / 2.2 s</td>
+<td>净变化 6.12、变化帧对 38 % <strong>PASS</strong></td>
+</tr>
+<tr class="odd">
+<td>开盖取管</td>
+<td><code>long_horizon_00</code></td>
+<td>三步 <code>all_steps_ok:true</code>（仓盖开→1.5 mL
+管进样品托→关盖），首步实测角 −5.76°</td>
+<td>1200x800 / 116 帧 / 3.9 s</td>
+<td>净变化 10.47、变化帧对 47 % <strong>PASS</strong></td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><video controls preload="metadata" src="videos/demo_spatial_02_50mL管换架.mp4"></video><div class="cap">▶ 播放：50 mL 离心管
+A 架 → B 架落槽</div></li>
+<li><video controls preload="metadata" src="videos/demo_object_02_96孔板取放.mp4"></video><div class="cap">▶ 播放：96 孔板
+抬起—平移—放到台面</div></li>
+<li><video controls preload="metadata" src="videos/demo_long_horizon_00_开盖取管.mp4"></video><div class="cap">▶
+播放：计数仪仓盖打开 → 取 1.5 mL 管 → 放入</div></li>
+</ul>
+<p><img src="figs/shot_spatial_02.png"
+alt="50 mL 管换架的原生分辨率抽帧" /></p>
+<p><img src="figs/shot_object_02.png"
+alt="96 孔板取放的原生分辨率抽帧" /></p>
+<p><img src="figs/shot_long_horizon_00.png"
+alt="开盖取管的原生分辨率抽帧" /></p>
+<p>链接指向本目录的相对路径，所以这份 docx 要和
+<code>videos/</code>、<code>figs/</code>
+一起拷走才点得开；现场演示直接双击 <code>videos/</code> 里那三个 mp4
+就行。</p>
+<p>现场演示（GUI Isaac Sim，本机一条命令，4060
+上只开一个实例）。今天实跑过一次： <code>open_scene.py</code> 41 s
+报"场景已打开"、视口开始渲染，但脚本里那个"等 120 帧再自动截图"的
+<code>--capture</code> 在 GUI 模式下 5 分钟没触发（GUI 帧率远低于
+headless），所以演示时要手动截屏， 别等它自己出图：</p>
+<pre><code>D:/IsaacSim5/env/Scripts/python.exe scripts/open_scene.py assets/scenes/biolab_main_v09.usda
+# 50 mL 管换架（报告里 PASS 那条就是用这条出的）
+D:/IsaacSim5/env/Scripts/python.exe scripts/eval_task_goal.py --mode reachable --suite v01.4 \
+  --seed 0 --ids spatial_02 --video docs/汇报_20261201/videos_hd --rec-size 800x1200 \
+  --rec-stride 1 --transport 70 --lift 0.08 --cam auto --cam-follow auto --cam-closeup 0.20
+# 96 孔板取放（不跟拍、每帧位移拉大到 3–4 px）
+D:/IsaacSim5/env/Scripts/python.exe scripts/eval_task_goal.py --mode reachable --suite v01.4 \
+  --seed 0 --ids object_02 --video docs/汇报_20261201/videos_hd --rec-size 800x1200 \
+  --rec-stride 1 --transport 24 --lift 0.06 --cam global_pipette \
+  --cam-aim WellPlate96 --cam-closeup 0.22
+# 计数仪开盖（机位与取景中心都用 CPU 侧算好的世界坐标，注意负数要写成 --opt=value 形式）
+D:/IsaacSim5/env/Scripts/python.exe scripts/eval_task_goal.py --mode reachable --suite v01.4 \
+  --seed 0 --ids long_horizon_00 --video docs/汇报_20261201/videos_hd --rec-size 800x1200 \
+  --rec-stride 1 --transport 40 --lift 0.06 --cam global_pipette --cam-aim cnt_lid \
+  --cam-lookat 0.29 --cam-pos=-0.78,-0.513,1.522 --cam-target=-0.78,-0.13,1.201</code></pre>
+<hr />
+<h2 id="7-并行取数本机实测不行">7. 并行取数：本机实测不行</h2>
+<table>
+<thead>
+<tr class="header">
+<th>进程</th>
+<th>结果</th>
+<th>墙钟</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>单进程基线</td>
+<td>rc=0，读数正常</td>
+<td>195 s</td>
+</tr>
+<tr class="even">
+<td>并发 #1</td>
+<td>崩（rc=127）</td>
+<td>41 s</td>
+</tr>
+<tr class="odd">
+<td>并发 #2</td>
+<td>崩（rc=139 段错误）</td>
+<td>46 s</td>
+</tr>
+<tr class="even">
+<td>并发 #3</td>
+<td>rc=0，但读数不可信（z=−2.15 m、−14.95 m）</td>
+<td>54 s</td>
+</tr>
+</tbody>
+</table>
+<p>结论：4060 Laptop 8 GB 一次只能有一个 Isaac 实例；"54 s 比 195 s
+快"是并发串台后的垃圾状态提前返回，不是加速。台式机（24
+GB）能不能并发还没做对照，要做的话判据看读数有效性，不看墙钟。</p>
+<hr />
+<h2 id="8-下一步按优先级">8. 下一步（按优先级）</h2>
+<ol type="1">
+<li>修题面规格缺陷。四类缺陷的根因已在 12-01
+离线定位完（<code>docs/题面规格缺陷定位_20261201.md</code>，214
+行，数字全部可在 CPU 侧用 pxr 复现，不需要 GPU）：
+<ul>
+<li><strong>管类物体根本没进物理</strong>：<code>Tube_R02_C04</code> 的
+<code>physics:rigidBodyEnabled=False</code>；50 mL 的
+<code>Tube_B03</code> 挂了 41 个碰撞几何但启用的 0 个。对照组
+<code>Cryovial_1</code>/<code>WellPlate96_1</code> 是 True，所以它们 dz
+读 −0.002，管类 dz 恒 <strong>+0.020</strong>＝搬运收尾留的
+<code>release_z</code>。原先怀疑的"碰撞体相对包围盒底偏 22
+mm"经实测<strong>否掉</strong>：管底＝刚体原点＝视觉包围盒底，差
+0.000000 m，22.3 mm 只是管高的一半。</li>
+<li><strong>期望高度系统性悬空 10–76 mm</strong>：凡走
+<code>task_defs.py:493</code>"几何半高"兜底的槽位全错——判据读刚体原点（盒底），而锚点本来就在承托面上，正确偏移是
+0。实测 <code>Slot_C02</code> +76.3 mm、转子孔 +51.0
+mm、<code>TraySlot</code> +28.3 mm、<code>Canister_*</code> +19.5
+mm；走"同组实测"档的都对得上（±4 mm）。</li>
+<li><strong><code>in_volume</code>
+的落点取容器包围盒中心</strong>，正好压在格栅井壁上：<code>TipBox24</code>
+枪头 37.0 mm 埋进实心壁、<code>WellPlate96</code> 嵌壁 17.2 mm →
+深穿透解算弹射（<code>long_horizon_08</code> 第二步 dxy 0.274/0.515 m
+即此）。且净孔径比对象还小（TipBox 井壁净宽 4.0 mm &lt; 枪头脚印 5.8×5.7
+mm），挪到井心也放不进去。</li>
+<li><strong>液氮罐没有内腔</strong>：<code>dewar_body_geom</code>
+是实心圆柱，唯一承托面是顶面 1.2117，<code>Canister_*</code>
+六个锚点是"站在罐顶"；<code>object_03/04</code> 题面又是裸
+<code>in_slot</code> 没有开盖前置步，而 6 个锚位里 4 个在盖盘下（转角要
+≥51° 才让开）。</li>
+<li><strong>离心机转子整件没碰撞</strong>（1 个碰撞体且 disabled）→ 30
+个转子孔下面是空的，管子只能落到外壳顶面 0.9969 的斜面上滑出。</li>
+</ul></li>
+<li>补关节链的回放，让长程题也能闭环评测。</li>
+<li>真物理夹持（抓取位姿预置 local 帧或强制关节重建）。</li>
+<li>域随机化 overlay（#18）。</li>
+<li>批量取数上量：目标每题 50 条量级（现在 77 条总量）。</li>
+<li>指令双语或统一英文。</li>
+<li>仓库补成克隆下来就能跑：已经查清断点在三处未跟踪文件——题面规格
+<code>tasks/celllab_suite_v01.yaml</code>（27
+KB）、<code>outputs/task_suite/</code> 的生成产物、以及
+<code>assets/props/celllab</code> 五个工位 usda（36
+KB）。最后这处最阴：v09 引用落空时 USD 只发 Warning，重盘少 50
+个槽位锚点，正则直接 0 命中。已写好
+<code>scripts/bootstrap_suite.sh</code>（缺件/重建/成功三条分支在本机
+CPU 侧实测过）。</li>
+</ol>
+<hr />
+<h2 id="附材料位置">附：材料位置</h2>
+<ul>
+<li>明细技术记录：<code>docs/任务套件判据与工位交互体检_20261123.md</code></li>
+<li>台式机接续用的交接说明：<code>docs/HANDOFF_20261201.md</code></li>
+<li>图片：<code>figs/</code>（fig1 布局、fig2 任务构成、fig3 规模、fig4
+管线、fig5 基线规模对照、fig6 时间线、fig7 能力边界；shot_*
+是仿真内实测渲染帧，含 GUI 总览一张）</li>
+<li>出片与验收：<code>qa_videos.py</code>（原生分辨率抽帧拼图 +
+首末净变化/变化帧对占比闸口）</li>
+<li>取景核对（纯 CPU，不占
+GPU，开机前先把机位算对）：<code>probe_free_cam.py</code>、<code>probe_closeup_real.py</code>、<code>../scripts/snap_cameras.py</code></li>
+<li>视频：<code>videos/</code> 三条 mp4</li>
+<li>两个版本：<code>汇报.docx</code>（图文版，视频是链接）、<code>汇报.html</code>（视频内嵌可直接播）</li>
+<li>生成脚本：<code>scripts/make_report_figs.py</code>、<code>build_docx.py</code>、<code>build_html.py</code></li>
+</ul>
+</body></html>

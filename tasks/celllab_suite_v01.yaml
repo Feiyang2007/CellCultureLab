@@ -1,0 +1,580 @@
+# 细胞培养场景任务套件 v01
+#
+# 口径对齐两篇基线：Spatial Forcing (arXiv 2510.12276) 与 ROCKET (arXiv 2602.17951)。
+# 两者都在 LIBERO 的四分法上评（Spatial / Object / Goal / Long-Horizon，每套 10 题），
+# RoboTwin 另加 easy/hard 两档（hard = 域随机化）。本文件就是这个结构在
+# 细胞培养场景上的对应物。
+#
+# 分工：
+#   - 这里只写**类名 / 槽位组名 / 关节名**，几何一律由
+#     outputs/task_suite/scene_inventory_biolab_main_v07.json 提供。
+#     写死坐标会随场景改版腐烂。
+#   - scripts/task_defs.py 把下面的模板展开成具体任务实例。
+#   - scripts/eval_task_goal.py 判成败，位姿只问 PhysX，不读 USD 变换。
+#
+# 铁律：一条任务的成败判据必须是**现在这台场景真能测出来**的量。
+# 测不出来的（液体、拧盖力矩、镜下判读）不写成任务，写进末尾 blocked 清单。
+#
+# v01.1（2026-11-23）：base_scene 由 v07 提到 v09 —— A 类五台工位（生物安全柜、
+#   CO2 培养箱、自动计数仪、25 位冻存盒、液氮罐）建好了，师兄说的"只能完成中间
+#   一部分操作"里缺的那半条流程（超净台内操作 / 进培养箱 / 计数 / 冷链存取）
+#   第一次有了能落的地方。
+#   代价两条：①落点空位搜索要在多出来的 30 个碰撞体里重跑，
+#   unsolved 下界 + reachable 上界两趟 eval 的数必须重新出；
+#   ②新写的 7 条关节里有 4 条是平移的，判据的 joint_linear 那一支还没实现
+#   （eval_task_goal.py:340 not_implemented），先照实写，别当成已支持。
+# v01.2（2026-11-23）：工位**补货**（compose_v09 的 STOCK）—— 冻存盒 6 支管、
+#   安全柜 2 个皿 + 1 块 96 孔板。没有它们，"从 25 位冻存盒取一支""板开局在
+#   安全柜里"这类初始状态只是指令里的话，场景里那一格是空的。
+#   副本只带 translate，网格/物理仍从 assets/objects/*.usda 引用（一处真相）。
+# v01.3（2026-11-23）：关节目标带上**世界系轴** axis（清单 axis_world，由
+#   survey 按 body0 世界旋转 ∘ physics:localRot0 ∘ physics:axis 换算）。
+#   本场景 13 条 v07 关节里 12 条的世界轴和 axis 字母不是同一根
+#   （VortexGenie2 摆 90°，switch 写 X 实绕世界 −Y），照字母投影只剩大小、符号作废；
+#   A 类那 7 条因为 localRot0 是单位四元数才恰好一致。
+#   同时 eval 的 joint_linear 补齐（按带符号行程判）、长程链终步不再吃 latch。
+# v01.5（2026-12-01）：题面规格缺陷修复（docs/题面规格缺陷定位_20261201.md 同批）——
+#   1) in_volume 落点不再取包围盒中心（96 孔板的中心正好压着一口井的壁，
+#      冻存管实测嵌入 17.2 mm 被顶飞），改为在碰撞体净空网格上扫"脚印放得下"
+#      的格心；塞不进去的组合（枪头→24 位盒、管→96 孔板）直接不出题。
+#   2) 槽位安放高度第三档"他组借用"换成"承托面实测"：锚点正下方最高承托面
+#      取自离线碰撞体盘点（colliders_v09_world.json），不再赌别组锚点同义；
+#      连承托面都扫不到时兜底 0.0，z 容差放到 50 mm 并标注。
+#   3) requires_joint_open 真实现：独立取放自动展开成 [开盖, 放入] 序列
+#      （"往关着盖的液氮罐里放管"这类开局即不可能的任务就此消失）；
+#      链式步骤仍由模板里的 precondition_joint 显式写。
+#   同时登记 colliders_world 缓存路径；场景层不变（仍是 biolab_main_v09）。
+version: v01.5
+base_scene: assets/scenes/biolab_main_v09.usda
+inventory: outputs/task_suite/scene_inventory_biolab_main_v09.json
+colliders_world: outputs/task_suite/colliders_v09_world.json
+up_axis: Z
+meters_per_unit: 1
+worktop_z: 0.873          # 台面高度，实测多数刚体的支撑面
+
+# ---------------------------------------------------------------------------
+# 可抓取对象
+#   prim_pattern : 在 inventory 的 rigid_bodies[].path 上做正则匹配
+#   home_slots   : 该类的初始存放槽位组（inventory 的 slot_anchors[].group）
+#   grasp_z      : 夹持点相对该刚体原点的 Z 偏移（米）
+#   stand_h      : 立正后底部到 worktop 的高度，用于判"有没有放稳在台面上"
+# ---------------------------------------------------------------------------
+objects:
+  tube_50ml:
+    cn: 50 mL 离心管
+    prim_pattern: "^/World/TaskArea/Objects/Tubes/RackPoolLarge/Tube_[A-Z][0-9]{2}/TubeWithCap/Tube/Tube$"
+    home_slots: "^/World/TaskArea/Fixtures/TubeRack(/_B)?/SlotAnchorsLarge/Slot_"
+    size: [0.0291, 0.0291, 0.1146]
+    grasp_z: 0.045
+    stand_h: 0.1146
+    note: 管盖是**独立自由刚体**（.../TubeWithCap/Cap/Cap），没有关节连着管身。
+      所以拿管的时候盖子会留在原地，"拧盖"在本场景里物理上不成立。
+
+  tube_1p5ml:
+    cn: 1.5 mL 微量离心管
+    prim_pattern: "^/World/TaskArea/Objects/CentrifugeTubes/RackPool/Tube_R[0-9]{2}_C[0-9]{2}$"
+    home_slots: "^/World/TaskArea/Fixtures/CentrifugeTubeRack/CentrifugeTubeRack60/Frames/TubeSlots/Slot_"
+    size: [0.0124, 0.0124, 0.0446]
+    grasp_z: 0.020
+    stand_h: 0.0446
+
+  tip_200ul:
+    cn: 200 µL 枪头
+    prim_pattern: "^/World/TaskArea/Objects/Tips/RackPool/Tip_[A-H][0-9]{2}$"
+    home_slots: "^/World/TaskArea/Fixtures/TipRack200uL/(Slots|SlotAnchors)/"
+    size: [0.0058, 0.0057, 0.0500]
+    grasp_z: 0.030
+    stand_h: 0.050
+    # 锥形件、原点在粗端：出生姿态尖朝下，放到开放面/宽阔容器里站不住，
+    # 必倒。判据只能签终态（躺倒位）—— 签"立着"等于出一道物理不可能的题。
+    # 12-02 全量 reachable 实测 4 条枪头题全因此 BROKEN，倒向 4/4 全 −x
+    # （松手点 x 与落定点 x 直接比较，dxy 打印的是绝对值不可作方向依据）。
+    # lying_lift：躺倒后原点高出所在面（台面两轮回读 4.4–4.6 mm）。
+    rest_pose: lying
+    lying_lift: 0.0044
+
+  cryovial:
+    cn: 冻存管
+    # (_[0-9]+)? 是 compose_v09 铺进冻存盒的副本（STOCK 那张表）：
+    # 起点格里没有东西，"从 25 位冻存盒取一支"这条初始状态就推不出来。
+    prim_pattern: "^/World/TaskArea/Stations/Cryovial(_[0-9]+)?$"
+    size: [0.0108, 0.0108, 0.0349]
+    grasp_z: 0.015
+    stand_h: 0.0349
+
+  dish_100mm:
+    cn: 100 mm 培养皿
+    prim_pattern: "^/World/TaskArea/Stations/Dish100(_[0-9]+)?$"
+    size: [0.0890, 0.0889, 0.0200]
+    grasp_z: 0.004
+    stand_h: 0.0200
+
+  wellplate_96:
+    cn: 96 孔板
+    # _1 是 compose STOCK 补进安全柜 WorkSlots_02 的第二块板：全场原本只有一块，
+    # object/wellplate_96 和别的任务抢同一个实例 → "1 可用实例已用尽"。
+    prim_pattern: "^/World/TaskArea/Stations/WellPlate96(_[0-9]+)?$"
+    size: [0.1200, 0.0800, 0.0202]
+    grasp_z: 0.006
+    stand_h: 0.0202
+
+  media_reservoir:
+    cn: 试剂槽
+    prim_pattern: "^/World/TaskArea/CultureMedia/Reservoir$"
+    size: [0.0600, 0.0400, 0.0230]
+    grasp_z: 0.008
+    stand_h: 0.0230
+
+  tipbox_24:
+    cn: 24 位枪头盒
+    prim_pattern: "^/World/TaskArea/Stations/TipBox24$"
+    size: [0.0520, 0.0360, 0.0400]
+    grasp_z: 0.015
+    stand_h: 0.0400
+
+# ---------------------------------------------------------------------------
+# 容器 / 目标位
+#   两种：slot_group（一串离散槽位， Spatial 组随机化就在这个集合里抽）
+#         volume    （整只 prim 的包围盒当目标区）
+# ---------------------------------------------------------------------------
+receptacles:
+  tube_rack_a_large:
+    cn: A 号管架大管位
+    kind: slot_group
+    pattern: "^/World/TaskArea/Fixtures/TubeRack/SlotAnchorsLarge/Slot_[A-Z][0-9]{2}$"
+    accepts: [tube_50ml]
+  tube_rack_a_small:
+    cn: A 号管架小管位
+    kind: slot_group
+    pattern: "^/World/TaskArea/Fixtures/TubeRack/SlotAnchorsSmall/Slot_[A-Z][0-9]{2}$"
+    accepts: [tube_1p5ml]
+  tube_rack_b_large:
+    cn: B 号管架大管位
+    kind: slot_group
+    pattern: "^/World/TaskArea/Fixtures/TubeRack_B/SlotAnchorsLarge/Slot_[A-Z][0-9]{2}$"
+    accepts: [tube_50ml]
+  tube_rack_b_small:
+    cn: B 号管架小管位
+    kind: slot_group
+    pattern: "^/World/TaskArea/Fixtures/TubeRack_B/SlotAnchorsSmall/Slot_[A-Z][0-9]{2}$"
+    accepts: [tube_1p5ml]
+  centri_tube_rack_60:
+    cn: 60 位离心管架
+    kind: slot_group
+    pattern: "^/World/TaskArea/Fixtures/CentrifugeTubeRack/CentrifugeTubeRack60/Frames/TubeSlots/Slot_R[0-9]{2}_C[0-9]{2}$"
+    accepts: [tube_1p5ml]
+  tip_rack_96:
+    cn: 96 位枪头架
+    kind: slot_group
+    pattern: "^/World/TaskArea/Fixtures/TipRack200uL/SlotAnchors/Slot_[A-H][0-9]{2}$"
+    accepts: [tip_200ul]
+  rotor_5430:
+    cn: 5430 转子孔位
+    kind: slot_group
+    pattern: "^/World/TaskArea/Equipment/Centrifuge/Rotor/Frames/TubeSlots/Slot_[0-9]{2}$"
+    accepts: [tube_1p5ml]
+    requires_joint_open: centrifuge_lid
+    caveat: 几何上可判，但"管子真留在孔里"依赖 W4 单管插入的接触标定，尚未验收。
+      判据只写"落进孔位体积"，不写"离心过程中不掉出来"。
+  # ---- A 类新工位（v09）---------------------------------------------------
+  # 槽位高度都取自 v09 清单里的 slot_anchors，是作者态实测值：
+  # 下层搁板 z=1.0777、上层 z=1.2777（箱体基准 0.8717 + 层高 0.20/0.40 + 板厚），
+  # 安全柜工作面 z=0.9567，冻存盒底 z=0.8817，罐内提筒位 z=1.2137。
+  # 这些数字是资产生成时按包围盒推的，落点判据另加 z 容差，不指望分毫不差。
+  co2_shelf_lower:
+    cn: CO2 培养箱下层搁板
+    kind: slot_group
+    pattern: "^/World/TaskArea/Stations/AClass/Co2Incubator/SlotAnchors/ShelfLowerSlots_[0-9]{2}$"
+    accepts: [dish_100mm, wellplate_96, tube_50ml, media_reservoir]
+    requires_joint_open: incubator_door
+    caveat: 孔距 150×160 mm，皿(89×89)/板(120×80) 摆得下；层间净空 0.194 m，
+      50 mL 管(0.115) 立得住。箱体嵌在台面里、门朝 −Y 开，UR5e 能不能伸进去
+      还没测过（oracle 只搬物体不伸臂），先记在这儿。
+  co2_shelf_upper:
+    cn: CO2 培养箱上层搁板
+    kind: slot_group
+    pattern: "^/World/TaskArea/Stations/AClass/Co2Incubator/SlotAnchors/ShelfUpperSlots_[0-9]{2}$"
+    accepts: [dish_100mm, wellplate_96, tube_50ml, media_reservoir]
+    requires_joint_open: incubator_door
+    caveat: 与下层同一套孔位 XY，只差 z —— 这一条就是 Goal 组要的"同操作换目标位"。
+  biosafety_work:
+    cn: 生物安全柜台面
+    kind: slot_group
+    pattern: "^/World/TaskArea/Stations/AClass/BiosafetyCabinet/SlotAnchors/WorkSlots_[0-9]{2}$"
+    accepts: [dish_100mm, wellplate_96, tube_50ml, tube_1p5ml, media_reservoir, cryovial]
+    requires_joint_open: biosafety_sash
+    caveat: 前窗闭合时玻璃下沿 z=0.9517 与安全柜工作面 z=0.9567 齐平，
+      闭合态开口净空为 0 —— 不抬窗什么也塞不进去，这条工位天然要求"先开后放"。
+      抬满 0.16 m 后净空约 155 mm。
+  cell_counter_tray:
+    cn: 计数仪样品托
+    kind: slot_group
+    pattern: "^/World/TaskArea/Stations/AClass/CellCounter/SlotAnchors/TraySlot$"
+    accepts: [tube_1p5ml, cryovial]
+    requires_joint_open: counter_lid
+    caveat: 计数仪只解决"把样品送到检测位"，读数仍然没有（细胞密度是不可见状态量，
+      见 blocked）。这条容器判的是"落在托上"，不判"数出了多少"。
+  cryobox_25:
+    cn: 25 位冻存盒
+    kind: slot_group
+    pattern: "^/World/TaskArea/Stations/AClass/CryoBox25/SlotAnchors/BoxSlots_[0-9]{2}$"
+    accepts: [cryovial]
+    requires_joint_open: cryobox_lid
+    caveat: 孔距 24 mm、冻存管 Ø10.8，放得下；滑盖行程 0.10 m（翻盖在 55 mm 盒高上
+      几何不成立，转角超过 30.5° 就顶穿盒壁，所以做成平移）。
+  dewar_canister:
+    cn: 液氮罐提筒位
+    kind: slot_group
+    pattern: "^/World/TaskArea/Stations/AClass/LN2Dewar/SlotAnchors/Canister_[0-9]{2}$"
+    accepts: [cryovial]
+    requires_joint_open: dewar_lid
+    caveat: 6 个提筒位在 r=55 mm 圆周上，弦距 55 mm。"放好管之后再合盖"这条组合
+      几何上不成立（管顶高出罐口约 3 mm，合盖会穿模），链式任务只写到"放入提筒位"，
+      不写"放入并合盖"。液氮液位/温度不可判，见 blocked。
+  dish_100mm_tray:
+    cn: 100 mm 皿内
+    kind: volume
+    prim: /World/TaskArea/Stations/Dish100
+    accepts: [cryovial, tip_200ul]
+  wellplate_96_tray:
+    cn: 96 孔板内
+    kind: volume
+    prim: /World/TaskArea/Stations/WellPlate96
+    accepts: [tip_200ul, tube_1p5ml]
+  tipbox_24_tray:
+    cn: 枪头盒内
+    kind: volume
+    prim: /World/TaskArea/Stations/TipBox24
+    accepts: [tip_200ul]
+  reservoir_tray:
+    cn: 试剂槽内
+    kind: volume
+    prim: /World/TaskArea/CultureMedia/Reservoir
+    accepts: [tube_1p5ml, cryovial]
+  plate_rack_60:
+    cn: 60 位板架
+    kind: volume
+    prim: /World/TaskArea/Stations/PlateRack60
+    accepts: [wellplate_96, dish_100mm]
+  # 台面既不是容器也没有槽位，是一块 1558×4484 mm 的静态碰撞体
+  # （TableTopCollision_Physics，顶面 z=0.8717、厚 10 mm）。
+  # 为什么要有这条：v07 盘点只盘刚体，"台面板"查无此项，于是物体掉到 −19.5 m
+  # 被误诊成"场景里没有桌面"，实际是摆放把它埋进了板里、被求解器顶穿 ——
+  # 两种病因的修法完全相反，判"能不能放上去"必须先知道有谁在接着。
+  # 落点由 scripts/task_defs.py 的 Surface 在台面矩形里现搜：必须真空着
+  # （不压任何已有包围盒）、且离对象当前位置 ≥10 cm，
+  # 否则 unsolved 下界一开局就成立，等于白送一分。
+  bench_surface:
+    cn: 实验台面
+    kind: surface
+    prim: /World/Environment/Lab_021/TableTopCollision_Physics
+    accepts: [tip_200ul, tube_1p5ml, tube_50ml, cryovial, dish_35mm, dish_60mm,
+              dish_100mm, wellplate_96]
+
+# ---------------------------------------------------------------------------
+# 可驱动关节：open/closed 用度数表达，评估时读 joint 的实时角度
+# ---------------------------------------------------------------------------
+joints:
+  centrifuge_lid:
+    cn: 5430 机盖
+    path: /World/TaskArea/Equipment/Centrifuge/Joints/LidJoint
+    closed_deg: 0.0
+    open_deg: -98.72
+    tol_deg: 20.0
+  centrifuge_rotor:
+    cn: 5430 转子
+    path: /World/TaskArea/Equipment/Centrifuge/Joints/RotorJoint
+    unbounded: true
+  centri_mini_lid:
+    cn: mini 机盖
+    path: /World/TaskArea/Stations/CentriMini/joints/lid
+    closed_deg: 0.0
+    open_deg: 98.09
+    tol_deg: 20.0
+  thermal_cycler_lid:
+    cn: C1000 机盖
+    path: /World/TaskArea/Stations/ThermalCycler/joints/lid
+    closed_deg: 0.0
+    open_deg: -108.86
+    tol_deg: 25.0
+  thermal_cycler_lever:
+    cn: C1000 压杆
+    path: /World/TaskArea/Stations/ThermalCycler/joints/lid_lever
+    closed_deg: 0.0
+    open_deg: -53.86
+    tol_deg: 15.0
+  vortex_switch:
+    cn: 涡旋开关
+    path: /World/TaskArea/Stations/VortexGenie2/joints/switch
+    closed_deg: -22.92
+    open_deg: 22.92
+    tol_deg: 12.0
+  pipette_button:
+    cn: 移液器按钮
+    path: /World/TaskArea/Equipment/Pipette/Joints/pipette_button
+    closed_m: 0.0
+    open_m: -0.008
+    tol_m: 0.002
+  # ---- A 类新工位关节（v09）-----------------------------------------------
+  # 写的是资产里 physics:lowerLimit/upperLimit 的同一套带符号数，别再自己判方向：
+  # **全部七条都是负向开**（门/仓盖反向转、抽屉/滑盖反向拉、前窗唯一朝 +），
+  # 符号是 2026-11-23 逐条算过扫掠区、又用 scripts/probe_v09_stations.py 实测过的：
+  # 门当初写成正向，drive 顶到 +4.94° 就卡死（扇形扫进右侧壁与背板）。
+  # open 取满行程（限位端点），容差按"机械爪伸不伸得进去"定，不按传感器精度定。
+  # 驱动通道：kinematic 底座当 body0 + 关节补 physics:localPos0 之后，
+  # 运行期写 USD drive:*:physics:targetPosition（eval 的 _oracle_drive 那条）
+  # 实测 8/8 条推到位（outputs/probe_v09_body0.log）。
+  # 判据两条口径（v01.3 起）：joint_linear 已实现，按**带符号**行程判；
+  # joint_angle 仍按大小判（|实测| 对 |期望|），因为 v07 那批期望符号是在
+  # 旧的世界轴换算缺失下量的 —— 符号要重测才能收紧，见 axis 换算那条。
+  incubator_door:
+    cn: CO2 培养箱箱门
+    path: /World/TaskArea/Stations/AClass/Co2Incubator/Joints/door
+    closed_deg: 0.0
+    open_deg: -100.0
+    tol_deg: 20.0
+  incubator_gas_knob:
+    cn: CO2 培养箱气阀旋钮
+    path: /World/TaskArea/Stations/AClass/Co2Incubator/Joints/gas_knob
+    closed_deg: 0.0
+    open_deg: 90.0
+    tol_deg: 15.0
+  biosafety_sash:
+    cn: 生物安全柜前窗
+    path: /World/TaskArea/Stations/AClass/BiosafetyCabinet/Joints/sash
+    closed_m: 0.0
+    open_m: 0.16
+    tol_m: 0.03
+  counter_tray:
+    cn: 计数仪样品抽屉
+    path: /World/TaskArea/Stations/AClass/CellCounter/Joints/tray
+    closed_m: 0.0
+    open_m: -0.11
+    tol_m: 0.03
+  counter_lid:
+    cn: 计数仪仓盖
+    path: /World/TaskArea/Stations/AClass/CellCounter/Joints/cnt_lid
+    closed_deg: 0.0
+    open_deg: -100.0
+    tol_deg: 15.0
+  cryobox_lid:
+    cn: 冻存盒滑盖
+    path: /World/TaskArea/Stations/AClass/CryoBox25/Joints/cryo_lid
+    closed_m: 0.0
+    open_m: -0.10
+    tol_m: 0.03
+  dewar_lid:
+    cn: 液氮罐盖
+    path: /World/TaskArea/Stations/AClass/LN2Dewar/Joints/dewar_lid
+    closed_deg: 0.0
+    open_deg: 120.0
+    tol_deg: 20.0
+
+# ---------------------------------------------------------------------------
+# 操作原子：task_defs.py 认识这些 op，eval 认识这些判据
+# ---------------------------------------------------------------------------
+ops:
+  pick_place:
+    cn: 取放
+    args: [object, from, to]
+    goal: to_slot           # 对象最终落在目标槽位/体积内
+  open_lid:
+    cn: 开盖
+    args: [joint]
+    goal: joint_open
+  close_lid:
+    cn: 关盖
+    args: [joint]
+    goal: joint_closed
+  press:
+    cn: 按压
+    args: [joint]
+    goal: joint_open
+
+# ---------------------------------------------------------------------------
+# 四组套件
+#   每组 n 题；seed 决定实例化，同 seed 必须能复现同一批任务。
+# ---------------------------------------------------------------------------
+suites:
+  spatial:
+    cn: 空间泛化 —— 操作与对象不变，起点/终点位置随机
+    n: 10
+    # 原先这两条写的是"同一个架子换槽位"（centri→centri、tip_rack→tip_rack），
+    # 但这两个架子在场景作者态里是 100% 满载的，一个空位都没有，
+    # 生成器只能拒绝（见 outputs/task_suite 里的占用表）。目的地改成台面：
+    # 空间泛化要变的是**落点坐标**，台面空白区搜索正好就是落点随机，
+    # 语义没丢，而且不再依赖"初始化必须留空位"这条尚未兑现的前提。
+    tasks:
+      - op: pick_place
+        object: tube_1p5ml
+        from: centri_tube_rack_60
+        to: bench_surface
+      - op: pick_place
+        object: tube_50ml
+        from: tube_rack_a_large
+        to: tube_rack_b_large
+      - op: pick_place
+        object: tip_200ul
+        from: tip_rack_96
+        to: bench_surface
+      # A 类工位（v09）：皿从安全柜 6 个工位格随机起点、进培养箱下层 6 格随机终点；
+      # 冻存管从 25 个盒孔随机起点上台面。空间泛化要的"同操作换坐标"
+      # 在这两条上比原来的架内换格更实在 —— 跨工位，XY 差到分米级。
+      - op: pick_place
+        object: dish_100mm
+        from: biosafety_work
+        to: co2_shelf_lower
+      - op: pick_place
+        object: cryovial
+        from: cryobox_25
+        to: bench_surface
+  object:
+    cn: 对象泛化 —— 台面布局固定不动，变的是"操作哪一类东西"
+    n: 10
+    # 每个对象配它自己尺寸上装得下的目的地；目的地随对象一起换，
+    # 但台面布局（哪些架子在哪些位置）一个都不动 —— 这才是对象泛化，
+    # 而不是把什么都往同一个架子里塞。
+    tasks:
+      - op: pick_place
+        varies:
+          - {object: tube_50ml,      from: tube_rack_a_large, to: tube_rack_b_large}
+          - {object: tube_1p5ml,     from: centri_tube_rack_60, to: tube_rack_a_small}
+          - {object: tip_200ul,      from: tip_rack_96, to: tipbox_24_tray}
+          - {object: cryovial,       to: dish_100mm_tray}
+          # 100 mm 皿（89×89 mm）和 96 孔板（120×80 mm）塞不进 60 位板架：
+          # 那个架的孔距只有 25 mm，生成器会把这两条当"判得出、做不成"跳掉。
+          # 台面上有地方放，所以这两类的对象泛化改落台面。
+          - {object: dish_100mm,     to: bench_surface}
+          - {object: wellplate_96,   to: bench_surface}
+          # v09 新工位：同一套台面布局不动，换的是"哪一类耗材进培养箱/上冷链"。
+          # 皿和板进培养箱（尺寸装得下 150×160 的搁板格），冻存管走冷链，
+          # 1.5 mL 管上计数台 —— 这四条彼此对象不同、目的地也不同。
+          - {object: dish_100mm,     from: biosafety_work,     to: co2_shelf_lower}
+          - {object: wellplate_96,   from: biosafety_work,     to: co2_shelf_upper}
+          - {object: cryovial,       from: cryobox_25,         to: dewar_canister}
+          - {object: tube_1p5ml,     from: centri_tube_rack_60, to: cell_counter_tray}
+  goal:
+    cn: 目标泛化 —— 同一场景同一初始，语言指定的目标容器不同
+    n: 10
+    tasks:
+      - op: pick_place
+        object: tube_1p5ml
+        from: centri_tube_rack_60
+        # rotor_5430 已撤（2026-12-01 实测：锥孔座深半径≈管半径，1 mm 落差
+        # 释放即倒伏滚出，+6 mm 深处释放穿透弹飞 —— 插管物理不可行，
+        # 见 blocked 表与 docs/题面规格缺陷定位_20261201.md）
+        varies_to: [tube_rack_a_small, tube_rack_b_small, reservoir_tray,
+                    wellplate_96_tray]
+      - op: pick_place
+        object: tip_200ul
+        from: tip_rack_96
+        varies_to: [tipbox_24_tray, dish_100mm_tray, wellplate_96_tray]
+      - op: pick_place
+        object: cryovial
+        varies_to: [dish_100mm_tray, reservoir_tray, wellplate_96_tray]
+      # v09：目标泛化最需要的就是这种"同一支操作、容器差得远"的对照 ——
+      # 培养箱上/下层只差 z，安全柜/板架/台面差在 XY。
+      - op: pick_place
+        object: dish_100mm
+        from: biosafety_work
+        varies_to: [co2_shelf_lower, co2_shelf_upper, plate_rack_60, bench_surface]
+      - op: pick_place
+        object: cryovial
+        from: cryobox_25
+        varies_to: [dewar_canister, dish_100mm_tray, reservoir_tray, bench_surface]
+  long_horizon:
+    cn: 长程 —— 多步链式，逐步判据（不是只看终态）
+    n: 10
+    tasks:
+      # 原模板"开 5430 盖 → 取管 → 放入转子孔 → 关盖"的插管步已撤：
+      # 转子锥孔插管物理不可行（实测见 blocked 表），离心机交互只剩盖的开关。
+      - cn: 开 5430 盖 → 关盖
+        steps:
+          - {op: open_lid, joint: centrifuge_lid}
+          - {op: close_lid, joint: centrifuge_lid}
+      - cn: 开 C1000 盖 → 抬压杆 → 关盖
+        steps:
+          - {op: open_lid, joint: thermal_cycler_lid}
+          - {op: press, joint: thermal_cycler_lever}
+          - {op: close_lid, joint: thermal_cycler_lid}
+      - cn: 取枪头装进枪头盒 → 再取一支装进 96 孔板
+        steps:
+          - {op: pick_place, object: tip_200ul, from: tip_rack_96, to: tipbox_24_tray}
+          - {op: pick_place, object: tip_200ul, from: tip_rack_96, to: wellplate_96_tray}
+      - cn: 整理管架 → 开 5430 盖 → 关盖
+        steps:
+          - {op: pick_place, object: tube_50ml, from: tube_rack_a_large, to: tube_rack_b_large}
+          - {op: open_lid, joint: centrifuge_lid}
+          - {op: close_lid, joint: centrifuge_lid}
+      # ---- v09 新工位链 ---------------------------------------------------
+      # 师兄那句"现在这个场景不是一个完整的细胞培养实验"缺的就是下面这几条：
+      # 换液之后要把皿放回培养箱、冻存管要从盒进罐。前两条只用到转动关节；
+      # 后三条用平移关节（抬窗/滑盖/抽屉），v01.5 起 eval 的 joint_linear 已实现。
+      - cn: 开培养箱门 → 把安全柜里的皿放进下层搁板 → 关门
+        steps:
+          - {op: open_lid, joint: incubator_door}
+          - {op: pick_place, object: dish_100mm, from: biosafety_work, to: co2_shelf_lower}
+          - {op: close_lid, joint: incubator_door}
+      - cn: 掀计数仓盖 → 1.5 mL 管放进样品托 → 关仓盖
+        steps:
+          - {op: open_lid, joint: counter_lid}
+          - {op: pick_place, object: tube_1p5ml, from: centri_tube_rack_60, to: cell_counter_tray}
+          - {op: close_lid, joint: counter_lid}
+      - cn: 开气阀 → 开培养箱门 → 96 孔板放进上层搁板 → 关门
+        steps:
+          - {op: press, joint: incubator_gas_knob}
+          - {op: open_lid, joint: incubator_door}
+          - {op: pick_place, object: wellplate_96, from: biosafety_work, to: co2_shelf_upper}
+          - {op: close_lid, joint: incubator_door}
+      - cn: 抬安全柜前窗 → 皿放进柜内台面 → 关前窗
+        steps:
+          - {op: open_lid, joint: biosafety_sash}
+          - {op: pick_place, object: dish_100mm, from: bench_surface, to: biosafety_work}
+          - {op: close_lid, joint: biosafety_sash}
+      - cn: 开液氮罐盖 → 开冻存盒滑盖 → 取管放进提筒
+        steps:
+          - {op: open_lid, joint: dewar_lid}
+          - {op: open_lid, joint: cryobox_lid}
+          - {op: pick_place, object: cryovial, from: cryobox_25, to: dewar_canister}
+
+# ---------------------------------------------------------------------------
+# 难度档（RoboTwin easy/hard 的对应物）
+# ---------------------------------------------------------------------------
+difficulty:
+  easy:
+    cn: 布局与源场景一致
+    randomize: []
+  hard:
+    cn: 域随机化
+    randomize: [slot_layout, table_height, lighting, clutter, background]
+    ranges:
+      table_height: [-0.03, 0.03]      # 米，相对 worktop_z
+      lighting: [0.4, 2.0]             # 强度倍率
+      clutter: [0, 12]                 # 额外随机摆放的耗材数
+
+# ---------------------------------------------------------------------------
+# 明确不写成任务的能力缺口 —— 写在这儿是为了别把"没定义"当成"已支持"
+# ---------------------------------------------------------------------------
+blocked:
+  - {capability: 吸液/排液/吹打/分种, reason: 无体积守恒的液体抽象（覆盖矩阵 B6），吸排全是空动作}
+  - {capability: 拧管盖/瓶帽,         reason: 管盖是无关节的独立自由刚体，螺旋耦合不存在（B7）}
+  - {capability: 镜下判读消化程度,     reason: 无显微镜工位，也无细胞密度/消化度等不可见状态量（B8）}
+  # A1/A2/A4/A5 四台工位 2026-11-23 已经建进 v09，原先记在这四行的"没有设备"
+  # 不再成立；剩下的缺口是设备**读不出来的量**和判据本身，照实改成下面这些。
+  - {capability: 培养箱内环境（CO2/温度/湿度）, reason: 工位只有门和气阀这两个几何量可判，
+      气阀拧到 90° 不代表箱内真的升到 5% CO2 —— 没有环境状态量，不写成判据}
+  - {capability: 自动计数读数,         reason: 计数仪（A4）能判"管子送没送到检测位"，
+      给不出细胞密度/活率；"数出多少"仍然缺（B8 同源）}
+  - {capability: 冻存管浸入液氮/程序降温曲线, reason: 罐内无液位、无温度，
+      冷链只判得到"管落在提筒位"；且"放好管再合罐盖"几何不成立（管顶高出罐口 3 mm）}
+  - {capability: 安全柜气流/无菌区,     reason: 前窗只是一个平移副，无气流场、无无菌计时}
+  # 下面两条 2026-12-01 撤掉：它们记的缺口已经通了 ——
+  #   * "关节类任务的执行端"：11-27 批量取数 7/8 条关节可驱动到限位；
+  #     剩余偏差是 ①链式关节读数叠加母件转角（判据侧已改相对 body0）、
+  #     ②force 模式 drive 弹簧静差（补丁层抬 k：C1000 盖/压杆、sash）。
+  #   * "平移关节判据"：eval_task_goal.py 的 joint_linear 已实现（_travel 沿世界轴投影）。
+  - capability: 转子内管子不掉出
+    reason: "2026-12-01 GPU 实测判不可行（不是未验收）：转子孔是锥形盲孔，
+      座深处半径≈管半径（2.5–2.9 mm vs 管 2.9 mm），+30/+20.5/+10/+8/+5.4 mm
+      落差释放全部弹跳倒伏、径向滚出 79–182 mm；+6 mm 深处 spawn 直接穿透锥壁
+      弹飞（z=−2520）。插管已从套件模板撤除，离心机任务只剩盖开关"

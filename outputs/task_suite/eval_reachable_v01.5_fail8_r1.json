@@ -1,0 +1,424 @@
+{
+ "mode": "reachable",
+ "scene": "biolab_main_v09.usda",
+ "n": 8,
+ "tally": {
+  "BROKEN": 4,
+  "well-formed": 4
+ },
+ "unreadable": [],
+ "rows": [
+  {
+   "id": "spatial_04",
+   "suite": "spatial",
+   "language": "把200 µL 枪头从96 位枪头架取出来，放到实验台面空着的地方。",
+   "verdict": "BROKEN",
+   "ejected": null,
+   "detail": {
+    "ok": false,
+    "result": "measured",
+    "pos": [
+     -1.6103,
+     -1.2147,
+     0.8761
+    ],
+    "dxy": [
+     0.0539,
+     0.0004
+    ],
+    "dz": -0.0476,
+    "xy_tol": 0.03,
+    "z_tol": 0.005
+   }
+  },
+  {
+   "id": "spatial_05",
+   "suite": "spatial",
+   "language": "把200 µL 枪头从96 位枪头架取出来，放到实验台面空着的地方。",
+   "verdict": "BROKEN",
+   "ejected": null,
+   "detail": {
+    "ok": false,
+    "result": "measured",
+    "pos": [
+     -1.4887,
+     -1.249,
+     0.8761
+    ],
+    "dxy": [
+     0.0523,
+     0.0053
+    ],
+    "dz": -0.0476,
+    "xy_tol": 0.03,
+    "z_tol": 0.005
+   }
+  },
+  {
+   "id": "object_05",
+   "suite": "object",
+   "language": "把50 mL 离心管从A 号管架大管位的第 A05 位取出来，放进B 号管架大管位的第 B02 位。",
+   "verdict": "well-formed",
+   "ejected": null,
+   "detail": {
+    "ok": true,
+    "result": "measured",
+    "pos": [
+     -1.3842,
+     -1.7218,
+     0.8903
+    ],
+    "dxy": [
+     0.0012,
+     0.0016
+    ],
+    "dz": 0.008,
+    "xy_tol": 0.012,
+    "z_tol": 0.024
+   }
+  },
+  {
+   "id": "goal_01",
+   "suite": "goal",
+   "language": "把200 µL 枪头从96 位枪头架取出来，放进100 mm 皿内。",
+   "verdict": "BROKEN",
+   "ejected": null,
+   "detail": {
+    "ok": false,
+    "result": "measured",
+    "pos": [
+     -1.6536,
+     -0.5417,
+     0.8777
+    ],
+    "dxy": [
+     0.045,
+     0.0078
+    ],
+    "dz": -0.0483,
+    "xy_tol": 0.03,
+    "z_tol": 0.005
+   }
+  },
+  {
+   "id": "goal_09",
+   "suite": "goal",
+   "language": "把200 µL 枪头从96 位枪头架取出来，放进100 mm 皿内。",
+   "verdict": "BROKEN",
+   "ejected": null,
+   "detail": {
+    "ok": false,
+    "result": "measured",
+    "pos": [
+     -1.6595,
+     -0.5409,
+     0.8781
+    ],
+    "dxy": [
+     0.0509,
+     0.0086
+    ],
+    "dz": -0.0479,
+    "xy_tol": 0.03,
+    "z_tol": 0.005
+   }
+  },
+  {
+   "id": "long_horizon_00",
+   "suite": "long_horizon",
+   "language": "打开液氮罐盖。 → 打开冻存盒滑盖。 → 把冻存管从25 位冻存盒的第 BoxSlots_02 位取出来，放进液氮罐提筒位的第 Canister_01 位。",
+   "verdict": "well-formed",
+   "ejected": null,
+   "detail": {
+    "ok": true,
+    "result": "last_step",
+    "n_steps": 3,
+    "all_steps_ok": true,
+    "first": {
+     "ok": true,
+     "result": "measured",
+     "angle_deg": 119.35,
+     "expect_deg": 120.0,
+     "tol_deg": 20.0,
+     "lid": "/World/TaskArea/Stations/AClass/LN2Dewar/dewar_lid",
+     "axis_world": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "terminal": false,
+     "terminal_hit": true,
+     "ever_seen": true,
+     "caveat": "绕轴角由件四元数相对 body0 推得（v01.5 起，链式关节不再叠加母件转角）；按大小判，符号见 angle_deg"
+    },
+    "last": {
+     "ok": true,
+     "result": "measured",
+     "pos": [
+      -0.6725,
+      -0.4724,
+      1.2117
+     ],
+     "dxy": [
+      0.0,
+      0.0
+     ],
+     "dz": 0.0,
+     "xy_tol": 0.012,
+     "z_tol": 0.03
+    },
+    "steps": [
+     {
+      "ok": true,
+      "result": "measured",
+      "angle_deg": 119.35,
+      "expect_deg": 120.0,
+      "tol_deg": 20.0,
+      "lid": "/World/TaskArea/Stations/AClass/LN2Dewar/dewar_lid",
+      "axis_world": [
+       0.0,
+       0.0,
+       1.0
+      ],
+      "terminal": false,
+      "terminal_hit": true,
+      "ever_seen": true,
+      "caveat": "绕轴角由件四元数相对 body0 推得（v01.5 起，链式关节不再叠加母件转角）；按大小判，符号见 angle_deg"
+     },
+     {
+      "ok": true,
+      "result": "measured",
+      "travel_m": -0.0991,
+      "expect_m": -0.1,
+      "tol_m": 0.03,
+      "body": "/World/TaskArea/Stations/AClass/CryoBox25/cryo_lid",
+      "axis_world": [
+       1.0,
+       0.0,
+       0.0
+      ],
+      "terminal": false,
+      "terminal_hit": true,
+      "ever_seen": true
+     },
+     {
+      "ok": true,
+      "result": "measured",
+      "pos": [
+       -0.6725,
+       -0.4724,
+       1.2117
+      ],
+      "dxy": [
+       0.0,
+       0.0
+      ],
+      "dz": 0.0,
+      "xy_tol": 0.012,
+      "z_tol": 0.03
+     }
+    ],
+    "n_unmeasured": 0
+   }
+  },
+  {
+   "id": "long_horizon_03",
+   "suite": "long_horizon",
+   "language": "把50 mL 离心管从A 号管架大管位的第 A05 位取出来，放进B 号管架大管位的第 B04 位。 → 打开5430 机盖。 → 把5430 机盖关上。",
+   "verdict": "well-formed",
+   "ejected": null,
+   "detail": {
+    "ok": true,
+    "result": "last_step",
+    "n_steps": 3,
+    "all_steps_ok": true,
+    "first": {
+     "ok": true,
+     "result": "measured",
+     "pos": [
+      -1.3845,
+      -1.6517,
+      0.8821
+     ],
+     "dxy": [
+      0.0009,
+      0.0003
+     ],
+     "dz": -0.0002,
+     "xy_tol": 0.012,
+     "z_tol": 0.024
+    },
+    "last": {
+     "ok": true,
+     "result": "measured",
+     "angle_deg": -3.65,
+     "expect_deg": 0.0,
+     "tol_deg": 20.0,
+     "lid": "/World/TaskArea/Equipment/Centrifuge/Lid",
+     "axis_world": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "terminal": true,
+     "terminal_hit": true,
+     "ever_seen": true,
+     "caveat": "绕轴角由件四元数相对 body0 推得（v01.5 起，链式关节不再叠加母件转角）；按大小判，符号见 angle_deg"
+    },
+    "steps": [
+     {
+      "ok": true,
+      "result": "measured",
+      "pos": [
+       -1.3845,
+       -1.6517,
+       0.8821
+      ],
+      "dxy": [
+       0.0009,
+       0.0003
+      ],
+      "dz": -0.0002,
+      "xy_tol": 0.012,
+      "z_tol": 0.024
+     },
+     {
+      "ok": true,
+      "result": "measured",
+      "angle_deg": -3.65,
+      "expect_deg": -98.72,
+      "tol_deg": 20.0,
+      "lid": "/World/TaskArea/Equipment/Centrifuge/Lid",
+      "axis_world": [
+       0.0,
+       1.0,
+       0.0
+      ],
+      "terminal": false,
+      "terminal_hit": false,
+      "ever_seen": true,
+      "caveat": "绕轴角由件四元数相对 body0 推得（v01.5 起，链式关节不再叠加母件转角）；按大小判，符号见 angle_deg"
+     },
+     {
+      "ok": true,
+      "result": "measured",
+      "angle_deg": -3.65,
+      "expect_deg": 0.0,
+      "tol_deg": 20.0,
+      "lid": "/World/TaskArea/Equipment/Centrifuge/Lid",
+      "axis_world": [
+       0.0,
+       1.0,
+       0.0
+      ],
+      "terminal": true,
+      "terminal_hit": true,
+      "ever_seen": true,
+      "caveat": "绕轴角由件四元数相对 body0 推得（v01.5 起，链式关节不再叠加母件转角）；按大小判，符号见 angle_deg"
+     }
+    ],
+    "n_unmeasured": 0
+   }
+  },
+  {
+   "id": "long_horizon_07",
+   "suite": "long_horizon",
+   "language": "打开计数仪仓盖。 → 把1.5 mL 微量离心管从60 位离心管架的第 R02_C07 位取出来，放进计数仪样品托的第 TraySlot 位。 → 把计数仪仓盖关上。",
+   "verdict": "well-formed",
+   "ejected": null,
+   "detail": {
+    "ok": true,
+    "result": "last_step",
+    "n_steps": 3,
+    "all_steps_ok": true,
+    "first": {
+     "ok": true,
+     "result": "measured",
+     "angle_deg": -4.33,
+     "expect_deg": -100.0,
+     "tol_deg": 15.0,
+     "lid": "/World/TaskArea/Stations/AClass/CellCounter/cnt_lid",
+     "axis_world": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "terminal": false,
+     "terminal_hit": false,
+     "ever_seen": true,
+     "caveat": "绕轴角由件四元数相对 body0 推得（v01.5 起，链式关节不再叠加母件转角）；按大小判，符号见 angle_deg"
+    },
+    "last": {
+     "ok": true,
+     "result": "measured",
+     "angle_deg": -4.33,
+     "expect_deg": 0.0,
+     "tol_deg": 15.0,
+     "lid": "/World/TaskArea/Stations/AClass/CellCounter/cnt_lid",
+     "axis_world": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "terminal": true,
+     "terminal_hit": true,
+     "ever_seen": true,
+     "caveat": "绕轴角由件四元数相对 body0 推得（v01.5 起，链式关节不再叠加母件转角）；按大小判，符号见 angle_deg"
+    },
+    "steps": [
+     {
+      "ok": true,
+      "result": "measured",
+      "angle_deg": -4.33,
+      "expect_deg": -100.0,
+      "tol_deg": 15.0,
+      "lid": "/World/TaskArea/Stations/AClass/CellCounter/cnt_lid",
+      "axis_world": [
+       1.0,
+       0.0,
+       0.0
+      ],
+      "terminal": false,
+      "terminal_hit": false,
+      "ever_seen": true,
+      "caveat": "绕轴角由件四元数相对 body0 推得（v01.5 起，链式关节不再叠加母件转角）；按大小判，符号见 angle_deg"
+     },
+     {
+      "ok": true,
+      "result": "measured",
+      "pos": [
+       -0.78,
+       -0.0795,
+       1.0867
+      ],
+      "dxy": [
+       0.0,
+       0.0005
+      ],
+      "dz": -0.0,
+      "xy_tol": 0.01,
+      "z_tol": 0.03
+     },
+     {
+      "ok": true,
+      "result": "measured",
+      "angle_deg": -4.33,
+      "expect_deg": 0.0,
+      "tol_deg": 15.0,
+      "lid": "/World/TaskArea/Stations/AClass/CellCounter/cnt_lid",
+      "axis_world": [
+       1.0,
+       0.0,
+       0.0
+      ],
+      "terminal": true,
+      "terminal_hit": true,
+      "ever_seen": true,
+      "caveat": "绕轴角由件四元数相对 body0 推得（v01.5 起，链式关节不再叠加母件转角）；按大小判，符号见 angle_deg"
+     }
+    ],
+    "n_unmeasured": 0
+   }
+  }
+ ]
+}

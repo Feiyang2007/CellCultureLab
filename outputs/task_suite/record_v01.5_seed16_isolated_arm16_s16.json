@@ -1,0 +1,124 @@
+{
+ "mode": "record",
+ "suite": "v01.5",
+ "seed": 16,
+ "isolated": true,
+ "dir": "outputs/demo_arm_v015",
+ "rows": [
+  {
+   "id": "spatial_02",
+   "verdict": "well-formed",
+   "frames": 373,
+   "images": 148,
+   "secs": 42.3
+  },
+  {
+   "id": "spatial_03",
+   "verdict": "well-formed",
+   "frames": 606,
+   "images": 242,
+   "secs": 46.2
+  },
+  {
+   "id": "spatial_04",
+   "verdict": "well-formed",
+   "frames": 264,
+   "images": 104,
+   "secs": 32.7
+  },
+  {
+   "id": "spatial_05",
+   "verdict": "well-formed",
+   "frames": 606,
+   "images": 242,
+   "secs": 45.6
+  },
+  {
+   "id": "spatial_07",
+   "verdict": "well-formed",
+   "frames": 157,
+   "images": 62,
+   "secs": 30.1
+  },
+  {
+   "id": "spatial_09",
+   "verdict": "well-formed",
+   "frames": 373,
+   "images": 148,
+   "secs": 39.8
+  },
+  {
+   "id": "object_02",
+   "verdict": "well-formed",
+   "frames": 620,
+   "images": 248,
+   "secs": 48.3
+  },
+  {
+   "id": "object_04",
+   "verdict": "well-formed",
+   "frames": 620,
+   "images": 248,
+   "secs": 46.4
+  },
+  {
+   "id": "object_05",
+   "verdict": "well-formed",
+   "frames": 620,
+   "images": 248,
+   "secs": 47.0
+  },
+  {
+   "id": "object_09",
+   "verdict": "well-formed",
+   "frames": 624,
+   "images": 248,
+   "secs": 55.2
+  },
+  {
+   "id": "goal_00",
+   "verdict": "well-formed",
+   "frames": 593,
+   "images": 236,
+   "secs": 44.7
+  },
+  {
+   "id": "goal_01",
+   "verdict": "well-formed",
+   "frames": 606,
+   "images": 242,
+   "secs": 48.1
+  },
+  {
+   "id": "goal_04",
+   "verdict": "well-formed",
+   "frames": 231,
+   "images": 92,
+   "secs": 34.0
+  },
+  {
+   "id": "goal_07",
+   "verdict": "well-formed",
+   "frames": 620,
+   "images": 248,
+   "secs": 47.3
+  },
+  {
+   "id": "goal_08",
+   "verdict": "well-formed",
+   "frames": 593,
+   "images": 236,
+   "secs": 44.6
+  },
+  {
+   "id": "goal_09",
+   "verdict": "well-formed",
+   "frames": 357,
+   "images": 142,
+   "secs": 42.9
+  }
+ ],
+ "tally": {
+  "well-formed": 16
+ }
+}

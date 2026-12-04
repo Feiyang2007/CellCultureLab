@@ -1,0 +1,61 @@
+{
+ "mode": "record",
+ "suite": "v01.5_assets",
+ "seed": 0,
+ "isolated": true,
+ "dir": "outputs/demo_assets_v015",
+ "rows": [
+  {
+   "id": "asset_tube1p5",
+   "verdict": "well-formed",
+   "frames": 261,
+   "images": 104,
+   "secs": 31.1
+  },
+  {
+   "id": "asset_tube50",
+   "verdict": "well-formed",
+   "frames": 360,
+   "images": 144,
+   "secs": 36.1
+  },
+  {
+   "id": "asset_tip200",
+   "verdict": "well-formed",
+   "frames": 160,
+   "images": 64,
+   "secs": 26.7
+  },
+  {
+   "id": "asset_cryovial",
+   "verdict": "well-formed",
+   "frames": 290,
+   "images": 116,
+   "secs": 30.8
+  },
+  {
+   "id": "asset_dish100",
+   "verdict": "well-formed",
+   "frames": 258,
+   "images": 102,
+   "secs": 29.6
+  },
+  {
+   "id": "asset_wellplate96",
+   "verdict": "well-formed",
+   "frames": 296,
+   "images": 118,
+   "secs": 32.0
+  },
+  {
+   "id": "asset_reservoir",
+   "verdict": "well-formed",
+   "frames": 250,
+   "images": 100,
+   "secs": 29.4
+  }
+ ],
+ "tally": {
+  "well-formed": 7
+ }
+}

@@ -1,0 +1,256 @@
+#usda 1.0
+(
+    metersPerUnit = 1
+    subLayers = [
+        @../../assets/scenes/biolab_main_v09.usda@
+    ]
+    upAxis = "Z"
+)
+
+# asset_tube_50ml（生成物：overlay 只停用/移位，不改基础场景）
+over "World"
+{
+    over "TaskArea"
+    {
+        over "CultureMedia" (
+            active = false
+        )
+        {
+            # 试剂槽停用
+        }
+
+        over "Fixtures"
+        {
+            over "CentrifugeTubeRack" (
+                active = false
+            )
+            {
+                # 夹具停用（去掉架/槽碰撞）
+            }
+
+            over "PipetteRack" (
+                active = false
+            )
+            {
+                # 夹具停用（去掉架/槽碰撞）
+            }
+
+            over "TipRack200uL" (
+                active = false
+            )
+            {
+                # 夹具停用（去掉架/槽碰撞）
+            }
+
+        }
+
+        over "Objects"
+        {
+            over "CentrifugeTubes" (
+                active = false
+            )
+            {
+                # 整组耗材停用
+            }
+
+            over "Tips" (
+                active = false
+            )
+            {
+                # 整组耗材停用
+            }
+
+            over "Tubes"
+            {
+                over "RackPoolLarge"
+                {
+                    over "Tube_A01" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tube_A02" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tube_A03"
+                    {
+                        over "TubeWithCap"
+                        {
+                            over "Cap" (
+                                active = false
+                            )
+                            {
+                                # 目标管的盖子不参与展示（避免取管后原地掉落）
+                            }
+
+                        }
+
+                    }
+
+                    over "Tube_A04" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tube_A05" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tube_B01" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tube_B02" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tube_B03" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tube_B04" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tube_B05" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                }
+
+            }
+
+        }
+
+        over "Stations"
+        {
+            over "Cryovial" (
+                active = false
+            )
+            {
+                # 非目标散件停用
+            }
+
+            over "Cryovial_1" (
+                active = false
+            )
+            {
+                # 非目标散件停用
+            }
+
+            over "Cryovial_2" (
+                active = false
+            )
+            {
+                # 非目标散件停用
+            }
+
+            over "Cryovial_3" (
+                active = false
+            )
+            {
+                # 非目标散件停用
+            }
+
+            over "Cryovial_4" (
+                active = false
+            )
+            {
+                # 非目标散件停用
+            }
+
+            over "Cryovial_5" (
+                active = false
+            )
+            {
+                # 非目标散件停用
+            }
+
+            over "Cryovial_6" (
+                active = false
+            )
+            {
+                # 非目标散件停用
+            }
+
+            over "Dish100" (
+                active = false
+            )
+            {
+                # 非目标散件停用
+            }
+
+            over "Dish100_1" (
+                active = false
+            )
+            {
+                # 非目标散件停用
+            }
+
+            over "Dish100_2" (
+                active = false
+            )
+            {
+                # 非目标散件停用
+            }
+
+            over "PlateRack60" (
+                active = false
+            )
+            {
+                # 非目标散件停用
+            }
+
+            over "TipBox24" (
+                active = false
+            )
+            {
+                # 非目标散件停用
+            }
+
+            over "WellPlate96" (
+                active = false
+            )
+            {
+                # 非目标散件停用
+            }
+
+            over "WellPlate96_1" (
+                active = false
+            )
+            {
+                # 非目标散件停用
+            }
+
+        }
+
+    }
+
+}
+

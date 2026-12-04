@@ -1,0 +1,189 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+# bisect 变体（2026-12-02）：把 50 mL 管的 10 个盖子一律压回"纯视觉"——
+# 刚体关闭 + 4 个启用的碰撞壳一并关闭。动机：10 个盖里只有 Tube_A01 的盖
+# 是动态刚体且 4 壳全开（rigidBodyEnabled=True），它的 ThreadCollision_Female
+# 与管体 ThreadCollision_Male 按设计互锁、不能同场参与碰撞（源资产里二者
+# 本应都关）。补丁把管体打开后，A01 这一对"活螺纹"就是自爆点火源候选。
+# 正式修法（若验证成立）是往 build_physics_patch_v01.py 里加这段，
+# 这里先做单变量实验层。
+
+over "World"
+{
+    over "TaskArea"
+    {
+        over "Objects"
+        {
+            over "Tubes"
+            {
+                over "RackPoolLarge"
+                {
+                    over "Tube_A01"
+                    {
+                        over "TubeWithCap"
+                        {
+                            over "Cap"
+                            {
+                                over "Cap"
+                                {
+                                    custom bool physics:rigidBodyEnabled = 0
+
+                                    over "ThreadCollision_Female"
+                                    {
+                                        custom bool physics:collisionEnabled = 0
+                                    }
+
+                                    over "ClosedStop_CapInner"
+                                    {
+                                        custom bool physics:collisionEnabled = 0
+                                    }
+
+                                    over "BodyCollision_Shell"
+                                    {
+                                        custom bool physics:collisionEnabled = 0
+                                    }
+
+                                    over "BodyCollision_Top"
+                                    {
+                                        custom bool physics:collisionEnabled = 0
+                                    }
+                                }
+                            }
+                        }
+                    }
+
+                    over "Tube_A02"
+                    {
+                        over "TubeWithCap"
+                        {
+                            over "Cap"
+                            {
+                                over "Cap"
+                                {
+                                    custom bool physics:rigidBodyEnabled = 0
+                                }
+                            }
+                        }
+                    }
+
+                    over "Tube_A03"
+                    {
+                        over "TubeWithCap"
+                        {
+                            over "Cap"
+                            {
+                                over "Cap"
+                                {
+                                    custom bool physics:rigidBodyEnabled = 0
+                                }
+                            }
+                        }
+                    }
+
+                    over "Tube_A04"
+                    {
+                        over "TubeWithCap"
+                        {
+                            over "Cap"
+                            {
+                                over "Cap"
+                                {
+                                    custom bool physics:rigidBodyEnabled = 0
+                                }
+                            }
+                        }
+                    }
+
+                    over "Tube_A05"
+                    {
+                        over "TubeWithCap"
+                        {
+                            over "Cap"
+                            {
+                                over "Cap"
+                                {
+                                    custom bool physics:rigidBodyEnabled = 0
+                                }
+                            }
+                        }
+                    }
+
+                    over "Tube_B01"
+                    {
+                        over "TubeWithCap"
+                        {
+                            over "Cap"
+                            {
+                                over "Cap"
+                                {
+                                    custom bool physics:rigidBodyEnabled = 0
+                                }
+                            }
+                        }
+                    }
+
+                    over "Tube_B02"
+                    {
+                        over "TubeWithCap"
+                        {
+                            over "Cap"
+                            {
+                                over "Cap"
+                                {
+                                    custom bool physics:rigidBodyEnabled = 0
+                                }
+                            }
+                        }
+                    }
+
+                    over "Tube_B03"
+                    {
+                        over "TubeWithCap"
+                        {
+                            over "Cap"
+                            {
+                                over "Cap"
+                                {
+                                    custom bool physics:rigidBodyEnabled = 0
+                                }
+                            }
+                        }
+                    }
+
+                    over "Tube_B04"
+                    {
+                        over "TubeWithCap"
+                        {
+                            over "Cap"
+                            {
+                                over "Cap"
+                                {
+                                    custom bool physics:rigidBodyEnabled = 0
+                                }
+                            }
+                        }
+                    }
+
+                    over "Tube_B05"
+                    {
+                        over "TubeWithCap"
+                        {
+                            over "Cap"
+                            {
+                                over "Cap"
+                                {
+                                    custom bool physics:rigidBodyEnabled = 0
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

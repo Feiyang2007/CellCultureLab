@@ -1,0 +1,2647 @@
+{
+ "mode": "reachable",
+ "suite": "v01.5",
+ "seed": 0,
+ "isolated": true,
+ "rows": [
+  {
+   "id": "spatial_00",
+   "suite": "spatial",
+   "language": "打开生物安全柜前窗。 打开CO2 培养箱箱门。 把100 mm 培养皿从生物安全柜台面的第 WorkSlots_00 位取出来，放进CO2 培养箱下层搁板的第 ShelfLowerSlots_10 位。",
+   "verdict": "well-formed",
+   "ejected": null,
+   "detail": {
+    "ok": true,
+    "result": "last_step",
+    "n_steps": 3,
+    "all_steps_ok": true,
+    "first": {
+     "ok": true,
+     "result": "measured",
+     "travel_m": 0.1563,
+     "expect_m": 0.16,
+     "tol_m": 0.03,
+     "body": "/World/TaskArea/Stations/AClass/BiosafetyCabinet/sash",
+     "axis_world": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "terminal": false,
+     "terminal_hit": true,
+     "ever_seen": true
+    },
+    "last": {
+     "ok": true,
+     "result": "measured",
+     "pos": [
+      -1.87,
+      0.02,
+      1.0777
+     ],
+     "dxy": [
+      0.0,
+      0.0
+     ],
+     "dz": -0.0,
+     "xy_tol": 0.012,
+     "z_tol": 0.03
+    },
+    "steps": [
+     {
+      "ok": true,
+      "result": "measured",
+      "travel_m": 0.1563,
+      "expect_m": 0.16,
+      "tol_m": 0.03,
+      "body": "/World/TaskArea/Stations/AClass/BiosafetyCabinet/sash",
+      "axis_world": [
+       0.0,
+       0.0,
+       1.0
+      ],
+      "terminal": false,
+      "terminal_hit": true,
+      "ever_seen": true
+     },
+     {
+      "ok": true,
+      "result": "measured",
+      "angle_deg": -99.75,
+      "expect_deg": -100.0,
+      "tol_deg": 20.0,
+      "lid": "/World/TaskArea/Stations/AClass/Co2Incubator/door",
+      "axis_world": [
+       0.0,
+       0.0,
+       1.0
+      ],
+      "terminal": false,
+      "terminal_hit": true,
+      "ever_seen": true,
+      "caveat": "绕轴角由件四元数相对 body0 推得（v01.5 起，链式关节不再叠加母件转角）；按大小判，符号见 angle_deg"
+     },
+     {
+      "ok": true,
+      "result": "measured",
+      "pos": [
+       -1.87,
+       0.02,
+       1.0777
+      ],
+      "dxy": [
+       0.0,
+       0.0
+      ],
+      "dz": -0.0,
+      "xy_tol": 0.012,
+      "z_tol": 0.03
+     }
+    ],
+    "n_unmeasured": 0
+   }
+  },
+  {
+   "id": "spatial_01",
+   "suite": "spatial",
+   "language": "打开冻存盒滑盖。 把冻存管从25 位冻存盒取出来，放到实验台面空着的地方。",
+   "verdict": "well-formed",
+   "ejected": null,
+   "detail": {
+    "ok": true,
+    "result": "last_step",
+    "n_steps": 2,
+    "all_steps_ok": true,
+    "first": {
+     "ok": true,
+     "result": "measured",
+     "travel_m": -0.0996,
+     "expect_m": -0.1,
+     "tol_m": 0.03,
+     "body": "/World/TaskArea/Stations/AClass/CryoBox25/cryo_lid",
+     "axis_world": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "terminal": false,
+     "terminal_hit": true,
+     "ever_seen": true
+    },
+    "last": {
+     "ok": true,
+     "result": "measured",
+     "pos": [
+      -0.8939,
+      0.1881,
+      0.8717
+     ],
+     "dxy": [
+      0.0,
+      0.0001
+     ],
+     "dz": -0.002,
+     "xy_tol": 0.03,
+     "z_tol": 0.005
+    },
+    "steps": [
+     {
+      "ok": true,
+      "result": "measured",
+      "travel_m": -0.0996,
+      "expect_m": -0.1,
+      "tol_m": 0.03,
+      "body": "/World/TaskArea/Stations/AClass/CryoBox25/cryo_lid",
+      "axis_world": [
+       1.0,
+       0.0,
+       0.0
+      ],
+      "terminal": false,
+      "terminal_hit": true,
+      "ever_seen": true
+     },
+     {
+      "ok": true,
+      "result": "measured",
+      "pos": [
+       -0.8939,
+       0.1881,
+       0.8717
+      ],
+      "dxy": [
+       0.0,
+       0.0001
+      ],
+      "dz": -0.002,
+      "xy_tol": 0.03,
+      "z_tol": 0.005
+     }
+    ],
+    "n_unmeasured": 0
+   }
+  },
+  {
+   "id": "spatial_02",
+   "suite": "spatial",
+   "language": "把1.5 mL 微量离心管从60 位离心管架取出来，放到实验台面空着的地方。",
+   "verdict": "well-formed",
+   "ejected": null,
+   "detail": {
+    "ok": true,
+    "result": "measured",
+    "pos": [
+     -1.5531,
+     -1.6711,
+     0.8717
+    ],
+    "dxy": [
+     0.0,
+     0.0001
+    ],
+    "dz": -0.002,
+    "xy_tol": 0.03,
+    "z_tol": 0.005
+   }
+  },
+  {
+   "id": "spatial_03",
+   "suite": "spatial",
+   "language": "把50 mL 离心管从A 号管架大管位的第 B05 位取出来，放进B 号管架大管位的第 B05 位。",
+   "verdict": "well-formed",
+   "ejected": null,
+   "detail": {
+    "ok": true,
+    "result": "measured",
+    "pos": [
+     -1.3854,
+     -1.6153,
+     0.8821
+    ],
+    "dxy": [
+     0.0,
+     0.0001
+    ],
+    "dz": -0.0002,
+    "xy_tol": 0.012,
+    "z_tol": 0.024
+   }
+  },
+  {
+   "id": "spatial_04",
+   "suite": "spatial",
+   "language": "把200 µL 枪头从96 位枪头架取出来，放到实验台面空着的地方。",
+   "verdict": "well-formed",
+   "ejected": null,
+   "detail": {
+    "ok": true,
+    "result": "measured",
+    "pos": [
+     -1.6103,
+     -1.2147,
+     0.8761
+    ],
+    "dxy": [
+     0.0039,
+     0.0004
+    ],
+    "dz": -0.0,
+    "xy_tol": 0.035,
+    "z_tol": 0.02
+   }
+  },
+  {
+   "id": "spatial_05",
+   "suite": "spatial",
+   "language": "把200 µL 枪头从96 位枪头架取出来，放到实验台面空着的地方。",
+   "verdict": "well-formed",
+   "ejected": null,
+   "detail": {
+    "ok": true,
+    "result": "measured",
+    "pos": [
+     -1.4888,
+     -1.2566,
+     0.8761
+    ],
+    "dxy": [
+     0.0024,
+     0.0023
+    ],
+    "dz": -0.0,
+    "xy_tol": 0.035,
+    "z_tol": 0.02
+   }
+  },
+  {
+   "id": "spatial_06",
+   "suite": "spatial",
+   "language": "打开生物安全柜前窗。 打开CO2 培养箱箱门。 把100 mm 培养皿从生物安全柜台面的第 WorkSlots_01 位取出来，放进CO2 培养箱下层搁板的第 ShelfLowerSlots_12 位。",
+   "verdict": "well-formed",
+   "ejected": null,
+   "detail": {
+    "ok": true,
+    "result": "last_step",
+    "n_steps": 3,
+    "all_steps_ok": true,
+    "first": {
+     "ok": true,
+     "result": "measured",
+     "travel_m": 0.1563,
+     "expect_m": 0.16,
+     "tol_m": 0.03,
+     "body": "/World/TaskArea/Stations/AClass/BiosafetyCabinet/sash",
+     "axis_world": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "terminal": false,
+     "terminal_hit": true,
+     "ever_seen": true
+    },
+    "last": {
+     "ok": true,
+     "result": "measured",
+     "pos": [
+      -1.57,
+      0.02,
+      1.0777
+     ],
+     "dxy": [
+      0.0,
+      0.0
+     ],
+     "dz": -0.0,
+     "xy_tol": 0.012,
+     "z_tol": 0.03
+    },
+    "steps": [
+     {
+      "ok": true,
+      "result": "measured",
+      "travel_m": 0.1563,
+      "expect_m": 0.16,
+      "tol_m": 0.03,
+      "body": "/World/TaskArea/Stations/AClass/BiosafetyCabinet/sash",
+      "axis_world": [
+       0.0,
+       0.0,
+       1.0
+      ],
+      "terminal": false,
+      "terminal_hit": true,
+      "ever_seen": true
+     },
+     {
+      "ok": true,
+      "result": "measured",
+      "angle_deg": -99.75,
+      "expect_deg": -100.0,
+      "tol_deg": 20.0,
+      "lid": "/World/TaskArea/Stations/AClass/Co2Incubator/door",
+      "axis_world": [
+       0.0,
+       0.0,
+       1.0
+      ],
+      "terminal": false,
+      "terminal_hit": true,
+      "ever_seen": true,
+      "caveat": "绕轴角由件四元数相对 body0 推得（v01.5 起，链式关节不再叠加母件转角）；按大小判，符号见 angle_deg"
+     },
+     {
+      "ok": true,
+      "result": "measured",
+      "pos": [
+       -1.57,
+       0.02,
+       1.0777
+      ],
+      "dxy": [
+       0.0,
+       0.0
+      ],
+      "dz": -0.0,
+      "xy_tol": 0.012,
+      "z_tol": 0.03
+     }
+    ],
+    "n_unmeasured": 0
+   }
+  },
+  {
+   "id": "spatial_07",
+   "suite": "spatial",
+   "language": "把1.5 mL 微量离心管从60 位离心管架取出来，放到实验台面空着的地方。",
+   "verdict": "well-formed",
+   "ejected": null,
+   "detail": {
+    "ok": true,
+    "result": "measured",
+    "pos": [
+     -1.7331,
+     -1.711,
+     0.8717
+    ],
+    "dxy": [
+     0.0,
+     0.0
+    ],
+    "dz": -0.002,
+    "xy_tol": 0.03,
+    "z_tol": 0.005
+   }
+  },
+  {
+   "id": "spatial_08",
+   "suite": "spatial",
+   "language": "打开冻存盒滑盖。 把冻存管从25 位冻存盒取出来，放到实验台面空着的地方。",
+   "verdict": "well-formed",
+   "ejected": null,
+   "detail": {
+    "ok": true,
+    "result": "last_step",
+    "n_steps": 2,
+    "all_steps_ok": true,
+    "first": {
+     "ok": true,
+     "result": "measured",
+     "travel_m": -0.0998,
+     "expect_m": -0.1,
+     "tol_m": 0.03,
+     "body": "/World/TaskArea/Stations/AClass/CryoBox25/cryo_lid",
+     "axis_world": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "terminal": false,
+     "terminal_hit": true,
+     "ever_seen": true
+    },
+    "last": {
+     "ok": true,
+     "result": "measured",
+     "pos": [
+      -0.7539,
+      0.1882,
+      0.8717
+     ],
+     "dxy": [
+      0.0,
+      0.0
+     ],
+     "dz": -0.002,
+     "xy_tol": 0.03,
+     "z_tol": 0.005
+    },
+    "steps": [
+     {
+      "ok": true,
+      "result": "measured",
+      "travel_m": -0.0998,
+      "expect_m": -0.1,
+      "tol_m": 0.03,
+      "body": "/World/TaskArea/Stations/AClass/CryoBox25/cryo_lid",
+      "axis_world": [
+       1.0,
+       0.0,
+       0.0
+      ],
+      "terminal": false,
+      "terminal_hit": true,
+      "ever_seen": true
+     },
+     {
+      "ok": true,
+      "result": "measured",
+      "pos": [
+       -0.7539,
+       0.1882,
+       0.8717
+      ],
+      "dxy": [
+       0.0,
+       0.0
+      ],
+      "dz": -0.002,
+      "xy_tol": 0.03,
+      "z_tol": 0.005
+     }
+    ],
+    "n_unmeasured": 0
+   }
+  },
+  {
+   "id": "spatial_09",
+   "suite": "spatial",
+   "language": "把50 mL 离心管从A 号管架大管位的第 A02 位取出来，放进B 号管架大管位的第 B01 位。",
+   "verdict": "well-formed",
+   "ejected": null,
+   "detail": {
+    "ok": true,
+    "result": "measured",
+    "pos": [
+     -1.3841,
+     -1.7582,
+     0.9035
+    ],
+    "dxy": [
+     0.0013,
+     0.0012
+    ],
+    "dz": 0.0212,
+    "xy_tol": 0.012,
+    "z_tol": 0.024
+   }
+  },
+  {
+   "id": "object_00",
+   "suite": "object",
+   "language": "打开计数仪仓盖。 把1.5 mL 微量离心管从60 位离心管架的第 R01_C00 位取出来，放进计数仪样品托的第 TraySlot 位。",
+   "verdict": "well-formed",
+   "ejected": null,
+   "detail": {
+    "ok": true,
+    "result": "last_step",
+    "n_steps": 2,
+    "all_steps_ok": true,
+    "first": {
+     "ok": true,
+     "result": "measured",
+     "angle_deg": -100.0,
+     "expect_deg": -100.0,
+     "tol_deg": 15.0,
+     "lid": "/World/TaskArea/Stations/AClass/CellCounter/cnt_lid",
+     "axis_world": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "terminal": false,
+     "terminal_hit": true,
+     "ever_seen": true,
+     "caveat": "绕轴角由件四元数相对 body0 推得（v01.5 起，链式关节不再叠加母件转角）；按大小判，符号见 angle_deg"
+    },
+    "last": {
+     "ok": true,
+     "result": "measured",
+     "pos": [
+      -0.78,
+      -0.08,
+      1.0867
+     ],
+     "dxy": [
+      0.0,
+      0.0
+     ],
+     "dz": 0.0,
+     "xy_tol": 0.01,
+     "z_tol": 0.03
+    },
+    "steps": [
+     {
+      "ok": true,
+      "result": "measured",
+      "angle_deg": -100.0,
+      "expect_deg": -100.0,
+      "tol_deg": 15.0,
+      "lid": "/World/TaskArea/Stations/AClass/CellCounter/cnt_lid",
+      "axis_world": [
+       1.0,
+       0.0,
+       0.0
+      ],
+      "terminal": false,
+      "terminal_hit": true,
+      "ever_seen": true,
+      "caveat": "绕轴角由件四元数相对 body0 推得（v01.5 起，链式关节不再叠加母件转角）；按大小判，符号见 angle_deg"
+     },
+     {
+      "ok": true,
+      "result": "measured",
+      "pos": [
+       -0.78,
+       -0.08,
+       1.0867
+      ],
+      "dxy": [
+       0.0,
+       0.0
+      ],
+      "dz": 0.0,
+      "xy_tol": 0.01,
+      "z_tol": 0.03
+     }
+    ],
+    "n_unmeasured": 0
+   }
+  },
+  {
+   "id": "object_01",
+   "suite": "object",
+   "language": "打开冻存盒滑盖。 打开液氮罐盖。 把冻存管从25 位冻存盒的第 BoxSlots_10 位取出来，放进液氮罐提筒位的第 Canister_03 位。",
+   "verdict": "well-formed",
+   "ejected": null,
+   "detail": {
+    "ok": true,
+    "result": "last_step",
+    "n_steps": 3,
+    "all_steps_ok": true,
+    "first": {
+     "ok": true,
+     "result": "measured",
+     "travel_m": -0.1,
+     "expect_m": -0.1,
+     "tol_m": 0.03,
+     "body": "/World/TaskArea/Stations/AClass/CryoBox25/cryo_lid",
+     "axis_world": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "terminal": false,
+     "terminal_hit": true,
+     "ever_seen": true
+    },
+    "last": {
+     "ok": true,
+     "result": "measured",
+     "pos": [
+      -0.755,
+      -0.52,
+      1.2117
+     ],
+     "dxy": [
+      0.0,
+      0.0
+     ],
+     "dz": 0.0,
+     "xy_tol": 0.012,
+     "z_tol": 0.03
+    },
+    "steps": [
+     {
+      "ok": true,
+      "result": "measured",
+      "travel_m": -0.1,
+      "expect_m": -0.1,
+      "tol_m": 0.03,
+      "body": "/World/TaskArea/Stations/AClass/CryoBox25/cryo_lid",
+      "axis_world": [
+       1.0,
+       0.0,
+       0.0
+      ],
+      "terminal": false,
+      "terminal_hit": true,
+      "ever_seen": true
+     },
+     {
+      "ok": true,
+      "result": "measured",
+      "angle_deg": 119.45,
+      "expect_deg": 120.0,
+      "tol_deg": 20.0,
+      "lid": "/World/TaskArea/Stations/AClass/LN2Dewar/dewar_lid",
+      "axis_world": [
+       0.0,
+       0.0,
+       1.0
+      ],
+      "terminal": false,
+      "terminal_hit": true,
+      "ever_seen": true,
+      "caveat": "绕轴角由件四元数相对 body0 推得（v01.5 起，链式关节不再叠加母件转角）；按大小判，符号见 angle_deg"
+     },
+     {
+      "ok": true,
+      "result": "measured",
+      "pos": [
+       -0.755,
+       -0.52,
+       1.2117
+      ],
+      "dxy": [
+       0.0,
+       0.0
+      ],
+      "dz": 0.0,
+      "xy_tol": 0.012,
+      "z_tol": 0.03
+     }
+    ],
+    "n_unmeasured": 0
+   }
+  },
+  {
+   "id": "object_02",
+   "suite": "object",
+   "language": "把1.5 mL 微量离心管从60 位离心管架的第 R03_C11 位取出来，放进A 号管架小管位的第 B03 位。",
+   "verdict": "well-formed",
+   "ejected": null,
+   "detail": {
+    "ok": true,
+    "result": "measured",
+    "pos": [
+     -1.6402,
+     -1.4482,
+     0.8779
+    ],
+    "dxy": [
+     0.0,
+     0.0
+    ],
+    "dz": -0.0,
+    "xy_tol": 0.012,
+    "z_tol": 0.03
+   }
+  },
+  {
+   "id": "object_03",
+   "suite": "object",
+   "language": "打开计数仪仓盖。 把1.5 mL 微量离心管从60 位离心管架的第 R02_C02 位取出来，放进计数仪样品托的第 TraySlot 位。",
+   "verdict": "well-formed",
+   "ejected": null,
+   "detail": {
+    "ok": true,
+    "result": "last_step",
+    "n_steps": 2,
+    "all_steps_ok": true,
+    "first": {
+     "ok": true,
+     "result": "measured",
+     "angle_deg": -100.0,
+     "expect_deg": -100.0,
+     "tol_deg": 15.0,
+     "lid": "/World/TaskArea/Stations/AClass/CellCounter/cnt_lid",
+     "axis_world": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "terminal": false,
+     "terminal_hit": true,
+     "ever_seen": true,
+     "caveat": "绕轴角由件四元数相对 body0 推得（v01.5 起，链式关节不再叠加母件转角）；按大小判，符号见 angle_deg"
+    },
+    "last": {
+     "ok": true,
+     "result": "measured",
+     "pos": [
+      -0.78,
+      -0.08,
+      1.0867
+     ],
+     "dxy": [
+      0.0,
+      0.0
+     ],
+     "dz": 0.0,
+     "xy_tol": 0.01,
+     "z_tol": 0.03
+    },
+    "steps": [
+     {
+      "ok": true,
+      "result": "measured",
+      "angle_deg": -100.0,
+      "expect_deg": -100.0,
+      "tol_deg": 15.0,
+      "lid": "/World/TaskArea/Stations/AClass/CellCounter/cnt_lid",
+      "axis_world": [
+       1.0,
+       0.0,
+       0.0
+      ],
+      "terminal": false,
+      "terminal_hit": true,
+      "ever_seen": true,
+      "caveat": "绕轴角由件四元数相对 body0 推得（v01.5 起，链式关节不再叠加母件转角）；按大小判，符号见 angle_deg"
+     },
+     {
+      "ok": true,
+      "result": "measured",
+      "pos": [
+       -0.78,
+       -0.08,
+       1.0867
+      ],
+      "dxy": [
+       0.0,
+       0.0
+      ],
+      "dz": 0.0,
+      "xy_tol": 0.01,
+      "z_tol": 0.03
+     }
+    ],
+    "n_unmeasured": 0
+   }
+  },
+  {
+   "id": "object_04",
+   "suite": "object",
+   "language": "把100 mm 培养皿拿起来，放到实验台面空着的地方。",
+   "verdict": "well-formed",
+   "ejected": null,
+   "detail": {
+    "ok": true,
+    "result": "measured",
+    "pos": [
+     -1.6148,
+     -0.6727,
+     0.8717
+    ],
+    "dxy": [
+     0.0,
+     0.0
+    ],
+    "dz": -0.002,
+    "xy_tol": 0.03,
+    "z_tol": 0.005
+   }
+  },
+  {
+   "id": "object_05",
+   "suite": "object",
+   "language": "把50 mL 离心管从A 号管架大管位的第 A05 位取出来，放进B 号管架大管位的第 B02 位。",
+   "verdict": "well-formed",
+   "ejected": null,
+   "detail": {
+    "ok": true,
+    "result": "measured",
+    "pos": [
+     -1.3851,
+     -1.7222,
+     0.8968
+    ],
+    "dxy": [
+     0.0003,
+     0.0012
+    ],
+    "dz": 0.0145,
+    "xy_tol": 0.012,
+    "z_tol": 0.024
+   }
+  },
+  {
+   "id": "object_06",
+   "suite": "object",
+   "language": "打开生物安全柜前窗。 打开CO2 培养箱箱门。 把100 mm 培养皿从生物安全柜台面的第 WorkSlots_01 位取出来，放进CO2 培养箱下层搁板的第 ShelfLowerSlots_01 位。",
+   "verdict": "well-formed",
+   "ejected": null,
+   "detail": {
+    "ok": true,
+    "result": "last_step",
+    "n_steps": 3,
+    "all_steps_ok": true,
+    "first": {
+     "ok": true,
+     "result": "measured",
+     "travel_m": 0.1563,
+     "expect_m": 0.16,
+     "tol_m": 0.03,
+     "body": "/World/TaskArea/Stations/AClass/BiosafetyCabinet/sash",
+     "axis_world": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "terminal": false,
+     "terminal_hit": true,
+     "ever_seen": true
+    },
+    "last": {
+     "ok": true,
+     "result": "measured",
+     "pos": [
+      -1.72,
+      -0.14,
+      1.0777
+     ],
+     "dxy": [
+      0.0,
+      0.0
+     ],
+     "dz": -0.0,
+     "xy_tol": 0.012,
+     "z_tol": 0.03
+    },
+    "steps": [
+     {
+      "ok": true,
+      "result": "measured",
+      "travel_m": 0.1563,
+      "expect_m": 0.16,
+      "tol_m": 0.03,
+      "body": "/World/TaskArea/Stations/AClass/BiosafetyCabinet/sash",
+      "axis_world": [
+       0.0,
+       0.0,
+       1.0
+      ],
+      "terminal": false,
+      "terminal_hit": true,
+      "ever_seen": true
+     },
+     {
+      "ok": true,
+      "result": "measured",
+      "angle_deg": -99.75,
+      "expect_deg": -100.0,
+      "tol_deg": 20.0,
+      "lid": "/World/TaskArea/Stations/AClass/Co2Incubator/door",
+      "axis_world": [
+       0.0,
+       0.0,
+       1.0
+      ],
+      "terminal": false,
+      "terminal_hit": true,
+      "ever_seen": true,
+      "caveat": "绕轴角由件四元数相对 body0 推得（v01.5 起，链式关节不再叠加母件转角）；按大小判，符号见 angle_deg"
+     },
+     {
+      "ok": true,
+      "result": "measured",
+      "pos": [
+       -1.72,
+       -0.14,
+       1.0777
+      ],
+      "dxy": [
+       0.0,
+       0.0
+      ],
+      "dz": -0.0,
+      "xy_tol": 0.012,
+      "z_tol": 0.03
+     }
+    ],
+    "n_unmeasured": 0
+   }
+  },
+  {
+   "id": "object_07",
+   "suite": "object",
+   "language": "打开生物安全柜前窗。 打开CO2 培养箱箱门。 把96 孔板从生物安全柜台面的第 WorkSlots_02 位取出来，放进CO2 培养箱上层搁板的第 ShelfUpperSlots_02 位。",
+   "verdict": "well-formed",
+   "ejected": null,
+   "detail": {
+    "ok": true,
+    "result": "last_step",
+    "n_steps": 3,
+    "all_steps_ok": true,
+    "first": {
+     "ok": true,
+     "result": "measured",
+     "travel_m": 0.1563,
+     "expect_m": 0.16,
+     "tol_m": 0.03,
+     "body": "/World/TaskArea/Stations/AClass/BiosafetyCabinet/sash",
+     "axis_world": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "terminal": false,
+     "terminal_hit": true,
+     "ever_seen": true
+    },
+    "last": {
+     "ok": true,
+     "result": "measured",
+     "pos": [
+      -1.57,
+      -0.14,
+      1.2878
+     ],
+     "dxy": [
+      0.0,
+      0.0
+     ],
+     "dz": 0.0,
+     "xy_tol": 0.012,
+     "z_tol": 0.03
+    },
+    "steps": [
+     {
+      "ok": true,
+      "result": "measured",
+      "travel_m": 0.1563,
+      "expect_m": 0.16,
+      "tol_m": 0.03,
+      "body": "/World/TaskArea/Stations/AClass/BiosafetyCabinet/sash",
+      "axis_world": [
+       0.0,
+       0.0,
+       1.0
+      ],
+      "terminal": false,
+      "terminal_hit": true,
+      "ever_seen": true
+     },
+     {
+      "ok": true,
+      "result": "measured",
+      "angle_deg": -99.75,
+      "expect_deg": -100.0,
+      "tol_deg": 20.0,
+      "lid": "/World/TaskArea/Stations/AClass/Co2Incubator/door",
+      "axis_world": [
+       0.0,
+       0.0,
+       1.0
+      ],
+      "terminal": false,
+      "terminal_hit": true,
+      "ever_seen": true,
+      "caveat": "绕轴角由件四元数相对 body0 推得（v01.5 起，链式关节不再叠加母件转角）；按大小判，符号见 angle_deg"
+     },
+     {
+      "ok": true,
+      "result": "measured",
+      "pos": [
+       -1.57,
+       -0.14,
+       1.2878
+      ],
+      "dxy": [
+       0.0,
+       0.0
+      ],
+      "dz": 0.0,
+      "xy_tol": 0.012,
+      "z_tol": 0.03
+     }
+    ],
+    "n_unmeasured": 0
+   }
+  },
+  {
+   "id": "object_08",
+   "suite": "object",
+   "language": "打开冻存盒滑盖。 打开液氮罐盖。 把冻存管从25 位冻存盒的第 BoxSlots_00 位取出来，放进液氮罐提筒位的第 Canister_01 位。",
+   "verdict": "well-formed",
+   "ejected": null,
+   "detail": {
+    "ok": true,
+    "result": "last_step",
+    "n_steps": 3,
+    "all_steps_ok": true,
+    "first": {
+     "ok": true,
+     "result": "measured",
+     "travel_m": -0.1,
+     "expect_m": -0.1,
+     "tol_m": 0.03,
+     "body": "/World/TaskArea/Stations/AClass/CryoBox25/cryo_lid",
+     "axis_world": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "terminal": false,
+     "terminal_hit": true,
+     "ever_seen": true
+    },
+    "last": {
+     "ok": true,
+     "result": "measured",
+     "pos": [
+      -0.6725,
+      -0.4724,
+      1.2117
+     ],
+     "dxy": [
+      0.0,
+      0.0
+     ],
+     "dz": 0.0,
+     "xy_tol": 0.012,
+     "z_tol": 0.03
+    },
+    "steps": [
+     {
+      "ok": true,
+      "result": "measured",
+      "travel_m": -0.1,
+      "expect_m": -0.1,
+      "tol_m": 0.03,
+      "body": "/World/TaskArea/Stations/AClass/CryoBox25/cryo_lid",
+      "axis_world": [
+       1.0,
+       0.0,
+       0.0
+      ],
+      "terminal": false,
+      "terminal_hit": true,
+      "ever_seen": true
+     },
+     {
+      "ok": true,
+      "result": "measured",
+      "angle_deg": 119.0,
+      "expect_deg": 120.0,
+      "tol_deg": 20.0,
+      "lid": "/World/TaskArea/Stations/AClass/LN2Dewar/dewar_lid",
+      "axis_world": [
+       0.0,
+       0.0,
+       1.0
+      ],
+      "terminal": false,
+      "terminal_hit": true,
+      "ever_seen": true,
+      "caveat": "绕轴角由件四元数相对 body0 推得（v01.5 起，链式关节不再叠加母件转角）；按大小判，符号见 angle_deg"
+     },
+     {
+      "ok": true,
+      "result": "measured",
+      "pos": [
+       -0.6725,
+       -0.4724,
+       1.2117
+      ],
+      "dxy": [
+       0.0,
+       0.0
+      ],
+      "dz": 0.0,
+      "xy_tol": 0.012,
+      "z_tol": 0.03
+     }
+    ],
+    "n_unmeasured": 0
+   }
+  },
+  {
+   "id": "object_09",
+   "suite": "object",
+   "language": "把100 mm 培养皿拿起来，放到实验台面空着的地方。",
+   "verdict": "well-formed",
+   "ejected": null,
+   "detail": {
+    "ok": true,
+    "result": "measured",
+    "pos": [
+     -1.2148,
+     0.2873,
+     0.8717
+    ],
+    "dxy": [
+     0.0,
+     0.0
+    ],
+    "dz": -0.002,
+    "xy_tol": 0.03,
+    "z_tol": 0.005
+   }
+  },
+  {
+   "id": "goal_00",
+   "suite": "goal",
+   "language": "把1.5 mL 微量离心管从60 位离心管架取出来，放进试剂槽内。",
+   "verdict": "well-formed",
+   "ejected": null,
+   "detail": {
+    "ok": true,
+    "result": "measured",
+    "pos": [
+     -1.6498,
+     -0.3598,
+     0.8737
+    ],
+    "dxy": [
+     0.0,
+     0.0
+    ],
+    "dz": -0.0023,
+    "xy_tol": 0.0116,
+    "z_tol": 0.005
+   }
+  },
+  {
+   "id": "goal_01",
+   "suite": "goal",
+   "language": "把200 µL 枪头从96 位枪头架取出来，放进100 mm 皿内。",
+   "verdict": "well-formed",
+   "ejected": null,
+   "detail": {
+    "ok": true,
+    "result": "measured",
+    "pos": [
+     -1.6426,
+     -0.5495,
+     0.8781
+    ],
+    "dxy": [
+     0.001,
+     0.0
+    ],
+    "dz": 0.0001,
+    "xy_tol": 0.03,
+    "z_tol": 0.012
+   }
+  },
+  {
+   "id": "goal_02",
+   "suite": "goal",
+   "language": "打开生物安全柜前窗。 打开CO2 培养箱箱门。 把100 mm 培养皿从生物安全柜台面的第 WorkSlots_01 位取出来，放进CO2 培养箱下层搁板的第 ShelfLowerSlots_02 位。",
+   "verdict": "well-formed",
+   "ejected": null,
+   "detail": {
+    "ok": true,
+    "result": "last_step",
+    "n_steps": 3,
+    "all_steps_ok": true,
+    "first": {
+     "ok": true,
+     "result": "measured",
+     "travel_m": 0.1563,
+     "expect_m": 0.16,
+     "tol_m": 0.03,
+     "body": "/World/TaskArea/Stations/AClass/BiosafetyCabinet/sash",
+     "axis_world": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "terminal": false,
+     "terminal_hit": true,
+     "ever_seen": true
+    },
+    "last": {
+     "ok": true,
+     "result": "measured",
+     "pos": [
+      -1.57,
+      -0.14,
+      1.0777
+     ],
+     "dxy": [
+      0.0,
+      0.0
+     ],
+     "dz": -0.0,
+     "xy_tol": 0.012,
+     "z_tol": 0.03
+    },
+    "steps": [
+     {
+      "ok": true,
+      "result": "measured",
+      "travel_m": 0.1563,
+      "expect_m": 0.16,
+      "tol_m": 0.03,
+      "body": "/World/TaskArea/Stations/AClass/BiosafetyCabinet/sash",
+      "axis_world": [
+       0.0,
+       0.0,
+       1.0
+      ],
+      "terminal": false,
+      "terminal_hit": true,
+      "ever_seen": true
+     },
+     {
+      "ok": true,
+      "result": "measured",
+      "angle_deg": -99.69,
+      "expect_deg": -100.0,
+      "tol_deg": 20.0,
+      "lid": "/World/TaskArea/Stations/AClass/Co2Incubator/door",
+      "axis_world": [
+       0.0,
+       0.0,
+       1.0
+      ],
+      "terminal": false,
+      "terminal_hit": true,
+      "ever_seen": true,
+      "caveat": "绕轴角由件四元数相对 body0 推得（v01.5 起，链式关节不再叠加母件转角）；按大小判，符号见 angle_deg"
+     },
+     {
+      "ok": true,
+      "result": "measured",
+      "pos": [
+       -1.57,
+       -0.14,
+       1.0777
+      ],
+      "dxy": [
+       0.0,
+       0.0
+      ],
+      "dz": -0.0,
+      "xy_tol": 0.012,
+      "z_tol": 0.03
+     }
+    ],
+    "n_unmeasured": 0
+   }
+  },
+  {
+   "id": "goal_03",
+   "suite": "goal",
+   "language": "打开冻存盒滑盖。 打开液氮罐盖。 把冻存管从25 位冻存盒的第 BoxSlots_00 位取出来，放进液氮罐提筒位的第 Canister_04 位。",
+   "verdict": "well-formed",
+   "ejected": null,
+   "detail": {
+    "ok": true,
+    "result": "last_step",
+    "n_steps": 3,
+    "all_steps_ok": true,
+    "first": {
+     "ok": true,
+     "result": "measured",
+     "travel_m": -0.1,
+     "expect_m": -0.1,
+     "tol_m": 0.03,
+     "body": "/World/TaskArea/Stations/AClass/CryoBox25/cryo_lid",
+     "axis_world": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "terminal": false,
+     "terminal_hit": true,
+     "ever_seen": true
+    },
+    "last": {
+     "ok": true,
+     "result": "measured",
+     "pos": [
+      -0.7275,
+      -0.5676,
+      1.2117
+     ],
+     "dxy": [
+      0.0,
+      0.0
+     ],
+     "dz": 0.0,
+     "xy_tol": 0.012,
+     "z_tol": 0.03
+    },
+    "steps": [
+     {
+      "ok": true,
+      "result": "measured",
+      "travel_m": -0.1,
+      "expect_m": -0.1,
+      "tol_m": 0.03,
+      "body": "/World/TaskArea/Stations/AClass/CryoBox25/cryo_lid",
+      "axis_world": [
+       1.0,
+       0.0,
+       0.0
+      ],
+      "terminal": false,
+      "terminal_hit": true,
+      "ever_seen": true
+     },
+     {
+      "ok": true,
+      "result": "measured",
+      "angle_deg": 119.45,
+      "expect_deg": 120.0,
+      "tol_deg": 20.0,
+      "lid": "/World/TaskArea/Stations/AClass/LN2Dewar/dewar_lid",
+      "axis_world": [
+       0.0,
+       0.0,
+       1.0
+      ],
+      "terminal": false,
+      "terminal_hit": true,
+      "ever_seen": true,
+      "caveat": "绕轴角由件四元数相对 body0 推得（v01.5 起，链式关节不再叠加母件转角）；按大小判，符号见 angle_deg"
+     },
+     {
+      "ok": true,
+      "result": "measured",
+      "pos": [
+       -0.7275,
+       -0.5676,
+       1.2117
+      ],
+      "dxy": [
+       0.0,
+       0.0
+      ],
+      "dz": 0.0,
+      "xy_tol": 0.012,
+      "z_tol": 0.03
+     }
+    ],
+    "n_unmeasured": 0
+   }
+  },
+  {
+   "id": "goal_04",
+   "suite": "goal",
+   "language": "把冻存管拿起来，放进100 mm 皿内。",
+   "verdict": "well-formed",
+   "ejected": null,
+   "detail": {
+    "ok": true,
+    "result": "measured",
+    "pos": [
+     -1.6081,
+     -0.549,
+     0.8737
+    ],
+    "dxy": [
+     0.0,
+     0.0
+    ],
+    "dz": -0.0023,
+    "xy_tol": 0.026,
+    "z_tol": 0.005
+   }
+  },
+  {
+   "id": "goal_05",
+   "suite": "goal",
+   "language": "打开冻存盒滑盖。 把冻存管从25 位冻存盒取出来，放到实验台面空着的地方。",
+   "verdict": "well-formed",
+   "ejected": null,
+   "detail": {
+    "ok": true,
+    "result": "last_step",
+    "n_steps": 2,
+    "all_steps_ok": true,
+    "first": {
+     "ok": true,
+     "result": "measured",
+     "travel_m": -0.0994,
+     "expect_m": -0.1,
+     "tol_m": 0.03,
+     "body": "/World/TaskArea/Stations/AClass/CryoBox25/cryo_lid",
+     "axis_world": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "terminal": false,
+     "terminal_hit": true,
+     "ever_seen": true
+    },
+    "last": {
+     "ok": true,
+     "result": "measured",
+     "pos": [
+      -0.894,
+      0.3082,
+      0.8717
+     ],
+     "dxy": [
+      0.0001,
+      0.0
+     ],
+     "dz": -0.002,
+     "xy_tol": 0.03,
+     "z_tol": 0.005
+    },
+    "steps": [
+     {
+      "ok": true,
+      "result": "measured",
+      "travel_m": -0.0994,
+      "expect_m": -0.1,
+      "tol_m": 0.03,
+      "body": "/World/TaskArea/Stations/AClass/CryoBox25/cryo_lid",
+      "axis_world": [
+       1.0,
+       0.0,
+       0.0
+      ],
+      "terminal": false,
+      "terminal_hit": true,
+      "ever_seen": true
+     },
+     {
+      "ok": true,
+      "result": "measured",
+      "pos": [
+       -0.894,
+       0.3082,
+       0.8717
+      ],
+      "dxy": [
+       0.0001,
+       0.0
+      ],
+      "dz": -0.002,
+      "xy_tol": 0.03,
+      "z_tol": 0.005
+     }
+    ],
+    "n_unmeasured": 0
+   }
+  },
+  {
+   "id": "goal_06",
+   "suite": "goal",
+   "language": "打开生物安全柜前窗。 打开CO2 培养箱箱门。 把100 mm 培养皿从生物安全柜台面的第 WorkSlots_01 位取出来，放进CO2 培养箱下层搁板的第 ShelfLowerSlots_01 位。",
+   "verdict": "well-formed",
+   "ejected": null,
+   "detail": {
+    "ok": true,
+    "result": "last_step",
+    "n_steps": 3,
+    "all_steps_ok": true,
+    "first": {
+     "ok": true,
+     "result": "measured",
+     "travel_m": 0.1563,
+     "expect_m": 0.16,
+     "tol_m": 0.03,
+     "body": "/World/TaskArea/Stations/AClass/BiosafetyCabinet/sash",
+     "axis_world": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "terminal": false,
+     "terminal_hit": true,
+     "ever_seen": true
+    },
+    "last": {
+     "ok": true,
+     "result": "measured",
+     "pos": [
+      -1.72,
+      -0.14,
+      1.0777
+     ],
+     "dxy": [
+      0.0,
+      0.0
+     ],
+     "dz": -0.0,
+     "xy_tol": 0.012,
+     "z_tol": 0.03
+    },
+    "steps": [
+     {
+      "ok": true,
+      "result": "measured",
+      "travel_m": 0.1563,
+      "expect_m": 0.16,
+      "tol_m": 0.03,
+      "body": "/World/TaskArea/Stations/AClass/BiosafetyCabinet/sash",
+      "axis_world": [
+       0.0,
+       0.0,
+       1.0
+      ],
+      "terminal": false,
+      "terminal_hit": true,
+      "ever_seen": true
+     },
+     {
+      "ok": true,
+      "result": "measured",
+      "angle_deg": -99.75,
+      "expect_deg": -100.0,
+      "tol_deg": 20.0,
+      "lid": "/World/TaskArea/Stations/AClass/Co2Incubator/door",
+      "axis_world": [
+       0.0,
+       0.0,
+       1.0
+      ],
+      "terminal": false,
+      "terminal_hit": true,
+      "ever_seen": true,
+      "caveat": "绕轴角由件四元数相对 body0 推得（v01.5 起，链式关节不再叠加母件转角）；按大小判，符号见 angle_deg"
+     },
+     {
+      "ok": true,
+      "result": "measured",
+      "pos": [
+       -1.72,
+       -0.14,
+       1.0777
+      ],
+      "dxy": [
+       0.0,
+       0.0
+      ],
+      "dz": -0.0,
+      "xy_tol": 0.012,
+      "z_tol": 0.03
+     }
+    ],
+    "n_unmeasured": 0
+   }
+  },
+  {
+   "id": "goal_07",
+   "suite": "goal",
+   "language": "把冻存管拿起来，放进试剂槽内。",
+   "verdict": "well-formed",
+   "ejected": null,
+   "detail": {
+    "ok": true,
+    "result": "measured",
+    "pos": [
+     -1.6506,
+     -0.3606,
+     0.8737
+    ],
+    "dxy": [
+     0.0,
+     0.0
+    ],
+    "dz": -0.0023,
+    "xy_tol": 0.012,
+    "z_tol": 0.005
+   }
+  },
+  {
+   "id": "goal_08",
+   "suite": "goal",
+   "language": "把1.5 mL 微量离心管从60 位离心管架的第 R02_C06 位取出来，放进B 号管架小管位的第 B02 位。",
+   "verdict": "well-formed",
+   "ejected": null,
+   "detail": {
+    "ok": true,
+    "result": "measured",
+    "pos": [
+     -1.4034,
+     -1.7414,
+     0.8779
+    ],
+    "dxy": [
+     0.0,
+     0.0
+    ],
+    "dz": 0.0,
+    "xy_tol": 0.012,
+    "z_tol": 0.03
+   }
+  },
+  {
+   "id": "goal_09",
+   "suite": "goal",
+   "language": "把200 µL 枪头从96 位枪头架取出来，放进100 mm 皿内。",
+   "verdict": "well-formed",
+   "ejected": null,
+   "detail": {
+    "ok": true,
+    "result": "measured",
+    "pos": [
+     -1.6421,
+     -0.5408,
+     0.8781
+    ],
+    "dxy": [
+     0.0005,
+     0.0087
+    ],
+    "dz": 0.0001,
+    "xy_tol": 0.03,
+    "z_tol": 0.012
+   }
+  },
+  {
+   "id": "long_horizon_00",
+   "suite": "long_horizon",
+   "language": "打开液氮罐盖。 → 打开冻存盒滑盖。 → 把冻存管从25 位冻存盒的第 BoxSlots_02 位取出来，放进液氮罐提筒位的第 Canister_01 位。",
+   "verdict": "well-formed",
+   "ejected": null,
+   "detail": {
+    "ok": true,
+    "result": "last_step",
+    "n_steps": 3,
+    "all_steps_ok": true,
+    "first": {
+     "ok": true,
+     "result": "measured",
+     "angle_deg": 119.35,
+     "expect_deg": 120.0,
+     "tol_deg": 20.0,
+     "lid": "/World/TaskArea/Stations/AClass/LN2Dewar/dewar_lid",
+     "axis_world": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "terminal": false,
+     "terminal_hit": true,
+     "ever_seen": true,
+     "caveat": "绕轴角由件四元数相对 body0 推得（v01.5 起，链式关节不再叠加母件转角）；按大小判，符号见 angle_deg"
+    },
+    "last": {
+     "ok": true,
+     "result": "measured",
+     "pos": [
+      -0.6725,
+      -0.4724,
+      1.2117
+     ],
+     "dxy": [
+      0.0,
+      0.0
+     ],
+     "dz": 0.0,
+     "xy_tol": 0.012,
+     "z_tol": 0.03
+    },
+    "steps": [
+     {
+      "ok": true,
+      "result": "measured",
+      "angle_deg": 119.35,
+      "expect_deg": 120.0,
+      "tol_deg": 20.0,
+      "lid": "/World/TaskArea/Stations/AClass/LN2Dewar/dewar_lid",
+      "axis_world": [
+       0.0,
+       0.0,
+       1.0
+      ],
+      "terminal": false,
+      "terminal_hit": true,
+      "ever_seen": true,
+      "caveat": "绕轴角由件四元数相对 body0 推得（v01.5 起，链式关节不再叠加母件转角）；按大小判，符号见 angle_deg"
+     },
+     {
+      "ok": true,
+      "result": "measured",
+      "travel_m": -0.0991,
+      "expect_m": -0.1,
+      "tol_m": 0.03,
+      "body": "/World/TaskArea/Stations/AClass/CryoBox25/cryo_lid",
+      "axis_world": [
+       1.0,
+       0.0,
+       0.0
+      ],
+      "terminal": false,
+      "terminal_hit": true,
+      "ever_seen": true
+     },
+     {
+      "ok": true,
+      "result": "measured",
+      "pos": [
+       -0.6725,
+       -0.4724,
+       1.2117
+      ],
+      "dxy": [
+       0.0,
+       0.0
+      ],
+      "dz": 0.0,
+      "xy_tol": 0.012,
+      "z_tol": 0.03
+     }
+    ],
+    "n_unmeasured": 0
+   }
+  },
+  {
+   "id": "long_horizon_01",
+   "suite": "long_horizon",
+   "language": "打开生物安全柜前窗。 → 把100 mm 培养皿从实验台面取出来，放进生物安全柜台面的第 WorkSlots_12 位。 → 把生物安全柜前窗关上。",
+   "verdict": "well-formed",
+   "ejected": null,
+   "detail": {
+    "ok": true,
+    "result": "last_step",
+    "n_steps": 3,
+    "all_steps_ok": true,
+    "first": {
+     "ok": true,
+     "result": "measured",
+     "travel_m": 0.0,
+     "expect_m": 0.16,
+     "tol_m": 0.03,
+     "body": "/World/TaskArea/Stations/AClass/BiosafetyCabinet/sash",
+     "axis_world": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "terminal": false,
+     "terminal_hit": false,
+     "ever_seen": true
+    },
+    "last": {
+     "ok": true,
+     "result": "measured",
+     "travel_m": 0.0,
+     "expect_m": 0.0,
+     "tol_m": 0.03,
+     "body": "/World/TaskArea/Stations/AClass/BiosafetyCabinet/sash",
+     "axis_world": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "terminal": true,
+     "terminal_hit": true,
+     "ever_seen": true
+    },
+    "steps": [
+     {
+      "ok": true,
+      "result": "measured",
+      "travel_m": 0.0,
+      "expect_m": 0.16,
+      "tol_m": 0.03,
+      "body": "/World/TaskArea/Stations/AClass/BiosafetyCabinet/sash",
+      "axis_world": [
+       0.0,
+       0.0,
+       1.0
+      ],
+      "terminal": false,
+      "terminal_hit": false,
+      "ever_seen": true
+     },
+     {
+      "ok": true,
+      "result": "measured",
+      "pos": [
+       -0.86,
+       0.8,
+       0.9567
+      ],
+      "dxy": [
+       0.0,
+       0.0
+      ],
+      "dz": -0.0,
+      "xy_tol": 0.012,
+      "z_tol": 0.024
+     },
+     {
+      "ok": true,
+      "result": "measured",
+      "travel_m": 0.0,
+      "expect_m": 0.0,
+      "tol_m": 0.03,
+      "body": "/World/TaskArea/Stations/AClass/BiosafetyCabinet/sash",
+      "axis_world": [
+       0.0,
+       0.0,
+       1.0
+      ],
+      "terminal": true,
+      "terminal_hit": true,
+      "ever_seen": true
+     }
+    ],
+    "n_unmeasured": 0
+   }
+  },
+  {
+   "id": "long_horizon_02",
+   "suite": "long_horizon",
+   "language": "打开C1000 机盖。 → 压下C1000 压杆。 → 把C1000 机盖关上。",
+   "verdict": "well-formed",
+   "ejected": null,
+   "detail": {
+    "ok": true,
+    "result": "last_step",
+    "n_steps": 3,
+    "all_steps_ok": true,
+    "first": {
+     "ok": true,
+     "result": "measured",
+     "angle_deg": -0.04,
+     "expect_deg": -108.86,
+     "tol_deg": 25.0,
+     "lid": "/World/TaskArea/Stations/ThermalCycler/body/lid",
+     "axis_world": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "terminal": false,
+     "terminal_hit": false,
+     "ever_seen": true,
+     "caveat": "绕轴角由件四元数相对 body0 推得（v01.5 起，链式关节不再叠加母件转角）；按大小判，符号见 angle_deg"
+    },
+    "last": {
+     "ok": true,
+     "result": "measured",
+     "angle_deg": -0.04,
+     "expect_deg": 0.0,
+     "tol_deg": 25.0,
+     "lid": "/World/TaskArea/Stations/ThermalCycler/body/lid",
+     "axis_world": [
+      -0.0,
+      -1.0,
+      -0.0
+     ],
+     "terminal": true,
+     "terminal_hit": true,
+     "ever_seen": true,
+     "caveat": "绕轴角由件四元数相对 body0 推得（v01.5 起，链式关节不再叠加母件转角）；按大小判，符号见 angle_deg"
+    },
+    "steps": [
+     {
+      "ok": true,
+      "result": "measured",
+      "angle_deg": -0.04,
+      "expect_deg": -108.86,
+      "tol_deg": 25.0,
+      "lid": "/World/TaskArea/Stations/ThermalCycler/body/lid",
+      "axis_world": [
+       -0.0,
+       -1.0,
+       -0.0
+      ],
+      "terminal": false,
+      "terminal_hit": false,
+      "ever_seen": true,
+      "caveat": "绕轴角由件四元数相对 body0 推得（v01.5 起，链式关节不再叠加母件转角）；按大小判，符号见 angle_deg"
+     },
+     {
+      "ok": true,
+      "result": "measured",
+      "angle_deg": -53.85,
+      "expect_deg": -53.86,
+      "tol_deg": 15.0,
+      "lid": "/World/TaskArea/Stations/ThermalCycler/body/lid_lever",
+      "axis_world": [
+       -0.0,
+       -1.0,
+       -0.0
+      ],
+      "terminal": false,
+      "terminal_hit": true,
+      "ever_seen": true,
+      "caveat": "绕轴角由件四元数相对 body0 推得（v01.5 起，链式关节不再叠加母件转角）；按大小判，符号见 angle_deg"
+     },
+     {
+      "ok": true,
+      "result": "measured",
+      "angle_deg": -0.04,
+      "expect_deg": 0.0,
+      "tol_deg": 25.0,
+      "lid": "/World/TaskArea/Stations/ThermalCycler/body/lid",
+      "axis_world": [
+       -0.0,
+       -1.0,
+       -0.0
+      ],
+      "terminal": true,
+      "terminal_hit": true,
+      "ever_seen": true,
+      "caveat": "绕轴角由件四元数相对 body0 推得（v01.5 起，链式关节不再叠加母件转角）；按大小判，符号见 angle_deg"
+     }
+    ],
+    "n_unmeasured": 0
+   }
+  },
+  {
+   "id": "long_horizon_03",
+   "suite": "long_horizon",
+   "language": "把50 mL 离心管从A 号管架大管位的第 A05 位取出来，放进B 号管架大管位的第 B04 位。 → 打开5430 机盖。 → 把5430 机盖关上。",
+   "verdict": "well-formed",
+   "ejected": null,
+   "detail": {
+    "ok": true,
+    "result": "last_step",
+    "n_steps": 3,
+    "all_steps_ok": true,
+    "first": {
+     "ok": true,
+     "result": "measured",
+     "pos": [
+      -1.3835,
+      -1.6495,
+      0.9041
+     ],
+     "dxy": [
+      0.0019,
+      0.0019
+     ],
+     "dz": 0.0218,
+     "xy_tol": 0.012,
+     "z_tol": 0.024
+    },
+    "last": {
+     "ok": true,
+     "result": "measured",
+     "angle_deg": -3.65,
+     "expect_deg": 0.0,
+     "tol_deg": 20.0,
+     "lid": "/World/TaskArea/Equipment/Centrifuge/Lid",
+     "axis_world": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "terminal": true,
+     "terminal_hit": true,
+     "ever_seen": true,
+     "caveat": "绕轴角由件四元数相对 body0 推得（v01.5 起，链式关节不再叠加母件转角）；按大小判，符号见 angle_deg"
+    },
+    "steps": [
+     {
+      "ok": true,
+      "result": "measured",
+      "pos": [
+       -1.3835,
+       -1.6495,
+       0.9041
+      ],
+      "dxy": [
+       0.0019,
+       0.0019
+      ],
+      "dz": 0.0218,
+      "xy_tol": 0.012,
+      "z_tol": 0.024
+     },
+     {
+      "ok": true,
+      "result": "measured",
+      "angle_deg": -3.65,
+      "expect_deg": -98.72,
+      "tol_deg": 20.0,
+      "lid": "/World/TaskArea/Equipment/Centrifuge/Lid",
+      "axis_world": [
+       0.0,
+       1.0,
+       0.0
+      ],
+      "terminal": false,
+      "terminal_hit": false,
+      "ever_seen": true,
+      "caveat": "绕轴角由件四元数相对 body0 推得（v01.5 起，链式关节不再叠加母件转角）；按大小判，符号见 angle_deg"
+     },
+     {
+      "ok": true,
+      "result": "measured",
+      "angle_deg": -3.65,
+      "expect_deg": 0.0,
+      "tol_deg": 20.0,
+      "lid": "/World/TaskArea/Equipment/Centrifuge/Lid",
+      "axis_world": [
+       0.0,
+       1.0,
+       0.0
+      ],
+      "terminal": true,
+      "terminal_hit": true,
+      "ever_seen": true,
+      "caveat": "绕轴角由件四元数相对 body0 推得（v01.5 起，链式关节不再叠加母件转角）；按大小判，符号见 angle_deg"
+     }
+    ],
+    "n_unmeasured": 0
+   }
+  },
+  {
+   "id": "long_horizon_04",
+   "suite": "long_horizon",
+   "language": "打开CO2 培养箱箱门。 → 把100 mm 培养皿从生物安全柜台面的第 WorkSlots_01 位取出来，放进CO2 培养箱下层搁板的第 ShelfLowerSlots_11 位。 → 把CO2 培养箱箱门关上。",
+   "verdict": "well-formed",
+   "ejected": null,
+   "detail": {
+    "ok": true,
+    "result": "last_step",
+    "n_steps": 3,
+    "all_steps_ok": true,
+    "first": {
+     "ok": true,
+     "result": "measured",
+     "angle_deg": -4.84,
+     "expect_deg": -100.0,
+     "tol_deg": 20.0,
+     "lid": "/World/TaskArea/Stations/AClass/Co2Incubator/door",
+     "axis_world": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "terminal": false,
+     "terminal_hit": false,
+     "ever_seen": true,
+     "caveat": "绕轴角由件四元数相对 body0 推得（v01.5 起，链式关节不再叠加母件转角）；按大小判，符号见 angle_deg"
+    },
+    "last": {
+     "ok": true,
+     "result": "measured",
+     "angle_deg": -4.84,
+     "expect_deg": 0.0,
+     "tol_deg": 20.0,
+     "lid": "/World/TaskArea/Stations/AClass/Co2Incubator/door",
+     "axis_world": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "terminal": true,
+     "terminal_hit": true,
+     "ever_seen": true,
+     "caveat": "绕轴角由件四元数相对 body0 推得（v01.5 起，链式关节不再叠加母件转角）；按大小判，符号见 angle_deg"
+    },
+    "steps": [
+     {
+      "ok": true,
+      "result": "measured",
+      "angle_deg": -4.84,
+      "expect_deg": -100.0,
+      "tol_deg": 20.0,
+      "lid": "/World/TaskArea/Stations/AClass/Co2Incubator/door",
+      "axis_world": [
+       0.0,
+       0.0,
+       1.0
+      ],
+      "terminal": false,
+      "terminal_hit": false,
+      "ever_seen": true,
+      "caveat": "绕轴角由件四元数相对 body0 推得（v01.5 起，链式关节不再叠加母件转角）；按大小判，符号见 angle_deg"
+     },
+     {
+      "ok": true,
+      "result": "measured",
+      "pos": [
+       -1.72,
+       0.02,
+       1.0777
+      ],
+      "dxy": [
+       0.0,
+       0.0
+      ],
+      "dz": -0.0,
+      "xy_tol": 0.012,
+      "z_tol": 0.03
+     },
+     {
+      "ok": true,
+      "result": "measured",
+      "angle_deg": -4.84,
+      "expect_deg": 0.0,
+      "tol_deg": 20.0,
+      "lid": "/World/TaskArea/Stations/AClass/Co2Incubator/door",
+      "axis_world": [
+       0.0,
+       0.0,
+       1.0
+      ],
+      "terminal": true,
+      "terminal_hit": true,
+      "ever_seen": true,
+      "caveat": "绕轴角由件四元数相对 body0 推得（v01.5 起，链式关节不再叠加母件转角）；按大小判，符号见 angle_deg"
+     }
+    ],
+    "n_unmeasured": 0
+   }
+  },
+  {
+   "id": "long_horizon_05",
+   "suite": "long_horizon",
+   "language": "压下CO2 培养箱气阀旋钮。 → 打开CO2 培养箱箱门。 → 把96 孔板从生物安全柜台面的第 WorkSlots_02 位取出来，放进CO2 培养箱上层搁板的第 ShelfUpperSlots_02 位。 → 把CO2 培养箱箱门关上。",
+   "verdict": "well-formed",
+   "ejected": null,
+   "detail": {
+    "ok": true,
+    "result": "last_step",
+    "n_steps": 4,
+    "all_steps_ok": true,
+    "first": {
+     "ok": true,
+     "result": "measured",
+     "angle_deg": 85.53,
+     "expect_deg": 90.0,
+     "tol_deg": 15.0,
+     "lid": "/World/TaskArea/Stations/AClass/Co2Incubator/gas_knob",
+     "axis_world": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "terminal": false,
+     "terminal_hit": true,
+     "ever_seen": true,
+     "caveat": "绕轴角由件四元数相对 body0 推得（v01.5 起，链式关节不再叠加母件转角）；按大小判，符号见 angle_deg"
+    },
+    "last": {
+     "ok": true,
+     "result": "measured",
+     "angle_deg": -4.84,
+     "expect_deg": 0.0,
+     "tol_deg": 20.0,
+     "lid": "/World/TaskArea/Stations/AClass/Co2Incubator/door",
+     "axis_world": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "terminal": true,
+     "terminal_hit": true,
+     "ever_seen": true,
+     "caveat": "绕轴角由件四元数相对 body0 推得（v01.5 起，链式关节不再叠加母件转角）；按大小判，符号见 angle_deg"
+    },
+    "steps": [
+     {
+      "ok": true,
+      "result": "measured",
+      "angle_deg": 85.53,
+      "expect_deg": 90.0,
+      "tol_deg": 15.0,
+      "lid": "/World/TaskArea/Stations/AClass/Co2Incubator/gas_knob",
+      "axis_world": [
+       1.0,
+       0.0,
+       0.0
+      ],
+      "terminal": false,
+      "terminal_hit": true,
+      "ever_seen": true,
+      "caveat": "绕轴角由件四元数相对 body0 推得（v01.5 起，链式关节不再叠加母件转角）；按大小判，符号见 angle_deg"
+     },
+     {
+      "ok": true,
+      "result": "measured",
+      "angle_deg": -4.84,
+      "expect_deg": -100.0,
+      "tol_deg": 20.0,
+      "lid": "/World/TaskArea/Stations/AClass/Co2Incubator/door",
+      "axis_world": [
+       0.0,
+       0.0,
+       1.0
+      ],
+      "terminal": false,
+      "terminal_hit": false,
+      "ever_seen": true,
+      "caveat": "绕轴角由件四元数相对 body0 推得（v01.5 起，链式关节不再叠加母件转角）；按大小判，符号见 angle_deg"
+     },
+     {
+      "ok": true,
+      "result": "measured",
+      "pos": [
+       -1.57,
+       -0.14,
+       1.2878
+      ],
+      "dxy": [
+       0.0,
+       0.0
+      ],
+      "dz": 0.0,
+      "xy_tol": 0.012,
+      "z_tol": 0.03
+     },
+     {
+      "ok": true,
+      "result": "measured",
+      "angle_deg": -4.84,
+      "expect_deg": 0.0,
+      "tol_deg": 20.0,
+      "lid": "/World/TaskArea/Stations/AClass/Co2Incubator/door",
+      "axis_world": [
+       0.0,
+       0.0,
+       1.0
+      ],
+      "terminal": true,
+      "terminal_hit": true,
+      "ever_seen": true,
+      "caveat": "绕轴角由件四元数相对 body0 推得（v01.5 起，链式关节不再叠加母件转角）；按大小判，符号见 angle_deg"
+     }
+    ],
+    "n_unmeasured": 0
+   }
+  },
+  {
+   "id": "long_horizon_06",
+   "suite": "long_horizon",
+   "language": "打开5430 机盖。 → 把5430 机盖关上。",
+   "verdict": "well-formed",
+   "ejected": null,
+   "detail": {
+    "ok": true,
+    "result": "last_step",
+    "n_steps": 2,
+    "all_steps_ok": true,
+    "first": {
+     "ok": true,
+     "result": "measured",
+     "angle_deg": -3.69,
+     "expect_deg": -98.72,
+     "tol_deg": 20.0,
+     "lid": "/World/TaskArea/Equipment/Centrifuge/Lid",
+     "axis_world": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "terminal": false,
+     "terminal_hit": false,
+     "ever_seen": true,
+     "caveat": "绕轴角由件四元数相对 body0 推得（v01.5 起，链式关节不再叠加母件转角）；按大小判，符号见 angle_deg"
+    },
+    "last": {
+     "ok": true,
+     "result": "measured",
+     "angle_deg": -3.69,
+     "expect_deg": 0.0,
+     "tol_deg": 20.0,
+     "lid": "/World/TaskArea/Equipment/Centrifuge/Lid",
+     "axis_world": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "terminal": true,
+     "terminal_hit": true,
+     "ever_seen": true,
+     "caveat": "绕轴角由件四元数相对 body0 推得（v01.5 起，链式关节不再叠加母件转角）；按大小判，符号见 angle_deg"
+    },
+    "steps": [
+     {
+      "ok": true,
+      "result": "measured",
+      "angle_deg": -3.69,
+      "expect_deg": -98.72,
+      "tol_deg": 20.0,
+      "lid": "/World/TaskArea/Equipment/Centrifuge/Lid",
+      "axis_world": [
+       0.0,
+       1.0,
+       0.0
+      ],
+      "terminal": false,
+      "terminal_hit": false,
+      "ever_seen": true,
+      "caveat": "绕轴角由件四元数相对 body0 推得（v01.5 起，链式关节不再叠加母件转角）；按大小判，符号见 angle_deg"
+     },
+     {
+      "ok": true,
+      "result": "measured",
+      "angle_deg": -3.69,
+      "expect_deg": 0.0,
+      "tol_deg": 20.0,
+      "lid": "/World/TaskArea/Equipment/Centrifuge/Lid",
+      "axis_world": [
+       0.0,
+       1.0,
+       0.0
+      ],
+      "terminal": true,
+      "terminal_hit": true,
+      "ever_seen": true,
+      "caveat": "绕轴角由件四元数相对 body0 推得（v01.5 起，链式关节不再叠加母件转角）；按大小判，符号见 angle_deg"
+     }
+    ],
+    "n_unmeasured": 0
+   }
+  },
+  {
+   "id": "long_horizon_07",
+   "suite": "long_horizon",
+   "language": "打开计数仪仓盖。 → 把1.5 mL 微量离心管从60 位离心管架的第 R02_C07 位取出来，放进计数仪样品托的第 TraySlot 位。 → 把计数仪仓盖关上。",
+   "verdict": "well-formed",
+   "ejected": null,
+   "detail": {
+    "ok": true,
+    "result": "last_step",
+    "n_steps": 3,
+    "all_steps_ok": true,
+    "first": {
+     "ok": true,
+     "result": "measured",
+     "angle_deg": -0.3,
+     "expect_deg": -100.0,
+     "tol_deg": 15.0,
+     "lid": "/World/TaskArea/Stations/AClass/CellCounter/cnt_lid",
+     "axis_world": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "terminal": false,
+     "terminal_hit": false,
+     "ever_seen": true,
+     "caveat": "绕轴角由件四元数相对 body0 推得（v01.5 起，链式关节不再叠加母件转角）；按大小判，符号见 angle_deg"
+    },
+    "last": {
+     "ok": true,
+     "result": "measured",
+     "angle_deg": -0.3,
+     "expect_deg": 0.0,
+     "tol_deg": 15.0,
+     "lid": "/World/TaskArea/Stations/AClass/CellCounter/cnt_lid",
+     "axis_world": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "terminal": true,
+     "terminal_hit": true,
+     "ever_seen": true,
+     "caveat": "绕轴角由件四元数相对 body0 推得（v01.5 起，链式关节不再叠加母件转角）；按大小判，符号见 angle_deg"
+    },
+    "steps": [
+     {
+      "ok": true,
+      "result": "measured",
+      "angle_deg": -0.3,
+      "expect_deg": -100.0,
+      "tol_deg": 15.0,
+      "lid": "/World/TaskArea/Stations/AClass/CellCounter/cnt_lid",
+      "axis_world": [
+       1.0,
+       0.0,
+       0.0
+      ],
+      "terminal": false,
+      "terminal_hit": false,
+      "ever_seen": true,
+      "caveat": "绕轴角由件四元数相对 body0 推得（v01.5 起，链式关节不再叠加母件转角）；按大小判，符号见 angle_deg"
+     },
+     {
+      "ok": true,
+      "result": "measured",
+      "pos": [
+       -0.78,
+       -0.08,
+       1.0867
+      ],
+      "dxy": [
+       0.0,
+       0.0
+      ],
+      "dz": 0.0,
+      "xy_tol": 0.01,
+      "z_tol": 0.03
+     },
+     {
+      "ok": true,
+      "result": "measured",
+      "angle_deg": -0.3,
+      "expect_deg": 0.0,
+      "tol_deg": 15.0,
+      "lid": "/World/TaskArea/Stations/AClass/CellCounter/cnt_lid",
+      "axis_world": [
+       1.0,
+       0.0,
+       0.0
+      ],
+      "terminal": true,
+      "terminal_hit": true,
+      "ever_seen": true,
+      "caveat": "绕轴角由件四元数相对 body0 推得（v01.5 起，链式关节不再叠加母件转角）；按大小判，符号见 angle_deg"
+     }
+    ],
+    "n_unmeasured": 0
+   }
+  },
+  {
+   "id": "long_horizon_08",
+   "suite": "long_horizon",
+   "language": "打开CO2 培养箱箱门。 → 把100 mm 培养皿从生物安全柜台面的第 WorkSlots_00 位取出来，放进CO2 培养箱下层搁板的第 ShelfLowerSlots_12 位。 → 把CO2 培养箱箱门关上。",
+   "verdict": "well-formed",
+   "ejected": null,
+   "detail": {
+    "ok": true,
+    "result": "last_step",
+    "n_steps": 3,
+    "all_steps_ok": true,
+    "first": {
+     "ok": true,
+     "result": "measured",
+     "angle_deg": -4.84,
+     "expect_deg": -100.0,
+     "tol_deg": 20.0,
+     "lid": "/World/TaskArea/Stations/AClass/Co2Incubator/door",
+     "axis_world": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "terminal": false,
+     "terminal_hit": false,
+     "ever_seen": true,
+     "caveat": "绕轴角由件四元数相对 body0 推得（v01.5 起，链式关节不再叠加母件转角）；按大小判，符号见 angle_deg"
+    },
+    "last": {
+     "ok": true,
+     "result": "measured",
+     "angle_deg": -4.84,
+     "expect_deg": 0.0,
+     "tol_deg": 20.0,
+     "lid": "/World/TaskArea/Stations/AClass/Co2Incubator/door",
+     "axis_world": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "terminal": true,
+     "terminal_hit": true,
+     "ever_seen": true,
+     "caveat": "绕轴角由件四元数相对 body0 推得（v01.5 起，链式关节不再叠加母件转角）；按大小判，符号见 angle_deg"
+    },
+    "steps": [
+     {
+      "ok": true,
+      "result": "measured",
+      "angle_deg": -4.84,
+      "expect_deg": -100.0,
+      "tol_deg": 20.0,
+      "lid": "/World/TaskArea/Stations/AClass/Co2Incubator/door",
+      "axis_world": [
+       0.0,
+       0.0,
+       1.0
+      ],
+      "terminal": false,
+      "terminal_hit": false,
+      "ever_seen": true,
+      "caveat": "绕轴角由件四元数相对 body0 推得（v01.5 起，链式关节不再叠加母件转角）；按大小判，符号见 angle_deg"
+     },
+     {
+      "ok": true,
+      "result": "measured",
+      "pos": [
+       -1.57,
+       0.02,
+       1.0777
+      ],
+      "dxy": [
+       0.0,
+       0.0
+      ],
+      "dz": -0.0,
+      "xy_tol": 0.012,
+      "z_tol": 0.03
+     },
+     {
+      "ok": true,
+      "result": "measured",
+      "angle_deg": -4.84,
+      "expect_deg": 0.0,
+      "tol_deg": 20.0,
+      "lid": "/World/TaskArea/Stations/AClass/Co2Incubator/door",
+      "axis_world": [
+       0.0,
+       0.0,
+       1.0
+      ],
+      "terminal": true,
+      "terminal_hit": true,
+      "ever_seen": true,
+      "caveat": "绕轴角由件四元数相对 body0 推得（v01.5 起，链式关节不再叠加母件转角）；按大小判，符号见 angle_deg"
+     }
+    ],
+    "n_unmeasured": 0
+   }
+  },
+  {
+   "id": "long_horizon_09",
+   "suite": "long_horizon",
+   "language": "打开生物安全柜前窗。 → 把100 mm 培养皿从实验台面取出来，放进生物安全柜台面的第 WorkSlots_01 位。 → 把生物安全柜前窗关上。",
+   "verdict": "well-formed",
+   "ejected": null,
+   "detail": {
+    "ok": true,
+    "result": "last_step",
+    "n_steps": 3,
+    "all_steps_ok": true,
+    "first": {
+     "ok": true,
+     "result": "measured",
+     "travel_m": 0.0,
+     "expect_m": 0.16,
+     "tol_m": 0.03,
+     "body": "/World/TaskArea/Stations/AClass/BiosafetyCabinet/sash",
+     "axis_world": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "terminal": false,
+     "terminal_hit": false,
+     "ever_seen": true
+    },
+    "last": {
+     "ok": true,
+     "result": "measured",
+     "travel_m": 0.0,
+     "expect_m": 0.0,
+     "tol_m": 0.03,
+     "body": "/World/TaskArea/Stations/AClass/BiosafetyCabinet/sash",
+     "axis_world": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "terminal": true,
+     "terminal_hit": true,
+     "ever_seen": true
+    },
+    "steps": [
+     {
+      "ok": true,
+      "result": "measured",
+      "travel_m": 0.0,
+      "expect_m": 0.16,
+      "tol_m": 0.03,
+      "body": "/World/TaskArea/Stations/AClass/BiosafetyCabinet/sash",
+      "axis_world": [
+       0.0,
+       0.0,
+       1.0
+      ],
+      "terminal": false,
+      "terminal_hit": false,
+      "ever_seen": true
+     },
+     {
+      "ok": true,
+      "result": "measured",
+      "pos": [
+       -1.22,
+       0.56,
+       0.9567
+      ],
+      "dxy": [
+       0.0,
+       0.0
+      ],
+      "dz": -0.0,
+      "xy_tol": 0.012,
+      "z_tol": 0.024
+     },
+     {
+      "ok": true,
+      "result": "measured",
+      "travel_m": 0.0,
+      "expect_m": 0.0,
+      "tol_m": 0.03,
+      "body": "/World/TaskArea/Stations/AClass/BiosafetyCabinet/sash",
+      "axis_world": [
+       0.0,
+       0.0,
+       1.0
+      ],
+      "terminal": true,
+      "terminal_hit": true,
+      "ever_seen": true
+     }
+    ],
+    "n_unmeasured": 0
+   }
+  }
+ ],
+ "tally": {
+  "well-formed": 40
+ }
+}

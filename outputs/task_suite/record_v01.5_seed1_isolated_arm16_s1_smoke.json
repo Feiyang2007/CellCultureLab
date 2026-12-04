@@ -1,0 +1,19 @@
+{
+ "mode": "record",
+ "suite": "v01.5",
+ "seed": 1,
+ "isolated": true,
+ "dir": "outputs/demo_arm_v015",
+ "rows": [
+  {
+   "id": "spatial_04",
+   "verdict": "well-formed",
+   "frames": 162,
+   "images": 64,
+   "secs": 34.2
+  }
+ ],
+ "tally": {
+  "well-formed": 1
+ }
+}

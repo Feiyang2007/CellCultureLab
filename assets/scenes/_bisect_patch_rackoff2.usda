@@ -1,0 +1,104 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+# bisect 变体（2026-12-02）：只关小管架 CentrifugeTubeRack 的碰撞。
+# rackoff 全关版把 TipRack200uL 也连坐了（枪头失去架孔支撑掉出来），实验不干净。
+# 本层单变量验证"小管族点火源 = 小管架 slab 出生互穿"。
+over "World"
+{
+    over "TaskArea"
+    {
+        over "Fixtures"
+        {
+            over "CentrifugeTubeRack"
+            {
+                over "CentrifugeTubeRack60"
+                {
+                    over "Collision"
+                    {
+                        over "Outer_NegY"
+                        {
+                            bool physics:collisionEnabled = 0
+                        }
+                        over "Outer_PosY"
+                        {
+                            bool physics:collisionEnabled = 0
+                        }
+                        over "Outer_NegX"
+                        {
+                            bool physics:collisionEnabled = 0
+                        }
+                        over "Outer_PosX"
+                        {
+                            bool physics:collisionEnabled = 0
+                        }
+                        over "DividerX_00"
+                        {
+                            bool physics:collisionEnabled = 0
+                        }
+                        over "DividerX_01"
+                        {
+                            bool physics:collisionEnabled = 0
+                        }
+                        over "DividerX_02"
+                        {
+                            bool physics:collisionEnabled = 0
+                        }
+                        over "DividerX_03"
+                        {
+                            bool physics:collisionEnabled = 0
+                        }
+                        over "DividerX_04"
+                        {
+                            bool physics:collisionEnabled = 0
+                        }
+                        over "DividerX_05"
+                        {
+                            bool physics:collisionEnabled = 0
+                        }
+                        over "DividerX_06"
+                        {
+                            bool physics:collisionEnabled = 0
+                        }
+                        over "DividerX_07"
+                        {
+                            bool physics:collisionEnabled = 0
+                        }
+                        over "DividerX_08"
+                        {
+                            bool physics:collisionEnabled = 0
+                        }
+                        over "DividerX_09"
+                        {
+                            bool physics:collisionEnabled = 0
+                        }
+                        over "DividerX_10"
+                        {
+                            bool physics:collisionEnabled = 0
+                        }
+                        over "DividerY_00"
+                        {
+                            bool physics:collisionEnabled = 0
+                        }
+                        over "DividerY_01"
+                        {
+                            bool physics:collisionEnabled = 0
+                        }
+                        over "DividerY_02"
+                        {
+                            bool physics:collisionEnabled = 0
+                        }
+                        over "DividerY_03"
+                        {
+                            bool physics:collisionEnabled = 0
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

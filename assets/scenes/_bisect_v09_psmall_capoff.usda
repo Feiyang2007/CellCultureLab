@@ -1,0 +1,16 @@
+#usda 1.0
+(
+    metersPerUnit = 1
+    subLayers = [
+        @./_bisect_patch_smallcapoff.usda@,
+        @./_bisect_patch_small.usda@,
+        @./biolab_main_v08.usda@,
+        @art_shapes_v09.usda@
+    ]
+)
+
+over "World" (
+    kind = "component"
+)
+{
+}

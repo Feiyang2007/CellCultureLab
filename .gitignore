@@ -1,0 +1,39 @@
+# 外部依赖克隆与本地大数据产物（不入库）
+vendor/
+outputs/demo_*/
+outputs/asset_showcase/
+outputs/report_v01.5/
+
+# Python / Isaac Sim 运行时
+__pycache__/
+*.pyc
+*.pyo
+.runtime/
+
+# 临时文件与系统垃圾
+*.tmp
+*.bak
+*.log
+~$*
+Thumbs.db
+.DS_Store
+
+# 凭据与压缩包不入库
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+*.zip
+.venv/
+venv/
+env/
+
+# 逐题隔离跑的日志与单题评测明细过大：只保留汇总
+outputs/log_iso_*.txt
+outputs/task_suite/eval_*_spatial_*.json
+outputs/task_suite/eval_*_object_*.json
+outputs/task_suite/eval_*_goal_*.json
+outputs/task_suite/eval_*_long_horizon_*.json

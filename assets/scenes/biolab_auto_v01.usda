@@ -1,0 +1,12 @@
+#usda 1.0
+(
+    endTimeCode = 1000000
+    metersPerUnit = 1
+    startTimeCode = 0
+    subLayers = [
+        @./auto_layout_v01.usda@,
+        @./biolab_main_v09.usda@
+    ]
+    upAxis = "Z"
+)
+

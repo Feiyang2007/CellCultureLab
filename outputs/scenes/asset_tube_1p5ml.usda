@@ -1,0 +1,611 @@
+#usda 1.0
+(
+    metersPerUnit = 1
+    subLayers = [
+        @../../assets/scenes/biolab_main_v09.usda@
+    ]
+    upAxis = "Z"
+)
+
+# asset_tube_1p5ml（生成物：overlay 只停用/移位，不改基础场景）
+over "World"
+{
+    over "TaskArea"
+    {
+        over "CultureMedia" (
+            active = false
+        )
+        {
+            # 试剂槽停用
+        }
+
+        over "Fixtures"
+        {
+            over "CentrifugeTubeRack" (
+                active = false
+            )
+            {
+                # 夹具停用（去掉架/槽碰撞）
+            }
+
+            over "PipetteRack" (
+                active = false
+            )
+            {
+                # 夹具停用（去掉架/槽碰撞）
+            }
+
+            over "TipRack200uL" (
+                active = false
+            )
+            {
+                # 夹具停用（去掉架/槽碰撞）
+            }
+
+            over "TubeRack" (
+                active = false
+            )
+            {
+                # 夹具停用（去掉架/槽碰撞）
+            }
+
+            over "TubeRack_B" (
+                active = false
+            )
+            {
+                # 夹具停用（去掉架/槽碰撞）
+            }
+
+        }
+
+        over "Objects"
+        {
+            over "CentrifugeTubes"
+            {
+                over "RackPool"
+                {
+                    over "Tube_R00_C00" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tube_R00_C01" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tube_R00_C02" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tube_R00_C03" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tube_R00_C04" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tube_R00_C05" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tube_R00_C06" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tube_R00_C07" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tube_R00_C08" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tube_R00_C09" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tube_R00_C10" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tube_R00_C11" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tube_R01_C00" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tube_R01_C01" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tube_R01_C02" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tube_R01_C03" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tube_R01_C04" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tube_R01_C05" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tube_R01_C06" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tube_R01_C07" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tube_R01_C08" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tube_R01_C09" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tube_R01_C10" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tube_R01_C11" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tube_R02_C00" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tube_R02_C01" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tube_R02_C02" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tube_R02_C03" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tube_R02_C04" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tube_R02_C05" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tube_R02_C06" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tube_R02_C07" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tube_R02_C08" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tube_R02_C09" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tube_R02_C10" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tube_R02_C11" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tube_R03_C00" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tube_R03_C01" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tube_R03_C02" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tube_R03_C03" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tube_R03_C04" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tube_R03_C05" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tube_R03_C06" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tube_R03_C07" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tube_R03_C08" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tube_R03_C09" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tube_R03_C10" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tube_R03_C11"
+                    {
+                        # 目标件移到台面展示位
+                        double3 xformOp:translate = (-1.6000, -1.5000, 0.8737)
+                    }
+
+                    over "Tube_R04_C00" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tube_R04_C01" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tube_R04_C02" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tube_R04_C03" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tube_R04_C04" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tube_R04_C05" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tube_R04_C06" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tube_R04_C07" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tube_R04_C08" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tube_R04_C09" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tube_R04_C10" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tube_R04_C11" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                }
+
+            }
+
+            over "Tips" (
+                active = false
+            )
+            {
+                # 整组耗材停用
+            }
+
+            over "Tubes" (
+                active = false
+            )
+            {
+                # 整组耗材停用
+            }
+
+        }
+
+        over "Stations"
+        {
+            over "Cryovial" (
+                active = false
+            )
+            {
+                # 非目标散件停用
+            }
+
+            over "Cryovial_1" (
+                active = false
+            )
+            {
+                # 非目标散件停用
+            }
+
+            over "Cryovial_2" (
+                active = false
+            )
+            {
+                # 非目标散件停用
+            }
+
+            over "Cryovial_3" (
+                active = false
+            )
+            {
+                # 非目标散件停用
+            }
+
+            over "Cryovial_4" (
+                active = false
+            )
+            {
+                # 非目标散件停用
+            }
+
+            over "Cryovial_5" (
+                active = false
+            )
+            {
+                # 非目标散件停用
+            }
+
+            over "Cryovial_6" (
+                active = false
+            )
+            {
+                # 非目标散件停用
+            }
+
+            over "Dish100" (
+                active = false
+            )
+            {
+                # 非目标散件停用
+            }
+
+            over "Dish100_1" (
+                active = false
+            )
+            {
+                # 非目标散件停用
+            }
+
+            over "Dish100_2" (
+                active = false
+            )
+            {
+                # 非目标散件停用
+            }
+
+            over "PlateRack60" (
+                active = false
+            )
+            {
+                # 非目标散件停用
+            }
+
+            over "TipBox24" (
+                active = false
+            )
+            {
+                # 非目标散件停用
+            }
+
+            over "WellPlate96" (
+                active = false
+            )
+            {
+                # 非目标散件停用
+            }
+
+            over "WellPlate96_1" (
+                active = false
+            )
+            {
+                # 非目标散件停用
+            }
+
+        }
+
+    }
+
+}
+

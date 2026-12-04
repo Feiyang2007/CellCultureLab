@@ -1,0 +1,36 @@
+{
+ "mode": "reachable",
+ "scene": "asset_tip_200ul_go.usda",
+ "n": 1,
+ "tally": {
+  "well-formed": 1
+ },
+ "unreadable": [
+  "/World/TaskArea/Fixtures/TipRack200uL/SlotAnchors/Slot_B04"
+ ],
+ "rows": [
+  {
+   "id": "asset_tip200",
+   "suite": "assets",
+   "language": "把台面上躺倒的200 µL 枪头捡起来，放到旁边的空位上。",
+   "verdict": "well-formed",
+   "ejected": null,
+   "detail": {
+    "ok": true,
+    "result": "measured",
+    "pos": [
+     -1.5513,
+     -1.2999,
+     0.8758
+    ],
+    "dxy": [
+     0.0013,
+     0.0001
+    ],
+    "dz": -0.0003,
+    "xy_tol": 0.035,
+    "z_tol": 0.02
+   }
+  }
+ ]
+}

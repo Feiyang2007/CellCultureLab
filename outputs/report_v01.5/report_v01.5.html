@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>细胞培养实验室 v01.5 · 演示数据交付与闭环基线小结</title>
+<style>
+  :root {
+    --ink: #1c2526; --muted: #60707a; --accent: #1565c0;
+    --green: #2e7d32; --amber: #b8860b; --red: #c62828;
+    --bg: #f7f9fa; --card: #ffffff; --line: #dde5e8;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font: 16px/1.75 "Microsoft YaHei", "PingFang SC", "Segoe UI", sans-serif;
+  }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 32px 24px 80px; }
+  header.hero {
+    position: relative; border-radius: 14px; overflow: hidden;
+    margin-bottom: 36px; box-shadow: 0 6px 24px rgba(0,0,0,.12);
+  }
+  header.hero img { width: 100%; display: block; }
+  header.hero .veil {
+    position: absolute; inset: 0;
+    background: linear-gradient(180deg, rgba(10,18,24,.15) 30%, rgba(10,18,24,.78) 100%);
+    display: flex; flex-direction: column; justify-content: flex-end;
+    padding: 28px 32px; color: #fff;
+  }
+  header.hero h1 { margin: 0 0 6px; font-size: 30px; line-height: 1.35; }
+  header.hero p { margin: 0; color: #cfe0e8; font-size: 14px; }
+  h2 {
+    font-size: 22px; margin: 48px 0 14px; padding-left: 12px;
+    border-left: 5px solid var(--accent);
+  }
+  h3 { font-size: 17px; margin: 26px 0 8px; }
+  p { margin: 10px 0; }
+  figure { margin: 18px 0 8px; }
+  figure img { width: 100%; border-radius: 10px; border: 1px solid var(--line);
+               background: #fff; }
+  figcaption { color: var(--muted); font-size: 13px; text-align: center; margin-top: 6px; }
+  .card {
+    background: var(--card); border: 1px solid var(--line); border-radius: 12px;
+    padding: 18px 22px; margin: 16px 0;
+  }
+  table { border-collapse: collapse; width: 100%; margin: 14px 0; font-size: 15px; }
+  th, td { border: 1px solid var(--line); padding: 8px 12px; text-align: left; }
+  th { background: #eef3f6; font-weight: 600; }
+  tr:nth-child(even) td { background: #fbfcfd; }
+  .num { font-weight: 700; color: var(--accent); }
+  .ok { color: var(--green); font-weight: 600; }
+  .warn { color: var(--amber); font-weight: 600; }
+  .bad { color: var(--red); font-weight: 600; }
+  blockquote {
+    margin: 12px 0; padding: 10px 16px; background: #eef4fb;
+    border-left: 4px solid var(--accent); border-radius: 0 8px 8px 0;
+    color: #2c3e50; font-size: 15px;
+  }
+  code {
+    background: #eef1f3; padding: 2px 6px; border-radius: 5px;
+    font: 13.5px/1.5 Consolas, "Cascadia Mono", monospace;
+  }
+  pre {
+    background: #14202a; color: #d7e3ea; padding: 16px 18px; border-radius: 10px;
+    overflow-x: auto; font: 13.5px/1.7 Consolas, "Cascadia Mono", monospace;
+  }
+  pre code { background: none; padding: 0; color: inherit; font: inherit; }
+  video { width: 100%; border-radius: 10px; border: 1px solid var(--line);
+          background: #000; }
+  .vcap { color: var(--muted); font-size: 13px; margin: 6px 0 22px; text-align: center; }
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+  @media (max-width: 760px) { .grid2 { grid-template-columns: 1fr; } }
+  footer { color: var(--muted); font-size: 13px; margin-top: 56px;
+           border-top: 1px solid var(--line); padding-top: 16px; }
+  ol li, ul li { margin: 6px 0; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="hero">
+  <img src="figs/cover_frame.png" alt="细胞培养实验室数字孪生封面">
+  <div class="veil">
+    <h1>细胞培养实验室 v01.5<br>演示数据交付与闭环基线小结</h1>
+    <p>Isaac Sim 6.1 · RTX 5090 · 2026-12-03 ｜ HEAD 9b0d077（产物未跟踪、未 push）</p>
+  </div>
+</header>
+
+<h2>一、摘要（数字速览）</h2>
+<div class="card">
+<table>
+  <tr><th>项目</th><th>数字</th></tr>
+  <tr><td>任务套件</td><td>40 题 / 4 族（空间定位 10 · 物体操作 10 · 目标状态 10 · 长程任务 10）</td></tr>
+  <tr><td>可闭环执行</td><td>16/40（纯物体步、7 维关节动作可执行）</td></tr>
+  <tr><td>可入训任务</td><td>13 题（train 9 / val 4；剔除 object_09、goal_07 够不着，goal_01 搬运段 PhysX 爆链）</td></tr>
+  <tr><td>演示总量</td><td class="num">320 条</td></tr>
+  <tr><td>录制卫生</td><td>307 well-formed / 13 BROKEN</td></tr>
+  <tr><td>逐条分级</td><td><span class="ok">A 85</span> / <span class="warn">B 53</span> / <span class="bad">C 182</span></td></tr>
+  <tr><td>可入训演示</td><td class="num">113 条</td></tr>
+  <tr><td>闭环基线（seed0 · 600 帧）</td><td>kinematic <span class="ok">12/16</span> ｜ HTTP 检索 <span class="ok">14/16</span> ｜ physical <span class="bad">3/16</span></td></tr>
+  <tr><td>VLA 接入层</td><td><code>vla_policy_server.py</code>（/act 协议与评测 harness 完全一致，stub 已冒烟）</td></tr>
+</table>
+</div>
+
+<h2>二、背景：这条线为什么做</h2>
+<p>师兄后续两篇基线——<strong>Spatial Forcing（arXiv 2510.12276）</strong> 与 <strong>ROCKET（arXiv 2602.17951）</strong>——下游都是 LIBERO / LIBERO-Plus / RoboTwin 这类"套件化"的机器人操作基准，训练在师兄的 H100 上做。</p>
+<p>我们的定位：<strong>把细胞培养实验室做成同类下游任务</strong>，本地交付三样东西，让 SF/ROCKET 权重拿来就能评测：</p>
+<ol>
+  <li><strong>任务套件</strong>（40 题、可判分、可复现）；</li>
+  <li><strong>足量演示数据</strong>（每题几十条量级，干净到可入训）；</li>
+  <li><strong>接入层</strong>（同一 /act 协议，模型换权重即插即用）。</li>
+</ol>
+<p>之前卡在"数据规模"：每题只有 seed0 一条演示。本轮（12-02 夜 → 12-03 凌晨）把这块补齐，并顺手把闭环基线与分级工具定稿。</p>
+
+<h2>三、系统与管线</h2>
+<figure>
+  <img src="figs/fig3_pipeline.png" alt="七环节管线">
+  <figcaption>图 1 ｜ 从场景资产到 SF/ROCKET 接入的七环节管线</figcaption>
+</figure>
+<ol>
+  <li><strong>场景与资产</strong>：细胞培养实验室数字孪生（<code>biolab_main_v09.usda</code>），真物理交互；</li>
+  <li><strong>任务套件 v01.5</strong>：40 题 × 4 族，<code>task_defs.py --seed N</code> 可换物体实例与摆放；</li>
+  <li><strong>隔离录制</strong>：逐题起独立 Isaac 进程，60 Hz 动作 + 双相机图像（主视角 + 腕部）；</li>
+  <li><strong>逐条分级</strong>：自动规则 A/B/C，人工抽检校准；</li>
+  <li><strong>manifest v2</strong>：逐题 demos[] 列表 + 可用计数，训练侧按条过滤；</li>
+  <li><strong>闭环评测</strong>：三口径（kinematic 回放 / HTTP 检索 / physical 真实接触），seed0、600 帧；</li>
+  <li><strong>接入</strong>：本地 /act 服务；SF/ROCKET 权重包裹即测，训练在 H100。</li>
+</ol>
+<figure>
+  <img src="figs/fig1_suite.png" alt="套件构成">
+  <figcaption>图 2 ｜ 40 题套件构成：16 题可闭环执行；长程任务族本代不支持闭环（录制仍可作纯视觉数据）</figcaption>
+</figure>
+
+<h2>四、数据交付：320 → 113</h2>
+<h3>4.1 多 seed 扩批</h3>
+<ul>
+  <li>每 seed 生成一套 40 题（物体实例、槽位、摆放大面积变化），只录 16 个可执行题；</li>
+  <li>录制节奏 ≈ <strong>12.3 分钟/seed</strong>（35–62 s/题），seed 1–19 共 19 个批次全部 rc=0；</li>
+  <li>产物 <code>reachable_&lt;tid&gt;_seedN.hdf5</code>：<code>actions_joint</code>（7 维：6 关节目标 + 夹爪）、双视角 RGB（240×320）、12 维关节角、物体世界坐标、中文指令（英文指令经 manifest 下发）。</li>
+</ul>
+<blockquote>典型指令（object_02 · seed2）：把 1.5 mL 微量离心管从 60 位离心管架的第 R02_C05 位取出来，放进 A 号管架小管位的第 B05 位。</blockquote>
+
+<h3>4.2 逐条分级（三道硬闸门）</h3>
+<figure>
+  <img src="figs/fig6_quality_rules.png" alt="分级规则">
+  <figcaption>图 3 ｜ (a) 腕部可达性 × 搬运跟踪 的逐条分级；(b) 动作标签污染检测（合法 ≤2.6 rad/步，爆链 ≥6954）</figcaption>
+</figure>
+<div class="card">
+<p><strong class="bad">C（不可用）</strong>，任一命中：</p>
+<ul>
+  <li>腕部可达性残差 approach &gt; 0.3 m（手臂物理上够不着）；</li>
+  <li>动作序列非有限值，或单步跳变 &gt; <strong>6 rad</strong>（&gt;2π 只可能是关节角回绕或 PhysX 爆链；合法快速腕翻实测 ≤ 2.6 rad/步，爆链实测 6954 / 15207 / 275462 rad/步）；</li>
+  <li>Invalid PhysX 日志 ≥ 50 行 <strong>且</strong> 搬运腿残差 legs &gt; 0.15 m（goal_01 型：日志被污染、动作却干净，单独任一条件都不够）。</li>
+</ul>
+<p><strong class="warn">B（钉位辅助）</strong>：legs &gt; 0.15 m，搬运靠钉位交付、跟踪丢过一截，但动作标签干净，可入训但打折扣。</p>
+<p><strong class="ok">A（高保真）</strong>：其余——真实到达 + 全程跟踪 + 标签干净，即演示里最值钱的那批。</p>
+</div>
+
+<h3>4.3 终数</h3>
+<figure>
+  <img src="figs/fig2_dataset.png" alt="数据集分级">
+  <figcaption>图 4 ｜ 13 个入训题 × 20 seed = 260 条按条分级，可用 113 条（train 86 / val 27）</figcaption>
+</figure>
+<ul>
+  <li>320 条 = 307 well-formed + 13 BROKEN；分级 A 85 / B 53 / C 182；</li>
+  <li>13 个入训题内 260 条，<strong>可用（well-formed ∧ A/B）= 113 条</strong>，每题 3–14 条；</li>
+  <li>多 seed 显著救回原 C 题：spatial_09 s2、object_09 s9、goal_07 s2/s6 都出过 A 级干净演示；可达性随 seed 波动（个别 seed approach 1.4–1.6 m 就是够不着）——这正是要"多 seed 抽卡"的原因。</li>
+</ul>
+
+<h2>五、闭环基线（seed0 · 600 帧口径）</h2>
+<figure>
+  <img src="figs/fig4_eval_matrix.png" alt="三口径矩阵">
+  <figcaption>图 5 ｜ 16 题 × 3 口径的逐题结果：kinematic 12/16 ｜ HTTP 14/16 ｜ physical 3/16</figcaption>
+</figure>
+<table>
+  <tr><th>口径</th><th>成绩</th><th>说明</th></tr>
+  <tr><td>kinematic 回放</td><td class="ok">12/16</td><td>直接回放演示动作，检验录制与场景一致性</td></tr>
+  <tr><td>HTTP 检索（节拍先验）</td><td class="ok">14/16</td><td>视觉检索最近邻演示块；"节拍先验"修掉纯 argmin 在静止段死锁的毛病</td></tr>
+  <tr><td>physical 真实接触</td><td class="bad">3/16</td><td>真物理驱动作业的可行性上界（演示动作直接喂物理，不校正）</td></tr>
+</table>
+<p><strong>physical 怎么输的</strong>：3 个成功（spatial_02 / 05 / 07）全部落在毫米级偏差区；13 个失败里高度偏差几乎全部贴地（dz≈0，抓放高度没走样），偏的是<strong>水平落点</strong>（0.13–1.4 m）。"放得准"是下一阶段物理闭环的主要矛盾，而不是高度控制。</p>
+<figure>
+  <img src="figs/fig5_physical.png" alt="physical 偏差散点">
+  <figcaption>图 6 ｜ physical 落点偏差：成功（★）在毫米级区，失败（●）以水平放偏为主</figcaption>
+</figure>
+
+<h2>六、演示视频</h2>
+<h3>成功案例合集（13 题各 1 条最佳，约 75 s）</h3>
+<video controls preload="metadata" src="video/success_compilation.mp4"></video>
+<p class="vcap">每段标题条带实测落点；片尾绿色徽章 = 物体终点坐标 vs 目标槽坐标的实测偏差（毫米级）。全部为 A 级 well-formed 演示</p>
+<div class="card">
+<p><strong>完整视频库</strong>：全部 <strong>66 条</strong> A 级成功演示已逐条导出（终点落点 ≤30 mm，中位 ≈2 mm），按题分组浏览：</p>
+<p><a href="video/demos_index.html"><strong>→ 打开 v01.5 成功演示视频库（video/demos_index.html）</strong></a></p>
+<p style="color:#60707a;font-size:13.5px;">每条视频结尾 1.4 s 冻结并盖“√ 任务完成 · 落点 dxy / dz”徽章；指标为数据实测，不是人工标注。</p>
+</div>
+<h3>hero 单条（object_02 · seed 2 · A 级高保真）</h3>
+<video controls preload="metadata" src="video/demo_hero.mp4"></video>
+<p class="vcap">主视角 + 腕部视角并排；标题条含题名 / seed / 档位 / 任务指令；右下绿色为播放进度</p>
+
+<h2>七、SF/ROCKET 接入层</h2>
+<div class="card">
+<ul>
+  <li>与评测 harness <strong>完全同一 /act 协议</strong>：POST images（primary/wrist1，b64+zlib RGB）、joints 12、gripper、chunk → 回 7 维关节目标块 + done；</li>
+  <li>两种后端：<code>stub</code>（全零，已冒烟：health OK、chunk 8×7）与 <code>torch</code>（<code>--ckpt path.pt --model-module mypkg.mymod:build</code>，build(ckpt, device) 返回实现 <code>act(obs)-&gt;list[[7]]</code> 的对象）；</li>
+  <li>自带 letterbox_resize / imagenet_norm 等预处理，<strong>SF/ROCKET 权重包一层即接评测，harness 零改动</strong>。</li>
+</ul>
+</div>
+
+<h2>八、经验教训</h2>
+<ol>
+  <li><strong>240 帧会伪造成功</strong>：短窗口评测把"还没放完"判成成功，所有口径统一 600 帧后才可信。</li>
+  <li><strong>纯 argmin 检索会死在静止段</strong>：给 HTTP 基线加节拍先验（演示时间轴先验），14/16。</li>
+  <li><strong>动作标签污染比日志更可靠</strong>：spatial_09 日志干净但动作有 6954 rad/步尖峰（±2π 回绕）；goal_01 日志爆了 63 行 invalid 但动作干净。两个信号要分开看，最终规则两条都用。</li>
+  <li><strong>回绕阈值不能拍脑袋</strong>：20 rad 初版阈值被 7.8 rad 的回绕样本证伪，收紧到 6 rad（&gt;2π 物理上不可能）。</li>
+  <li><strong>多 seed 是数据规模的杠杆</strong>：每 seed 净增约 6 条可用演示，约 12.3 分钟一条流水线；够不着的题也能靠换 seed 救回。</li>
+  <li><strong>"可用"必须按条算</strong>：题级 QUALITY 标签会一刀切，manifest v2 改为逐条 demos[] + tier，训练侧按条过滤（well-formed ∧ A/B）。</li>
+</ol>
+
+<h2>九、复现清单</h2>
+<pre><code># 0) 环境
+cd C:/CellCultureLab
+set PYTHONIOENCODING=utf-8
+# 解释器：C:/Users/73/IsaacLab/.venv/Scripts/python.exe
+
+# 1) 生成某个 seed 的套件（40 题）
+python scripts/task_defs.py --seed 19
+
+# 2) 录 16 个可执行题（单 seed；GPU，一次只跑一个 Isaac 实例）
+set REC_ARM_CONV=1
+python outputs/run_record_isolated.py --suite v01.5 --seed 19 --ids &lt;16个题id&gt; \
+  --extra=--robot-grasp --log-prefix log_recarm_s19 --json-tag _arm16_s19
+
+# 3) 批量链（10–19 全跑，≈12.3 分钟/seed）
+bash outputs/chain_seeds10_19.sh
+
+# 4) 逐条分级 + 导出 manifest v2
+python outputs/grade_demo_quality.py
+python outputs/export_policy_dataset.py
+
+# 5) VLA 接入服务（stub 冒烟 / torch 权重）
+python outputs/vla_policy_server.py --port 8765
+python outputs/vla_policy_server.py --port 8765 --ckpt my.pt --model-module mypkg.mymod:build
+
+# 6) 报告资产重建
+python outputs/make_report_figs.py
+python outputs/make_report_videos.py</code></pre>
+<table>
+  <tr><th>产物</th><th>路径</th></tr>
+  <tr><td>演示数据（320 条 hdf5）</td><td><code>outputs/demo_arm_v015/</code></td></tr>
+  <tr><td>逐条分级</td><td><code>outputs/demo_arm_v015/demo_quality.json</code></td></tr>
+  <tr><td>训练 manifest v2</td><td><code>outputs/policy_dataset_v015/manifest.json</code></td></tr>
+  <tr><td>接入层</td><td><code>outputs/vla_policy_server.py</code></td></tr>
+  <tr><td>评测结果（三口径）</td><td><code>outputs/policy_eval/policy_{kin,http,phys}16_v01.5_seed0_isolated_sub_spatial.json</code></td></tr>
+  <tr><td>本报告</td><td><code>outputs/report_v01.5/</code>（figs/ + video/）</td></tr>
+</table>
+
+<h2>十、下一步</h2>
+<ol>
+  <li><strong>师兄侧（H100）</strong>：用 manifest v2 过滤后的 113 条起 SF/ROCKET 训练，接入层零改动对接当前评测协议；</li>
+  <li><strong>本地补量</strong>：复用 <code>chain_seeds*.sh</code> 继续加 seed（≈12.3 分钟/seed，每 seed 净增约 6 条可用），目标把 13 题推到每题 20+ 条可用；</li>
+  <li><strong>物理闭环</strong>：physical 3/16 的失败集中在水平落点偏差，下一步要么演示侧加落点校正，要么评测侧放宽接触判据做对比实验（两口径都报）。</li>
+</ol>
+
+<footer>
+细胞培养实验室 · v01.5 报告 ｜ 图表由 <code>outputs/make_report_figs.py</code> 生成，视频由 <code>outputs/make_report_videos.py</code> 合成
+（imageio + ffmpeg/libx264）｜ 2026-12-03
+</footer>
+
+</div>
+</body>
+</html>

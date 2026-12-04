@@ -1,0 +1,33 @@
+{
+ "mode": "record",
+ "suite": "v01.5",
+ "seed": 0,
+ "isolated": true,
+ "dir": "outputs/demo_arm_v015",
+ "rows": [
+  {
+   "id": "spatial_04",
+   "verdict": "well-formed",
+   "frames": 161,
+   "images": 64,
+   "secs": 29.7
+  },
+  {
+   "id": "goal_00",
+   "verdict": "well-formed",
+   "frames": 332,
+   "images": 132,
+   "secs": 39.4
+  },
+  {
+   "id": "object_04",
+   "verdict": "well-formed",
+   "frames": 278,
+   "images": 110,
+   "secs": 33.0
+  }
+ ],
+ "tally": {
+  "well-formed": 3
+ }
+}

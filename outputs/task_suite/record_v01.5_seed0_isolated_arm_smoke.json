@@ -1,0 +1,19 @@
+{
+ "mode": "record",
+ "suite": "v01.5",
+ "seed": 0,
+ "isolated": true,
+ "dir": "outputs/demo_arm_v015",
+ "rows": [
+  {
+   "id": "object_02",
+   "verdict": "well-formed",
+   "frames": 95,
+   "images": 38,
+   "secs": 26.8
+  }
+ ],
+ "tally": {
+  "well-formed": 1
+ }
+}

@@ -1,0 +1,113 @@
+{
+ "mode": "reachable",
+ "scene": "biolab_main_v09.usda",
+ "n": 1,
+ "tally": {
+  "well-formed": 1
+ },
+ "unreadable": [
+  "/World/TaskArea/Fixtures/CentrifugeTubeRack/CentrifugeTubeRack60/Frames/TubeSlots/Slot_R02_C01",
+  "/World/TaskArea/Stations/AClass/CellCounter/SlotAnchors/TraySlot"
+ ],
+ "rows": [
+  {
+   "id": "long_horizon_00",
+   "suite": "long_horizon",
+   "language": "打开计数仪仓盖。 → 把1.5 mL 微量离心管从60 位离心管架的第 R02_C01 位取出来，放进计数仪样品托的第 TraySlot 位。 → 把计数仪仓盖关上。",
+   "verdict": "well-formed",
+   "detail": {
+    "ok": true,
+    "result": "last_step",
+    "n_steps": 3,
+    "all_steps_ok": true,
+    "first": {
+     "ok": true,
+     "result": "measured",
+     "angle_deg": -5.76,
+     "expect_deg": -100.0,
+     "tol_deg": 15.0,
+     "lid": "/World/TaskArea/Stations/AClass/CellCounter/cnt_lid",
+     "axis_world": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "terminal": false,
+     "terminal_hit": false,
+     "ever_seen": true,
+     "caveat": "绕轴角由件四元数与世界轴推得；按大小判，符号见 angle_deg，未与 articulation 关节读数交叉验证"
+    },
+    "last": {
+     "ok": true,
+     "result": "measured",
+     "angle_deg": -5.76,
+     "expect_deg": 0.0,
+     "tol_deg": 15.0,
+     "lid": "/World/TaskArea/Stations/AClass/CellCounter/cnt_lid",
+     "axis_world": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "terminal": true,
+     "terminal_hit": true,
+     "ever_seen": true,
+     "caveat": "绕轴角由件四元数与世界轴推得；按大小判，符号见 angle_deg，未与 articulation 关节读数交叉验证"
+    },
+    "steps": [
+     {
+      "ok": true,
+      "result": "measured",
+      "angle_deg": -5.76,
+      "expect_deg": -100.0,
+      "tol_deg": 15.0,
+      "lid": "/World/TaskArea/Stations/AClass/CellCounter/cnt_lid",
+      "axis_world": [
+       1.0,
+       0.0,
+       0.0
+      ],
+      "terminal": false,
+      "terminal_hit": false,
+      "ever_seen": true,
+      "caveat": "绕轴角由件四元数与世界轴推得；按大小判，符号见 angle_deg，未与 articulation 关节读数交叉验证"
+     },
+     {
+      "ok": true,
+      "result": "measured",
+      "pos": [
+       -0.78,
+       -0.08,
+       1.135
+      ],
+      "dxy": [
+       0.0,
+       0.0
+      ],
+      "dz": 0.02,
+      "xy_tol": 0.01,
+      "z_tol": 0.03
+     },
+     {
+      "ok": true,
+      "result": "measured",
+      "angle_deg": -5.76,
+      "expect_deg": 0.0,
+      "tol_deg": 15.0,
+      "lid": "/World/TaskArea/Stations/AClass/CellCounter/cnt_lid",
+      "axis_world": [
+       1.0,
+       0.0,
+       0.0
+      ],
+      "terminal": true,
+      "terminal_hit": true,
+      "ever_seen": true,
+      "caveat": "绕轴角由件四元数与世界轴推得；按大小判，符号见 angle_deg，未与 articulation 关节读数交叉验证"
+     }
+    ],
+    "n_unmeasured": 0
+   }
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+#usda 1.0
+(
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+def Xform "World"
+{
+    def Cube "AutoBench" (
+        prepend apiSchemas = ["PhysicsCollisionAPI"]
+    )
+    {
+        double size = 1
+        float3 xformOp:scale = (2.55, 0.5, 0.05)
+        double3 xformOp:translate = (0.19999999999999996, 1.6, 0.8217)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+
+    over "TaskArea"
+    {
+        over "Equipment"
+        {
+            over "Centrifuge"
+            {
+                double3 xformOp:translate = (-1.6, 1.6, 0.8982048964023557)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+
+            over "Pipette"
+            {
+                double3 xformOp:translate = (-0.7000000000000001, 1.6, 0.9695245237432328)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+        }
+
+        over "Stations"
+        {
+            over "CentriMini"
+            {
+                double3 xformOp:translate = (0.19999999999999996, 1.6, 0.873)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+
+            over "ThermalCycler"
+            {
+                double3 xformOp:translate = (1.1, 1.6, 0.873)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+
+            over "VortexGenie2"
+            {
+                double3 xformOp:translate = (2, 1.6, 0.8900481773260903)
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+        }
+    }
+}
+

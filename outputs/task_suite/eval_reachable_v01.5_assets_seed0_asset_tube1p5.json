@@ -1,0 +1,36 @@
+{
+ "mode": "reachable",
+ "scene": "asset_tube_1p5ml_go.usda",
+ "n": 1,
+ "tally": {
+  "well-formed": 1
+ },
+ "unreadable": [
+  "/World/TaskArea/Fixtures/CentrifugeTubeRack/CentrifugeTubeRack60/Frames/TubeSlots/Slot_R03_C11"
+ ],
+ "rows": [
+  {
+   "id": "asset_tube1p5",
+   "suite": "assets",
+   "language": "把1.5 mL 微量离心管从台面上拿起来，放到旁边的空位上。",
+   "verdict": "well-formed",
+   "ejected": null,
+   "detail": {
+    "ok": true,
+    "result": "measured",
+    "pos": [
+     -1.3657,
+     -1.4598,
+     0.8717
+    ],
+    "dxy": [
+     0.0057,
+     0.0002
+    ],
+    "dz": -0.002,
+    "xy_tol": 0.03,
+    "z_tol": 0.005
+   }
+  }
+ ]
+}

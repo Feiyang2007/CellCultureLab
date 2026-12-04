@@ -1,0 +1,36 @@
+{
+ "mode": "reachable",
+ "scene": "asset_cryovial_go.usda",
+ "n": 1,
+ "tally": {
+  "well-formed": 1
+ },
+ "unreadable": [
+  "/World/TaskArea/Stations/AClass/CryoBox25/SlotAnchors/BoxSlots_02"
+ ],
+ "rows": [
+  {
+   "id": "asset_cryovial",
+   "suite": "assets",
+   "language": "把冻存管从台面上拿起来，放到旁边的空位上。",
+   "verdict": "well-formed",
+   "ejected": null,
+   "detail": {
+    "ok": true,
+    "result": "measured",
+    "pos": [
+     -1.3653,
+     -1.4602,
+     0.8717
+    ],
+    "dxy": [
+     0.0053,
+     0.0002
+    ],
+    "dz": -0.002,
+    "xy_tol": 0.03,
+    "z_tol": 0.005
+   }
+  }
+ ]
+}

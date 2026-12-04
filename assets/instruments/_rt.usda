@@ -1,0 +1,55 @@
+#usda 1.0
+(
+    defaultPrim = "Instrument"
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+def Xform "Instrument" (
+    variants = {
+        string Physics = "PhysX"
+        string Sensor = "Sensors"
+    }
+    prepend variantSets = ["Physics", "Sensor"]
+)
+{
+    over "body"
+    {
+        over "lid"
+        {
+            over "collisions" (
+                prepend references = @configuration/centrifuge_tiangen_tgear_mini_base.usd@</collisions/lid>
+            )
+            {
+            }
+        }
+    }
+    variantSet "Physics" = {
+        "None" (
+            prepend references = @configuration/centrifuge_tiangen_tgear_mini_base.usd@
+        ) {
+            over "joints" (
+                active = false
+            )
+            {
+            }
+
+        }
+        "PhysX" (
+            prepend payload = @configuration/centrifuge_tiangen_tgear_mini_physics.usd@
+        ) {
+
+        }
+    }
+    variantSet "Sensor" = {
+        "None" {
+
+        }
+        "Sensors" (
+            prepend payload = @configuration/centrifuge_tiangen_tgear_mini_sensor.usd@
+        ) {
+
+        }
+    }
+}
+

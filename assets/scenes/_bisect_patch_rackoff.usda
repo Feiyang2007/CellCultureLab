@@ -1,0 +1,448 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+# bisect 变体（2026-12-02）：关掉全部 5 个架子 Fixture 的碰撞（视觉 mesh 保留）。
+# 动机：CentrifugeTubeRack 只有 1 个 mesh 却有 19 个碰撞体——碰撞层是简化
+# slab；60 根小管 / 10 根大管 / 96 个枪头都穿过架板。若 slab 无孔，管子出生
+# 即嵌入实心板，变动态必爆。桌子 TableTopCollision_Physics 保持不动。
+over "World"
+{
+    over "TaskArea"
+    {
+        over "Fixtures"
+        {
+            over "CentrifugeTubeRack"
+            {
+                over "CentrifugeTubeRack60"
+                {
+                    over "Collision"
+                    {
+                        over "Outer_NegY"
+                        {
+                            bool physics:collisionEnabled = 0
+                        }
+                        over "Outer_PosY"
+                        {
+                            bool physics:collisionEnabled = 0
+                        }
+                        over "Outer_NegX"
+                        {
+                            bool physics:collisionEnabled = 0
+                        }
+                        over "Outer_PosX"
+                        {
+                            bool physics:collisionEnabled = 0
+                        }
+                        over "DividerX_00"
+                        {
+                            bool physics:collisionEnabled = 0
+                        }
+                        over "DividerX_01"
+                        {
+                            bool physics:collisionEnabled = 0
+                        }
+                        over "DividerX_02"
+                        {
+                            bool physics:collisionEnabled = 0
+                        }
+                        over "DividerX_03"
+                        {
+                            bool physics:collisionEnabled = 0
+                        }
+                        over "DividerX_04"
+                        {
+                            bool physics:collisionEnabled = 0
+                        }
+                        over "DividerX_05"
+                        {
+                            bool physics:collisionEnabled = 0
+                        }
+                        over "DividerX_06"
+                        {
+                            bool physics:collisionEnabled = 0
+                        }
+                        over "DividerX_07"
+                        {
+                            bool physics:collisionEnabled = 0
+                        }
+                        over "DividerX_08"
+                        {
+                            bool physics:collisionEnabled = 0
+                        }
+                        over "DividerX_09"
+                        {
+                            bool physics:collisionEnabled = 0
+                        }
+                        over "DividerX_10"
+                        {
+                            bool physics:collisionEnabled = 0
+                        }
+                        over "DividerY_00"
+                        {
+                            bool physics:collisionEnabled = 0
+                        }
+                        over "DividerY_01"
+                        {
+                            bool physics:collisionEnabled = 0
+                        }
+                        over "DividerY_02"
+                        {
+                            bool physics:collisionEnabled = 0
+                        }
+                        over "DividerY_03"
+                        {
+                            bool physics:collisionEnabled = 0
+                        }
+                    }
+                }
+            }
+            over "TubeRack"
+            {
+                over "TubeRack"
+                {
+                    over "collision_066"
+                    {
+                        bool physics:collisionEnabled = 0
+                    }
+                    over "collision_067"
+                    {
+                        bool physics:collisionEnabled = 0
+                    }
+                    over "collision_068"
+                    {
+                        bool physics:collisionEnabled = 0
+                    }
+                    over "collision_069"
+                    {
+                        bool physics:collisionEnabled = 0
+                    }
+                    over "collision_070"
+                    {
+                        bool physics:collisionEnabled = 0
+                    }
+                    over "collision_074"
+                    {
+                        bool physics:collisionEnabled = 0
+                    }
+                    over "collision_075"
+                    {
+                        bool physics:collisionEnabled = 0
+                    }
+                    over "collision_076"
+                    {
+                        bool physics:collisionEnabled = 0
+                    }
+                    over "collision_077"
+                    {
+                        bool physics:collisionEnabled = 0
+                    }
+                    over "collision_078"
+                    {
+                        bool physics:collisionEnabled = 0
+                    }
+                    over "collision_079"
+                    {
+                        bool physics:collisionEnabled = 0
+                    }
+                    over "collision_080"
+                    {
+                        bool physics:collisionEnabled = 0
+                    }
+                    over "collision_081"
+                    {
+                        bool physics:collisionEnabled = 0
+                    }
+                    over "collision_082"
+                    {
+                        bool physics:collisionEnabled = 0
+                    }
+                    over "collision_083"
+                    {
+                        bool physics:collisionEnabled = 0
+                    }
+                    over "collision_084"
+                    {
+                        bool physics:collisionEnabled = 0
+                    }
+                    over "collision_085"
+                    {
+                        bool physics:collisionEnabled = 0
+                    }
+                    over "collision_086"
+                    {
+                        bool physics:collisionEnabled = 0
+                    }
+                    over "collision_087"
+                    {
+                        bool physics:collisionEnabled = 0
+                    }
+                    over "collision_088"
+                    {
+                        bool physics:collisionEnabled = 0
+                    }
+                    over "collision_089"
+                    {
+                        bool physics:collisionEnabled = 0
+                    }
+                    over "collision_090"
+                    {
+                        bool physics:collisionEnabled = 0
+                    }
+                    over "collision_091"
+                    {
+                        bool physics:collisionEnabled = 0
+                    }
+                    over "collision_092"
+                    {
+                        bool physics:collisionEnabled = 0
+                    }
+                    over "collision_093"
+                    {
+                        bool physics:collisionEnabled = 0
+                    }
+                    over "collision_094"
+                    {
+                        bool physics:collisionEnabled = 0
+                    }
+                    over "collision_095"
+                    {
+                        bool physics:collisionEnabled = 0
+                    }
+                    over "collision_096"
+                    {
+                        bool physics:collisionEnabled = 0
+                    }
+                    over "collision_097"
+                    {
+                        bool physics:collisionEnabled = 0
+                    }
+                    over "collision_098"
+                    {
+                        bool physics:collisionEnabled = 0
+                    }
+                    over "collision_099"
+                    {
+                        bool physics:collisionEnabled = 0
+                    }
+                    over "collision_100"
+                    {
+                        bool physics:collisionEnabled = 0
+                    }
+                }
+            }
+            over "TubeRack_B"
+            {
+                over "TubeRack"
+                {
+                    over "collision_066"
+                    {
+                        bool physics:collisionEnabled = 0
+                    }
+                    over "collision_067"
+                    {
+                        bool physics:collisionEnabled = 0
+                    }
+                    over "collision_068"
+                    {
+                        bool physics:collisionEnabled = 0
+                    }
+                    over "collision_069"
+                    {
+                        bool physics:collisionEnabled = 0
+                    }
+                    over "collision_070"
+                    {
+                        bool physics:collisionEnabled = 0
+                    }
+                    over "collision_074"
+                    {
+                        bool physics:collisionEnabled = 0
+                    }
+                    over "collision_075"
+                    {
+                        bool physics:collisionEnabled = 0
+                    }
+                    over "collision_076"
+                    {
+                        bool physics:collisionEnabled = 0
+                    }
+                    over "collision_077"
+                    {
+                        bool physics:collisionEnabled = 0
+                    }
+                    over "collision_078"
+                    {
+                        bool physics:collisionEnabled = 0
+                    }
+                    over "collision_079"
+                    {
+                        bool physics:collisionEnabled = 0
+                    }
+                    over "collision_080"
+                    {
+                        bool physics:collisionEnabled = 0
+                    }
+                    over "collision_081"
+                    {
+                        bool physics:collisionEnabled = 0
+                    }
+                    over "collision_082"
+                    {
+                        bool physics:collisionEnabled = 0
+                    }
+                    over "collision_083"
+                    {
+                        bool physics:collisionEnabled = 0
+                    }
+                    over "collision_084"
+                    {
+                        bool physics:collisionEnabled = 0
+                    }
+                    over "collision_085"
+                    {
+                        bool physics:collisionEnabled = 0
+                    }
+                    over "collision_086"
+                    {
+                        bool physics:collisionEnabled = 0
+                    }
+                    over "collision_087"
+                    {
+                        bool physics:collisionEnabled = 0
+                    }
+                    over "collision_088"
+                    {
+                        bool physics:collisionEnabled = 0
+                    }
+                    over "collision_089"
+                    {
+                        bool physics:collisionEnabled = 0
+                    }
+                    over "collision_090"
+                    {
+                        bool physics:collisionEnabled = 0
+                    }
+                    over "collision_091"
+                    {
+                        bool physics:collisionEnabled = 0
+                    }
+                    over "collision_092"
+                    {
+                        bool physics:collisionEnabled = 0
+                    }
+                    over "collision_093"
+                    {
+                        bool physics:collisionEnabled = 0
+                    }
+                    over "collision_094"
+                    {
+                        bool physics:collisionEnabled = 0
+                    }
+                    over "collision_095"
+                    {
+                        bool physics:collisionEnabled = 0
+                    }
+                    over "collision_096"
+                    {
+                        bool physics:collisionEnabled = 0
+                    }
+                    over "collision_097"
+                    {
+                        bool physics:collisionEnabled = 0
+                    }
+                    over "collision_098"
+                    {
+                        bool physics:collisionEnabled = 0
+                    }
+                    over "collision_099"
+                    {
+                        bool physics:collisionEnabled = 0
+                    }
+                    over "collision_100"
+                    {
+                        bool physics:collisionEnabled = 0
+                    }
+                }
+            }
+            over "TipRack200uL"
+            {
+                over "Geometry"
+                {
+                    over "TopPlate"
+                    {
+                        bool physics:collisionEnabled = 0
+                    }
+                    over "Guides"
+                    {
+                        bool physics:collisionEnabled = 0
+                    }
+                    over "BorderLeft"
+                    {
+                        bool physics:collisionEnabled = 0
+                    }
+                    over "BorderRight"
+                    {
+                        bool physics:collisionEnabled = 0
+                    }
+                    over "BorderFront"
+                    {
+                        bool physics:collisionEnabled = 0
+                    }
+                    over "BorderBack"
+                    {
+                        bool physics:collisionEnabled = 0
+                    }
+                    over "WallLeft"
+                    {
+                        bool physics:collisionEnabled = 0
+                    }
+                    over "WallRight"
+                    {
+                        bool physics:collisionEnabled = 0
+                    }
+                    over "WallFront"
+                    {
+                        bool physics:collisionEnabled = 0
+                    }
+                    over "WallBack"
+                    {
+                        bool physics:collisionEnabled = 0
+                    }
+                    over "Bottom"
+                    {
+                        bool physics:collisionEnabled = 0
+                    }
+                }
+                over "VisualShell"
+                {
+                    over "TrayFinal"
+                    {
+                        bool physics:collisionEnabled = 0
+                    }
+                }
+            }
+            over "PipetteRack"
+            {
+                over "PipetteRack"
+                {
+                    over "collision_045"
+                    {
+                        bool physics:collisionEnabled = 0
+                    }
+                    over "collision_046"
+                    {
+                        bool physics:collisionEnabled = 0
+                    }
+                    over "collision_047"
+                    {
+                        bool physics:collisionEnabled = 0
+                    }
+                }
+            }
+        }
+    }
+}

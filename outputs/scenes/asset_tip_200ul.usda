@@ -1,0 +1,850 @@
+#usda 1.0
+(
+    metersPerUnit = 1
+    subLayers = [
+        @../../assets/scenes/biolab_main_v09.usda@
+    ]
+    upAxis = "Z"
+)
+
+# asset_tip_200ul（生成物：overlay 只停用/移位，不改基础场景）
+over "World"
+{
+    over "TaskArea"
+    {
+        over "CultureMedia" (
+            active = false
+        )
+        {
+            # 试剂槽停用
+        }
+
+        over "Fixtures"
+        {
+            over "CentrifugeTubeRack" (
+                active = false
+            )
+            {
+                # 夹具停用（去掉架/槽碰撞）
+            }
+
+            over "PipetteRack" (
+                active = false
+            )
+            {
+                # 夹具停用（去掉架/槽碰撞）
+            }
+
+            over "TubeRack" (
+                active = false
+            )
+            {
+                # 夹具停用（去掉架/槽碰撞）
+            }
+
+            over "TubeRack_B" (
+                active = false
+            )
+            {
+                # 夹具停用（去掉架/槽碰撞）
+            }
+
+        }
+
+        over "Objects"
+        {
+            over "CentrifugeTubes" (
+                active = false
+            )
+            {
+                # 整组耗材停用
+            }
+
+            over "Tips"
+            {
+                over "RackPool"
+                {
+                    over "Tip_A01" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tip_A02" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tip_A03" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tip_A04" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tip_A05" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tip_A06" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tip_A07" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tip_A08" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tip_A09" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tip_A10" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tip_A11" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tip_A12" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tip_B01" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tip_B02" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tip_B03" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tip_B05" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tip_B06" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tip_B07" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tip_B08" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tip_B09" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tip_B10" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tip_B11" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tip_B12" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tip_C01" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tip_C02" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tip_C03" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tip_C04" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tip_C05" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tip_C06" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tip_C07" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tip_C08" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tip_C09" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tip_C10" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tip_C11" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tip_C12" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tip_D01" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tip_D02" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tip_D03" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tip_D04" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tip_D05" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tip_D06" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tip_D07" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tip_D08" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tip_D09" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tip_D10" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tip_D11" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tip_D12" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tip_E01" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tip_E02" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tip_E03" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tip_E04" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tip_E05" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tip_E06" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tip_E07" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tip_E08" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tip_E09" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tip_E10" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tip_E11" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tip_E12" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tip_F01" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tip_F02" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tip_F03" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tip_F04" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tip_F05" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tip_F06" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tip_F07" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tip_F08" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tip_F09" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tip_F10" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tip_F11" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tip_F12" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tip_G01" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tip_G02" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tip_G03" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tip_G04" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tip_G05" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tip_G06" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tip_G07" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tip_G08" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tip_G09" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tip_G10" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tip_G11" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tip_G12" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tip_H01" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tip_H02" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tip_H03" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tip_H04" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tip_H05" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tip_H06" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tip_H07" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tip_H08" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tip_H09" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tip_H10" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tip_H11" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                    over "Tip_H12" (
+                        active = false
+                    )
+                    {
+                        # 非目标件停用
+                    }
+
+                }
+
+            }
+
+            over "Tubes" (
+                active = false
+            )
+            {
+                # 整组耗材停用
+            }
+
+        }
+
+        over "Stations"
+        {
+            over "Cryovial" (
+                active = false
+            )
+            {
+                # 非目标散件停用
+            }
+
+            over "Cryovial_1" (
+                active = false
+            )
+            {
+                # 非目标散件停用
+            }
+
+            over "Cryovial_2" (
+                active = false
+            )
+            {
+                # 非目标散件停用
+            }
+
+            over "Cryovial_3" (
+                active = false
+            )
+            {
+                # 非目标散件停用
+            }
+
+            over "Cryovial_4" (
+                active = false
+            )
+            {
+                # 非目标散件停用
+            }
+
+            over "Cryovial_5" (
+                active = false
+            )
+            {
+                # 非目标散件停用
+            }
+
+            over "Cryovial_6" (
+                active = false
+            )
+            {
+                # 非目标散件停用
+            }
+
+            over "Dish100" (
+                active = false
+            )
+            {
+                # 非目标散件停用
+            }
+
+            over "Dish100_1" (
+                active = false
+            )
+            {
+                # 非目标散件停用
+            }
+
+            over "Dish100_2" (
+                active = false
+            )
+            {
+                # 非目标散件停用
+            }
+
+            over "PlateRack60" (
+                active = false
+            )
+            {
+                # 非目标散件停用
+            }
+
+            over "TipBox24" (
+                active = false
+            )
+            {
+                # 非目标散件停用
+            }
+
+            over "WellPlate96" (
+                active = false
+            )
+            {
+                # 非目标散件停用
+            }
+
+            over "WellPlate96_1" (
+                active = false
+            )
+            {
+                # 非目标散件停用
+            }
+
+        }
+
+    }
+
+}
+

@@ -1,0 +1,34 @@
+{
+ "mode": "reachable",
+ "scene": "asset_wellplate_96_go.usda",
+ "n": 1,
+ "tally": {
+  "well-formed": 1
+ },
+ "unreadable": [],
+ "rows": [
+  {
+   "id": "asset_wellplate96",
+   "suite": "assets",
+   "language": "把96 孔板沿台面推到旁边的空位上。",
+   "verdict": "well-formed",
+   "ejected": null,
+   "detail": {
+    "ok": true,
+    "result": "measured",
+    "pos": [
+     -1.344,
+     -1.4453,
+     0.8818
+    ],
+    "dxy": [
+     0.016,
+     0.0147
+    ],
+    "dz": -0.002,
+    "xy_tol": 0.03,
+    "z_tol": 0.005
+   }
+  }
+ ]
+}

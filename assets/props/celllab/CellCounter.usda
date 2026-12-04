@@ -1,0 +1,209 @@
+#usda 1.0
+(
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+def Xform "CellCounter"
+{
+    def Xform "cnt_body" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+    )
+    {
+        bool physics:kinematicEnabled = 1
+        float physics:mass = 3
+        double3 xformOp:translate = (0, 0, 0.1)
+        uniform token[] xformOpOrder = ["xformOp:translate"]
+
+        def Cube "cnt_body_geom" (
+            prepend apiSchemas = ["PhysicsCollisionAPI"]
+        )
+        {
+            color3f[] primvars:displayColor = [(0.42, 0.45, 0.48)] (
+                interpolation = "constant"
+            )
+            double size = 1
+            float3 xformOp:scale = (0.28, 0.28, 0.2)
+            double3 xformOp:translate = (0, 0, 0)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        }
+    }
+
+    def Cube "cnt_hood_left" (
+        prepend apiSchemas = ["PhysicsCollisionAPI"]
+    )
+    {
+        color3f[] primvars:displayColor = [(0.42, 0.45, 0.48)] (
+            interpolation = "constant"
+        )
+        double size = 1
+        float3 xformOp:scale = (0.012, 0.2, 0.12)
+        double3 xformOp:translate = (-0.134, -0.03, 0.26)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+
+    def Cube "cnt_hood_right" (
+        prepend apiSchemas = ["PhysicsCollisionAPI"]
+    )
+    {
+        color3f[] primvars:displayColor = [(0.42, 0.45, 0.48)] (
+            interpolation = "constant"
+        )
+        double size = 1
+        float3 xformOp:scale = (0.012, 0.2, 0.12)
+        double3 xformOp:translate = (0.134, -0.03, 0.26)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+
+    def Cube "cnt_hood_back" (
+        prepend apiSchemas = ["PhysicsCollisionAPI"]
+    )
+    {
+        color3f[] primvars:displayColor = [(0.42, 0.45, 0.48)] (
+            interpolation = "constant"
+        )
+        double size = 1
+        float3 xformOp:scale = (0.28, 0.012, 0.12)
+        double3 xformOp:translate = (0, 0.064, 0.26)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+
+    def Cube "cnt_hood_top" (
+        prepend apiSchemas = ["PhysicsCollisionAPI"]
+    )
+    {
+        color3f[] primvars:displayColor = [(0.42, 0.45, 0.48)] (
+            interpolation = "constant"
+        )
+        double size = 1
+        float3 xformOp:scale = (0.28, 0.2, 0.012)
+        double3 xformOp:translate = (0, -0.03, 0.314)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+
+    def Xform "tray" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+    )
+    {
+        float physics:mass = 0.06
+        double3 xformOp:translate = (0, -0.09, 0.215)
+        uniform token[] xformOpOrder = ["xformOp:translate"]
+
+        def Cube "tray_floor" (
+            prepend apiSchemas = ["PhysicsCollisionAPI"]
+        )
+        {
+            color3f[] primvars:displayColor = [(0.3, 0.32, 0.35)] (
+                interpolation = "constant"
+            )
+            double size = 1
+            float3 xformOp:scale = (0.16, 0.12, 0.006)
+            double3 xformOp:translate = (0, 0.085, -0.003)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        }
+
+        def Cube "tray_grip" (
+            prepend apiSchemas = ["PhysicsCollisionAPI"]
+        )
+        {
+            color3f[] primvars:displayColor = [(0.18, 0.19, 0.21)] (
+                interpolation = "constant"
+            )
+            double size = 1
+            float3 xformOp:scale = (0.05, 0.008, 0.02)
+            double3 xformOp:translate = (0, 0.025, 0.012)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        }
+    }
+
+    def Xform "cnt_lid" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+    )
+    {
+        float physics:mass = 0.08
+        double3 xformOp:translate = (0, 0.075, 0.325)
+        uniform token[] xformOpOrder = ["xformOp:translate"]
+
+        def Cube "lid_plate" (
+            prepend apiSchemas = ["PhysicsCollisionAPI"]
+        )
+        {
+            color3f[] primvars:displayColor = [(0.18, 0.19, 0.21)] (
+                interpolation = "constant"
+            )
+            double size = 1
+            float3 xformOp:scale = (0.26, 0.18, 0.008)
+            double3 xformOp:translate = (0, -0.105, 0.004)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        }
+    }
+
+    def Scope "Joints"
+    {
+        def PhysicsPrismaticJoint "tray" (
+            prepend apiSchemas = ["PhysicsDriveAPI:linear"]
+            customData = {
+                dictionary "ccl:joint" = {
+                    string axis = "Y"
+                    string body0 = "/CellCounter/cnt_body"
+                    double hi = 0
+                    string kind = "prismatic"
+                    double lo = -0.11
+                    string part = "/CellCounter/tray"
+                }
+            }
+        )
+        {
+            float drive:linear:physics:damping = 20
+            float drive:linear:physics:maxForce = 25
+            float drive:linear:physics:stiffness = 120
+            float drive:linear:physics:targetPosition = 0
+            uniform token physics:axis = "Y"
+            rel physics:body0 = </CellCounter/cnt_body>
+            rel physics:body1 = </CellCounter/tray>
+            point3f physics:localPos0 = (0, -0.09, 0.115)
+            float physics:lowerLimit = -0.11
+            float physics:upperLimit = 0
+            double3 xformOp:translate = (0, -0.09, 0.215)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+
+        def PhysicsRevoluteJoint "cnt_lid" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular"]
+            customData = {
+                dictionary "ccl:joint" = {
+                    string axis = "X"
+                    string body0 = "/CellCounter/cnt_body"
+                    double hi = 0
+                    string kind = "revolute"
+                    double lo = -100
+                    string part = "/CellCounter/cnt_lid"
+                }
+            }
+        )
+        {
+            float drive:angular:physics:damping = 0.8
+            float drive:angular:physics:maxForce = 1.2
+            float drive:angular:physics:stiffness = 3
+            float drive:angular:physics:targetPosition = 0
+            uniform token physics:axis = "X"
+            rel physics:body0 = </CellCounter/cnt_body>
+            rel physics:body1 = </CellCounter/cnt_lid>
+            point3f physics:localPos0 = (0, 0.075, 0.225)
+            float physics:lowerLimit = -100
+            float physics:upperLimit = 0
+            double3 xformOp:translate = (0, 0.075, 0.325)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+    }
+
+    def "SlotAnchors"
+    {
+        def Xform "TraySlot"
+        {
+            double3 xformOp:translate = (0, 0.02, 0.221)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+    }
+}
+

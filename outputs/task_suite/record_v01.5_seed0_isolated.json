@@ -1,0 +1,253 @@
+{
+ "mode": "record",
+ "suite": "v01.5",
+ "seed": 0,
+ "isolated": true,
+ "dir": "outputs/demo_data_v015",
+ "rows": [
+  {
+   "id": "goal_00",
+   "verdict": "well-formed",
+   "frames": 77,
+   "images": 30
+  },
+  {
+   "id": "goal_01",
+   "verdict": "well-formed",
+   "frames": 77,
+   "images": 30
+  },
+  {
+   "id": "goal_02",
+   "verdict": "well-formed",
+   "frames": 104,
+   "images": 40
+  },
+  {
+   "id": "goal_03",
+   "verdict": "well-formed",
+   "frames": 116,
+   "images": 46
+  },
+  {
+   "id": "goal_04",
+   "verdict": "well-formed",
+   "frames": 77,
+   "images": 30
+  },
+  {
+   "id": "goal_05",
+   "verdict": "well-formed",
+   "frames": 90,
+   "images": 36
+  },
+  {
+   "id": "goal_06",
+   "verdict": "well-formed",
+   "frames": 104,
+   "images": 40
+  },
+  {
+   "id": "goal_07",
+   "verdict": "well-formed",
+   "frames": 77,
+   "images": 30
+  },
+  {
+   "id": "goal_08",
+   "verdict": "well-formed",
+   "frames": 77,
+   "images": 30
+  },
+  {
+   "id": "goal_09",
+   "verdict": "well-formed",
+   "frames": 77,
+   "images": 30
+  },
+  {
+   "id": "long_horizon_00",
+   "verdict": "well-formed",
+   "frames": 116,
+   "images": 46
+  },
+  {
+   "id": "long_horizon_01",
+   "verdict": "well-formed",
+   "frames": 85,
+   "images": 34
+  },
+  {
+   "id": "long_horizon_02",
+   "verdict": "well-formed",
+   "frames": 57,
+   "images": 22
+  },
+  {
+   "id": "long_horizon_03",
+   "verdict": "well-formed",
+   "frames": 106,
+   "images": 42
+  },
+  {
+   "id": "long_horizon_04",
+   "verdict": "well-formed",
+   "frames": 108,
+   "images": 42
+  },
+  {
+   "id": "long_horizon_05",
+   "verdict": "well-formed",
+   "frames": 134,
+   "images": 52
+  },
+  {
+   "id": "long_horizon_06",
+   "verdict": "well-formed",
+   "frames": 67,
+   "images": 26
+  },
+  {
+   "id": "long_horizon_07",
+   "verdict": "well-formed",
+   "frames": 114,
+   "images": 44
+  },
+  {
+   "id": "long_horizon_08",
+   "verdict": "well-formed",
+   "frames": 108,
+   "images": 42
+  },
+  {
+   "id": "long_horizon_09",
+   "verdict": "well-formed",
+   "frames": 85,
+   "images": 34
+  },
+  {
+   "id": "object_00",
+   "verdict": "well-formed",
+   "frames": 108,
+   "images": 42
+  },
+  {
+   "id": "object_01",
+   "verdict": "well-formed",
+   "frames": 116,
+   "images": 46
+  },
+  {
+   "id": "object_02",
+   "verdict": "well-formed",
+   "frames": 77,
+   "images": 30
+  },
+  {
+   "id": "object_03",
+   "verdict": "well-formed",
+   "frames": 108,
+   "images": 42
+  },
+  {
+   "id": "object_04",
+   "verdict": "well-formed",
+   "frames": 77,
+   "images": 30
+  },
+  {
+   "id": "object_05",
+   "verdict": "well-formed",
+   "frames": 77,
+   "images": 30
+  },
+  {
+   "id": "object_06",
+   "verdict": "well-formed",
+   "frames": 104,
+   "images": 40
+  },
+  {
+   "id": "object_07",
+   "verdict": "well-formed",
+   "frames": 104,
+   "images": 40
+  },
+  {
+   "id": "object_08",
+   "verdict": "well-formed",
+   "frames": 116,
+   "images": 46
+  },
+  {
+   "id": "object_09",
+   "verdict": "well-formed",
+   "frames": 77,
+   "images": 30
+  },
+  {
+   "id": "spatial_00",
+   "verdict": "well-formed",
+   "frames": 104,
+   "images": 40
+  },
+  {
+   "id": "spatial_01",
+   "verdict": "well-formed",
+   "frames": 90,
+   "images": 36
+  },
+  {
+   "id": "spatial_02",
+   "verdict": "well-formed",
+   "frames": 77,
+   "images": 30
+  },
+  {
+   "id": "spatial_03",
+   "verdict": "well-formed",
+   "frames": 77,
+   "images": 30
+  },
+  {
+   "id": "spatial_04",
+   "verdict": "well-formed",
+   "frames": 77,
+   "images": 30
+  },
+  {
+   "id": "spatial_05",
+   "verdict": "well-formed",
+   "frames": 77,
+   "images": 30
+  },
+  {
+   "id": "spatial_06",
+   "verdict": "well-formed",
+   "frames": 104,
+   "images": 40
+  },
+  {
+   "id": "spatial_07",
+   "verdict": "well-formed",
+   "frames": 77,
+   "images": 30
+  },
+  {
+   "id": "spatial_08",
+   "verdict": "well-formed",
+   "frames": 90,
+   "images": 36
+  },
+  {
+   "id": "spatial_09",
+   "verdict": "well-formed",
+   "frames": 77,
+   "images": 32
+  }
+ ],
+ "tally": {
+  "well-formed": 40
+ },
+ "note": "38 from batch (transport 30); spatial_05/09 rerecorded with scratch suite v01.5rz release_z_m=0.0, 2-cam transport 30; rejected/ holds original 2 BROKEN samples as evidence"
+}

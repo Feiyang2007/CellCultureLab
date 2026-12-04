@@ -1,0 +1,125 @@
+{
+ "mode": "record",
+ "suite": "v01.5",
+ "seed": 4,
+ "isolated": true,
+ "dir": "outputs/demo_arm_v015",
+ "rows": [
+  {
+   "id": "spatial_02",
+   "verdict": "well-formed",
+   "frames": 283,
+   "images": 112,
+   "secs": 38.6
+  },
+  {
+   "id": "spatial_03",
+   "verdict": "well-formed",
+   "frames": 606,
+   "images": 242,
+   "secs": 49.8
+  },
+  {
+   "id": "spatial_04",
+   "verdict": "well-formed",
+   "frames": 620,
+   "images": 248,
+   "secs": 46.6
+  },
+  {
+   "id": "spatial_05",
+   "verdict": "well-formed",
+   "frames": 267,
+   "images": 106,
+   "secs": 35.8
+  },
+  {
+   "id": "spatial_07",
+   "verdict": "well-formed",
+   "frames": 373,
+   "images": 148,
+   "secs": 48.8
+  },
+  {
+   "id": "spatial_09",
+   "verdict": "well-formed",
+   "frames": 620,
+   "images": 248,
+   "secs": 50.3
+  },
+  {
+   "id": "object_02",
+   "verdict": "well-formed",
+   "frames": 278,
+   "images": 110,
+   "secs": 38.1
+  },
+  {
+   "id": "object_04",
+   "verdict": "well-formed",
+   "frames": 620,
+   "images": 248,
+   "secs": 49.3
+  },
+  {
+   "id": "object_05",
+   "verdict": "well-formed",
+   "frames": 389,
+   "images": 154,
+   "secs": 48.2
+  },
+  {
+   "id": "object_09",
+   "verdict": "well-formed",
+   "frames": 632,
+   "images": 252,
+   "secs": 52.1
+  },
+  {
+   "id": "goal_00",
+   "verdict": "BROKEN",
+   "frames": 348,
+   "images": 138,
+   "secs": 53.1
+  },
+  {
+   "id": "goal_01",
+   "verdict": "well-formed",
+   "frames": 606,
+   "images": 242,
+   "secs": 49.4
+  },
+  {
+   "id": "goal_04",
+   "verdict": "well-formed",
+   "frames": 346,
+   "images": 138,
+   "secs": 41.0
+  },
+  {
+   "id": "goal_07",
+   "verdict": "well-formed",
+   "frames": 620,
+   "images": 248,
+   "secs": 52.2
+  },
+  {
+   "id": "goal_08",
+   "verdict": "well-formed",
+   "frames": 606,
+   "images": 242,
+   "secs": 50.4
+  },
+  {
+   "id": "goal_09",
+   "verdict": "well-formed",
+   "frames": 226,
+   "images": 90,
+   "secs": 37.4
+  }
+ ],
+ "tally": {
+  "well-formed": 15,
+  "BROKEN": 1
+ }
+}

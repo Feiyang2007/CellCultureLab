@@ -1,0 +1,2635 @@
+{
+ "version": "v01.5",
+ "seed": 4,
+ "base_scene": "assets/scenes/biolab_main_v09.usda",
+ "worktop_z": 0.873,
+ "n_tasks": 40,
+ "by_suite": {
+  "spatial": 10,
+  "object": 10,
+  "goal": 10,
+  "long_horizon": 10
+ },
+ "tasks": [
+  {
+   "id": "spatial_00",
+   "suite": "spatial",
+   "template": 0,
+   "cn": "取放",
+   "language": "把50 mL 离心管从A 号管架大管位的第 B05 位取出来，放进B 号管架大管位的第 B04 位。",
+   "init": [
+    {
+     "object": "tube_50ml",
+     "object_cn": "50 mL 离心管",
+     "prim": "/World/TaskArea/Objects/Tubes/RackPoolLarge/Tube_B05/TubeWithCap/Tube/Tube",
+     "label": "TubeWithCap",
+     "slot": "/World/TaskArea/Fixtures/TubeRack/SlotAnchorsLarge/Slot_B05",
+     "authored_pos": [
+      -1.6222,
+      -1.3582,
+      0.8823
+     ],
+     "grasp_z_offset": 0.045,
+     "size": [
+      0.0291,
+      0.0291,
+      0.1146
+     ]
+    }
+   ],
+   "goal": {
+    "type": "in_slot",
+    "object": "/World/TaskArea/Objects/Tubes/RackPoolLarge/Tube_B05/TubeWithCap/Tube/Tube",
+    "slot": "/World/TaskArea/Fixtures/TubeRack_B/SlotAnchorsLarge/Slot_B04",
+    "target_xyz": [
+     -1.3854,
+     -1.6514,
+     0.8823
+    ],
+    "xy_tol_m": 0.012,
+    "z_off_m": -0.0496,
+    "z_expect": 0.8823,
+    "z_tol_m": 0.024,
+    "oracle_pose_xyz": [
+     -1.3854,
+     -1.6514,
+     0.8823
+    ],
+    "release_z_m": 0.012,
+    "z_off_src": "等高组实测"
+   }
+  },
+  {
+   "id": "spatial_01",
+   "suite": "spatial",
+   "template": 0,
+   "cn": "取放",
+   "language": "把200 µL 枪头从96 位枪头架取出来，放到实验台面空着的地方。",
+   "init": [
+    {
+     "object": "tip_200ul",
+     "object_cn": "200 µL 枪头",
+     "prim": "/World/TaskArea/Objects/Tips/RackPool/Tip_E06",
+     "label": "Tip_E06",
+     "slot": "/World/TaskArea/Fixtures/TipRack200uL/SlotAnchors/Slot_E06",
+     "authored_pos": [
+      -1.4495,
+      -1.1579,
+      0.9254
+     ],
+     "grasp_z_offset": 0.03,
+     "size": [
+      0.0058,
+      0.0057,
+      0.05
+     ]
+    }
+   ],
+   "goal": {
+    "type": "in_volume",
+    "object": "/World/TaskArea/Objects/Tips/RackPool/Tip_E06",
+    "volume": "/World/Environment/Lab_021/TableTopCollision_Physics",
+    "on_surface": true,
+    "target_xyz": [
+     -1.5264,
+     -1.2543,
+     0.8761
+    ],
+    "xy_tol_m": 0.035,
+    "z_expect": 0.8761,
+    "z_tol_m": 0.02,
+    "footprint_mm": [
+     5.8,
+     5.7
+    ],
+    "z_off_src": "computed:台面顶+躺倒原点高（锥形件出生姿态站不住，终态=躺倒）",
+    "oracle_pose_xyz": [
+     -1.4764,
+     -1.2543,
+     0.9237
+    ]
+   }
+  },
+  {
+   "id": "spatial_02",
+   "suite": "spatial",
+   "template": 0,
+   "cn": "取放",
+   "language": "把1.5 mL 微量离心管从60 位离心管架取出来，放到实验台面空着的地方。",
+   "init": [
+    {
+     "object": "tube_1p5ml",
+     "object_cn": "1.5 mL 微量离心管",
+     "prim": "/World/TaskArea/Objects/CentrifugeTubes/RackPool/Tube_R04_C10",
+     "label": "Tube_R04_C10",
+     "slot": "/World/TaskArea/Fixtures/CentrifugeTubeRack/CentrifugeTubeRack60/Frames/TubeSlots/Slot_R04_C10",
+     "authored_pos": [
+      -1.6248,
+      -1.6145,
+      0.8719
+     ],
+     "grasp_z_offset": 0.02,
+     "size": [
+      0.0124,
+      0.0124,
+      0.0446
+     ]
+    }
+   ],
+   "goal": {
+    "type": "in_volume",
+    "object": "/World/TaskArea/Objects/CentrifugeTubes/RackPool/Tube_R04_C10",
+    "volume": "/World/Environment/Lab_021/TableTopCollision_Physics",
+    "on_surface": true,
+    "target_xyz": [
+     -1.5331,
+     -1.571,
+     0.8737
+    ],
+    "xy_tol_m": 0.03,
+    "z_expect": 0.8737,
+    "z_tol_m": 0.005,
+    "footprint_mm": [
+     12.4,
+     12.4
+    ],
+    "z_off_src": "computed:台面顶+2mm+盒底到几何中心",
+    "oracle_pose_xyz": [
+     -1.5331,
+     -1.571,
+     0.8737
+    ]
+   }
+  },
+  {
+   "id": "spatial_03",
+   "suite": "spatial",
+   "template": 0,
+   "cn": "取放",
+   "language": "打开冻存盒滑盖。 把冻存管从25 位冻存盒取出来，放到实验台面空着的地方。",
+   "init": [
+    {
+     "object": "cryovial",
+     "object_cn": "冻存管",
+     "prim": "/World/TaskArea/Stations/Cryovial_1",
+     "label": "Cryovial_1",
+     "slot": "/World/TaskArea/Stations/AClass/CryoBox25/SlotAnchors/BoxSlots_00",
+     "authored_pos": [
+      -0.828,
+      0.232,
+      0.8817
+     ],
+     "grasp_z_offset": 0.015,
+     "size": [
+      0.0108,
+      0.0108,
+      0.0349
+     ]
+    }
+   ],
+   "goal": {
+    "type": "sequence",
+    "steps": [
+     {
+      "type": "joint_linear",
+      "joint": "/World/TaskArea/Stations/AClass/CryoBox25/Joints/cryo_lid",
+      "state": "open",
+      "axis": [
+       1.0,
+       0.0,
+       0.0
+      ],
+      "expect_m": -0.1,
+      "tol_m": 0.03
+     },
+     {
+      "type": "in_volume",
+      "object": "/World/TaskArea/Stations/Cryovial_1",
+      "volume": "/World/Environment/Lab_021/TableTopCollision_Physics",
+      "on_surface": true,
+      "target_xyz": [
+       -0.8939,
+       0.3082,
+       0.8737
+      ],
+      "xy_tol_m": 0.03,
+      "z_expect": 0.8737,
+      "z_tol_m": 0.005,
+      "footprint_mm": [
+       10.8,
+       10.8
+      ],
+      "z_off_src": "computed:台面顶+2mm+盒底到几何中心",
+      "oracle_pose_xyz": [
+       -0.8939,
+       0.3082,
+       0.8737
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "spatial_04",
+   "suite": "spatial",
+   "template": 0,
+   "cn": "取放",
+   "language": "打开生物安全柜前窗。 打开CO2 培养箱箱门。 把100 mm 培养皿从生物安全柜台面的第 WorkSlots_00 位取出来，放进CO2 培养箱下层搁板的第 ShelfLowerSlots_01 位。",
+   "init": [
+    {
+     "object": "dish_100mm",
+     "object_cn": "100 mm 培养皿",
+     "prim": "/World/TaskArea/Stations/Dish100_1",
+     "label": "Dish100_1",
+     "slot": "/World/TaskArea/Stations/AClass/BiosafetyCabinet/SlotAnchors/WorkSlots_00",
+     "authored_pos": [
+      -1.58,
+      0.56,
+      0.9567
+     ],
+     "grasp_z_offset": 0.004,
+     "size": [
+      0.089,
+      0.089,
+      0.02
+     ]
+    }
+   ],
+   "goal": {
+    "type": "sequence",
+    "steps": [
+     {
+      "type": "joint_linear",
+      "joint": "/World/TaskArea/Stations/AClass/BiosafetyCabinet/Joints/sash",
+      "state": "open",
+      "axis": [
+       0.0,
+       0.0,
+       1.0
+      ],
+      "expect_m": 0.16,
+      "tol_m": 0.03
+     },
+     {
+      "type": "joint_angle",
+      "joint": "/World/TaskArea/Stations/AClass/Co2Incubator/Joints/door",
+      "state": "open",
+      "axis": [
+       0.0,
+       0.0,
+       1.0
+      ],
+      "expect_deg": -100.0,
+      "tol_deg": 20.0
+     },
+     {
+      "type": "in_slot",
+      "object": "/World/TaskArea/Stations/Dish100_1",
+      "slot": "/World/TaskArea/Stations/AClass/Co2Incubator/SlotAnchors/ShelfLowerSlots_01",
+      "target_xyz": [
+       -1.72,
+       -0.14,
+       1.0777
+      ],
+      "xy_tol_m": 0.012,
+      "z_off_m": 0.0,
+      "z_expect": 1.0777,
+      "z_tol_m": 0.03,
+      "oracle_pose_xyz": [
+       -1.72,
+       -0.14,
+       1.0777
+      ],
+      "z_off_src": "承托面实测"
+     }
+    ]
+   }
+  },
+  {
+   "id": "spatial_05",
+   "suite": "spatial",
+   "template": 0,
+   "cn": "取放",
+   "language": "把1.5 mL 微量离心管从60 位离心管架取出来，放到实验台面空着的地方。",
+   "init": [
+    {
+     "object": "tube_1p5ml",
+     "object_cn": "1.5 mL 微量离心管",
+     "prim": "/World/TaskArea/Objects/CentrifugeTubes/RackPool/Tube_R02_C04",
+     "label": "Tube_R02_C04",
+     "slot": "/World/TaskArea/Fixtures/CentrifugeTubeRack/CentrifugeTubeRack60/Frames/TubeSlots/Slot_R02_C04",
+     "authored_pos": [
+      -1.6512,
+      -1.7117,
+      0.8719
+     ],
+     "grasp_z_offset": 0.02,
+     "size": [
+      0.0124,
+      0.0124,
+      0.0446
+     ]
+    }
+   ],
+   "goal": {
+    "type": "in_volume",
+    "object": "/World/TaskArea/Objects/CentrifugeTubes/RackPool/Tube_R02_C04",
+    "volume": "/World/Environment/Lab_021/TableTopCollision_Physics",
+    "on_surface": true,
+    "target_xyz": [
+     -1.5531,
+     -1.691,
+     0.8737
+    ],
+    "xy_tol_m": 0.03,
+    "z_expect": 0.8737,
+    "z_tol_m": 0.005,
+    "footprint_mm": [
+     12.4,
+     12.4
+    ],
+    "z_off_src": "computed:台面顶+2mm+盒底到几何中心",
+    "oracle_pose_xyz": [
+     -1.5531,
+     -1.691,
+     0.8737
+    ]
+   }
+  },
+  {
+   "id": "spatial_06",
+   "suite": "spatial",
+   "template": 0,
+   "cn": "取放",
+   "language": "打开冻存盒滑盖。 把冻存管从25 位冻存盒取出来，放到实验台面空着的地方。",
+   "init": [
+    {
+     "object": "cryovial",
+     "object_cn": "冻存管",
+     "prim": "/World/TaskArea/Stations/Cryovial_4",
+     "label": "Cryovial_4",
+     "slot": "/World/TaskArea/Stations/AClass/CryoBox25/SlotAnchors/BoxSlots_03",
+     "authored_pos": [
+      -0.756,
+      0.232,
+      0.8817
+     ],
+     "grasp_z_offset": 0.015,
+     "size": [
+      0.0108,
+      0.0108,
+      0.0349
+     ]
+    }
+   ],
+   "goal": {
+    "type": "sequence",
+    "steps": [
+     {
+      "type": "joint_linear",
+      "joint": "/World/TaskArea/Stations/AClass/CryoBox25/Joints/cryo_lid",
+      "state": "open",
+      "axis": [
+       1.0,
+       0.0,
+       0.0
+      ],
+      "expect_m": -0.1,
+      "tol_m": 0.03
+     },
+     {
+      "type": "in_volume",
+      "object": "/World/TaskArea/Stations/Cryovial_4",
+      "volume": "/World/Environment/Lab_021/TableTopCollision_Physics",
+      "on_surface": true,
+      "target_xyz": [
+       -0.8339,
+       0.1682,
+       0.8737
+      ],
+      "xy_tol_m": 0.03,
+      "z_expect": 0.8737,
+      "z_tol_m": 0.005,
+      "footprint_mm": [
+       10.8,
+       10.8
+      ],
+      "z_off_src": "computed:台面顶+2mm+盒底到几何中心",
+      "oracle_pose_xyz": [
+       -0.8339,
+       0.1682,
+       0.8737
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "spatial_07",
+   "suite": "spatial",
+   "template": 0,
+   "cn": "取放",
+   "language": "把50 mL 离心管从A 号管架大管位的第 B03 位取出来，放进B 号管架大管位的第 B04 位。",
+   "init": [
+    {
+     "object": "tube_50ml",
+     "object_cn": "50 mL 离心管",
+     "prim": "/World/TaskArea/Objects/Tubes/RackPoolLarge/Tube_B03/TubeWithCap/Tube/Tube",
+     "label": "TubeWithCap",
+     "slot": "/World/TaskArea/Fixtures/TubeRack/SlotAnchorsLarge/Slot_B03",
+     "authored_pos": [
+      -1.6222,
+      -1.4302,
+      0.8823
+     ],
+     "grasp_z_offset": 0.045,
+     "size": [
+      0.0291,
+      0.0291,
+      0.1146
+     ]
+    }
+   ],
+   "goal": {
+    "type": "in_slot",
+    "object": "/World/TaskArea/Objects/Tubes/RackPoolLarge/Tube_B03/TubeWithCap/Tube/Tube",
+    "slot": "/World/TaskArea/Fixtures/TubeRack_B/SlotAnchorsLarge/Slot_B04",
+    "target_xyz": [
+     -1.3854,
+     -1.6514,
+     0.8823
+    ],
+    "xy_tol_m": 0.012,
+    "z_off_m": -0.0496,
+    "z_expect": 0.8823,
+    "z_tol_m": 0.024,
+    "oracle_pose_xyz": [
+     -1.3854,
+     -1.6514,
+     0.8823
+    ],
+    "release_z_m": 0.012,
+    "z_off_src": "等高组实测"
+   }
+  },
+  {
+   "id": "spatial_08",
+   "suite": "spatial",
+   "template": 0,
+   "cn": "取放",
+   "language": "把200 µL 枪头从96 位枪头架取出来，放到实验台面空着的地方。",
+   "init": [
+    {
+     "object": "tip_200ul",
+     "object_cn": "200 µL 枪头",
+     "prim": "/World/TaskArea/Objects/Tips/RackPool/Tip_A09",
+     "label": "Tip_A09",
+     "slot": "/World/TaskArea/Fixtures/TipRack200uL/SlotAnchors/Slot_A09",
+     "authored_pos": [
+      -1.4855,
+      -1.1309,
+      0.9254
+     ],
+     "grasp_z_offset": 0.03,
+     "size": [
+      0.0058,
+      0.0057,
+      0.05
+     ]
+    }
+   ],
+   "goal": {
+    "type": "in_volume",
+    "object": "/World/TaskArea/Objects/Tips/RackPool/Tip_A09",
+    "volume": "/World/Environment/Lab_021/TableTopCollision_Physics",
+    "on_surface": true,
+    "target_xyz": [
+     -1.4264,
+     -1.1343,
+     0.8761
+    ],
+    "xy_tol_m": 0.035,
+    "z_expect": 0.8761,
+    "z_tol_m": 0.02,
+    "footprint_mm": [
+     5.8,
+     5.7
+    ],
+    "z_off_src": "computed:台面顶+躺倒原点高（锥形件出生姿态站不住，终态=躺倒）",
+    "oracle_pose_xyz": [
+     -1.3764,
+     -1.1343,
+     0.9237
+    ]
+   }
+  },
+  {
+   "id": "spatial_09",
+   "suite": "spatial",
+   "template": 0,
+   "cn": "取放",
+   "language": "打开生物安全柜前窗。 打开CO2 培养箱箱门。 把100 mm 培养皿从生物安全柜台面的第 WorkSlots_01 位取出来，放进CO2 培养箱下层搁板的第 ShelfLowerSlots_02 位。",
+   "init": [
+    {
+     "object": "dish_100mm",
+     "object_cn": "100 mm 培养皿",
+     "prim": "/World/TaskArea/Stations/Dish100_2",
+     "label": "Dish100_2",
+     "slot": "/World/TaskArea/Stations/AClass/BiosafetyCabinet/SlotAnchors/WorkSlots_01",
+     "authored_pos": [
+      -1.22,
+      0.56,
+      0.9567
+     ],
+     "grasp_z_offset": 0.004,
+     "size": [
+      0.089,
+      0.089,
+      0.02
+     ]
+    }
+   ],
+   "goal": {
+    "type": "sequence",
+    "steps": [
+     {
+      "type": "joint_linear",
+      "joint": "/World/TaskArea/Stations/AClass/BiosafetyCabinet/Joints/sash",
+      "state": "open",
+      "axis": [
+       0.0,
+       0.0,
+       1.0
+      ],
+      "expect_m": 0.16,
+      "tol_m": 0.03
+     },
+     {
+      "type": "joint_angle",
+      "joint": "/World/TaskArea/Stations/AClass/Co2Incubator/Joints/door",
+      "state": "open",
+      "axis": [
+       0.0,
+       0.0,
+       1.0
+      ],
+      "expect_deg": -100.0,
+      "tol_deg": 20.0
+     },
+     {
+      "type": "in_slot",
+      "object": "/World/TaskArea/Stations/Dish100_2",
+      "slot": "/World/TaskArea/Stations/AClass/Co2Incubator/SlotAnchors/ShelfLowerSlots_02",
+      "target_xyz": [
+       -1.57,
+       -0.14,
+       1.0777
+      ],
+      "xy_tol_m": 0.012,
+      "z_off_m": 0.0,
+      "z_expect": 1.0777,
+      "z_tol_m": 0.03,
+      "oracle_pose_xyz": [
+       -1.57,
+       -0.14,
+       1.0777
+      ],
+      "z_off_src": "承托面实测"
+     }
+    ]
+   }
+  },
+  {
+   "id": "object_00",
+   "suite": "object",
+   "template": 0,
+   "cn": "取放",
+   "language": "打开计数仪仓盖。 把1.5 mL 微量离心管从60 位离心管架的第 R04_C08 位取出来，放进计数仪样品托的第 TraySlot 位。",
+   "init": [
+    {
+     "object": "tube_1p5ml",
+     "object_cn": "1.5 mL 微量离心管",
+     "prim": "/World/TaskArea/Objects/CentrifugeTubes/RackPool/Tube_R04_C08",
+     "label": "Tube_R04_C08",
+     "slot": "/World/TaskArea/Fixtures/CentrifugeTubeRack/CentrifugeTubeRack60/Frames/TubeSlots/Slot_R04_C08",
+     "authored_pos": [
+      -1.6248,
+      -1.6469,
+      0.8719
+     ],
+     "grasp_z_offset": 0.02,
+     "size": [
+      0.0124,
+      0.0124,
+      0.0446
+     ]
+    }
+   ],
+   "goal": {
+    "type": "sequence",
+    "steps": [
+     {
+      "type": "joint_angle",
+      "joint": "/World/TaskArea/Stations/AClass/CellCounter/Joints/cnt_lid",
+      "state": "open",
+      "axis": [
+       1.0,
+       0.0,
+       0.0
+      ],
+      "expect_deg": -100.0,
+      "tol_deg": 15.0
+     },
+     {
+      "type": "in_slot",
+      "object": "/World/TaskArea/Objects/CentrifugeTubes/RackPool/Tube_R04_C08",
+      "slot": "/World/TaskArea/Stations/AClass/CellCounter/SlotAnchors/TraySlot",
+      "target_xyz": [
+       -0.78,
+       -0.08,
+       1.0867
+      ],
+      "xy_tol_m": 0.01,
+      "z_off_m": -0.006,
+      "z_expect": 1.0867,
+      "z_tol_m": 0.03,
+      "oracle_pose_xyz": [
+       -0.78,
+       -0.08,
+       1.0867
+      ],
+      "z_off_src": "承托面实测"
+     }
+    ]
+   }
+  },
+  {
+   "id": "object_01",
+   "suite": "object",
+   "template": 0,
+   "cn": "取放",
+   "language": "打开冻存盒滑盖。 打开液氮罐盖。 把冻存管从25 位冻存盒的第 BoxSlots_00 位取出来，放进液氮罐提筒位的第 Canister_02 位。",
+   "init": [
+    {
+     "object": "cryovial",
+     "object_cn": "冻存管",
+     "prim": "/World/TaskArea/Stations/Cryovial_1",
+     "label": "Cryovial_1",
+     "slot": "/World/TaskArea/Stations/AClass/CryoBox25/SlotAnchors/BoxSlots_00",
+     "authored_pos": [
+      -0.828,
+      0.232,
+      0.8817
+     ],
+     "grasp_z_offset": 0.015,
+     "size": [
+      0.0108,
+      0.0108,
+      0.0349
+     ]
+    }
+   ],
+   "goal": {
+    "type": "sequence",
+    "steps": [
+     {
+      "type": "joint_linear",
+      "joint": "/World/TaskArea/Stations/AClass/CryoBox25/Joints/cryo_lid",
+      "state": "open",
+      "axis": [
+       1.0,
+       0.0,
+       0.0
+      ],
+      "expect_m": -0.1,
+      "tol_m": 0.03
+     },
+     {
+      "type": "joint_angle",
+      "joint": "/World/TaskArea/Stations/AClass/LN2Dewar/Joints/dewar_lid",
+      "state": "open",
+      "axis": [
+       0.0,
+       0.0,
+       1.0
+      ],
+      "expect_deg": 120.0,
+      "tol_deg": 20.0
+     },
+     {
+      "type": "in_slot",
+      "object": "/World/TaskArea/Stations/Cryovial_1",
+      "slot": "/World/TaskArea/Stations/AClass/LN2Dewar/SlotAnchors/Canister_02",
+      "target_xyz": [
+       -0.7275,
+       -0.4724,
+       1.2117
+      ],
+      "xy_tol_m": 0.012,
+      "z_off_m": -0.002,
+      "z_expect": 1.2117,
+      "z_tol_m": 0.03,
+      "oracle_pose_xyz": [
+       -0.7275,
+       -0.4724,
+       1.2117
+      ],
+      "release_z_m": 0.02,
+      "z_off_src": "承托面实测"
+     }
+    ]
+   }
+  },
+  {
+   "id": "object_02",
+   "suite": "object",
+   "template": 0,
+   "cn": "取放",
+   "language": "把100 mm 培养皿拿起来，放到实验台面空着的地方。",
+   "init": [
+    {
+     "object": "dish_100mm",
+     "object_cn": "100 mm 培养皿",
+     "prim": "/World/TaskArea/Stations/Dish100",
+     "label": "Dish100",
+     "slot": null,
+     "authored_pos": [
+      -1.609,
+      -0.55,
+      0.873
+     ],
+     "grasp_z_offset": 0.004,
+     "size": [
+      0.089,
+      0.0889,
+      0.02
+     ]
+    }
+   ],
+   "goal": {
+    "type": "in_volume",
+    "object": "/World/TaskArea/Stations/Dish100",
+    "volume": "/World/Environment/Lab_021/TableTopCollision_Physics",
+    "on_surface": true,
+    "target_xyz": [
+     -1.6148,
+     -0.6727,
+     0.8737
+    ],
+    "xy_tol_m": 0.03,
+    "z_expect": 0.8737,
+    "z_tol_m": 0.005,
+    "footprint_mm": [
+     89.0,
+     88.9
+    ],
+    "z_off_src": "computed:台面顶+2mm+盒底到几何中心",
+    "oracle_pose_xyz": [
+     -1.6148,
+     -0.6727,
+     0.8737
+    ]
+   }
+  },
+  {
+   "id": "object_03",
+   "suite": "object",
+   "template": 0,
+   "cn": "取放",
+   "language": "把100 mm 培养皿拿起来，放到实验台面空着的地方。",
+   "init": [
+    {
+     "object": "dish_100mm",
+     "object_cn": "100 mm 培养皿",
+     "prim": "/World/TaskArea/Stations/Dish100_2",
+     "label": "Dish100_2",
+     "slot": null,
+     "authored_pos": [
+      -1.22,
+      0.56,
+      0.9567
+     ],
+     "grasp_z_offset": 0.004,
+     "size": [
+      0.089,
+      0.089,
+      0.02
+     ]
+    }
+   ],
+   "goal": {
+    "type": "in_volume",
+    "object": "/World/TaskArea/Stations/Dish100_2",
+    "volume": "/World/Environment/Lab_021/TableTopCollision_Physics",
+    "on_surface": true,
+    "target_xyz": [
+     -1.2148,
+     0.2873,
+     0.8737
+    ],
+    "xy_tol_m": 0.03,
+    "z_expect": 0.8737,
+    "z_tol_m": 0.005,
+    "footprint_mm": [
+     89.0,
+     89.0
+    ],
+    "z_off_src": "computed:台面顶+2mm+盒底到几何中心",
+    "oracle_pose_xyz": [
+     -1.2148,
+     0.2873,
+     0.8737
+    ]
+   }
+  },
+  {
+   "id": "object_04",
+   "suite": "object",
+   "template": 0,
+   "cn": "取放",
+   "language": "打开生物安全柜前窗。 打开CO2 培养箱箱门。 把100 mm 培养皿从生物安全柜台面的第 WorkSlots_00 位取出来，放进CO2 培养箱下层搁板的第 ShelfLowerSlots_11 位。",
+   "init": [
+    {
+     "object": "dish_100mm",
+     "object_cn": "100 mm 培养皿",
+     "prim": "/World/TaskArea/Stations/Dish100_1",
+     "label": "Dish100_1",
+     "slot": "/World/TaskArea/Stations/AClass/BiosafetyCabinet/SlotAnchors/WorkSlots_00",
+     "authored_pos": [
+      -1.58,
+      0.56,
+      0.9567
+     ],
+     "grasp_z_offset": 0.004,
+     "size": [
+      0.089,
+      0.089,
+      0.02
+     ]
+    }
+   ],
+   "goal": {
+    "type": "sequence",
+    "steps": [
+     {
+      "type": "joint_linear",
+      "joint": "/World/TaskArea/Stations/AClass/BiosafetyCabinet/Joints/sash",
+      "state": "open",
+      "axis": [
+       0.0,
+       0.0,
+       1.0
+      ],
+      "expect_m": 0.16,
+      "tol_m": 0.03
+     },
+     {
+      "type": "joint_angle",
+      "joint": "/World/TaskArea/Stations/AClass/Co2Incubator/Joints/door",
+      "state": "open",
+      "axis": [
+       0.0,
+       0.0,
+       1.0
+      ],
+      "expect_deg": -100.0,
+      "tol_deg": 20.0
+     },
+     {
+      "type": "in_slot",
+      "object": "/World/TaskArea/Stations/Dish100_1",
+      "slot": "/World/TaskArea/Stations/AClass/Co2Incubator/SlotAnchors/ShelfLowerSlots_11",
+      "target_xyz": [
+       -1.72,
+       0.02,
+       1.0777
+      ],
+      "xy_tol_m": 0.012,
+      "z_off_m": 0.0,
+      "z_expect": 1.0777,
+      "z_tol_m": 0.03,
+      "oracle_pose_xyz": [
+       -1.72,
+       0.02,
+       1.0777
+      ],
+      "z_off_src": "承托面实测"
+     }
+    ]
+   }
+  },
+  {
+   "id": "object_05",
+   "suite": "object",
+   "template": 0,
+   "cn": "取放",
+   "language": "把50 mL 离心管从A 号管架大管位的第 B02 位取出来，放进B 号管架大管位的第 B03 位。",
+   "init": [
+    {
+     "object": "tube_50ml",
+     "object_cn": "50 mL 离心管",
+     "prim": "/World/TaskArea/Objects/Tubes/RackPoolLarge/Tube_B02/TubeWithCap/Tube/Tube",
+     "label": "TubeWithCap",
+     "slot": "/World/TaskArea/Fixtures/TubeRack/SlotAnchorsLarge/Slot_B02",
+     "authored_pos": [
+      -1.6222,
+      -1.4662,
+      0.8823
+     ],
+     "grasp_z_offset": 0.045,
+     "size": [
+      0.0291,
+      0.0291,
+      0.1146
+     ]
+    }
+   ],
+   "goal": {
+    "type": "in_slot",
+    "object": "/World/TaskArea/Objects/Tubes/RackPoolLarge/Tube_B02/TubeWithCap/Tube/Tube",
+    "slot": "/World/TaskArea/Fixtures/TubeRack_B/SlotAnchorsLarge/Slot_B03",
+    "target_xyz": [
+     -1.3854,
+     -1.6874,
+     0.8823
+    ],
+    "xy_tol_m": 0.012,
+    "z_off_m": -0.0496,
+    "z_expect": 0.8823,
+    "z_tol_m": 0.024,
+    "oracle_pose_xyz": [
+     -1.3854,
+     -1.6874,
+     0.8823
+    ],
+    "release_z_m": 0.012,
+    "z_off_src": "等高组实测"
+   }
+  },
+  {
+   "id": "object_06",
+   "suite": "object",
+   "template": 0,
+   "cn": "取放",
+   "language": "把冻存管拿起来，放进100 mm 皿内。",
+   "init": [
+    {
+     "object": "cryovial",
+     "object_cn": "冻存管",
+     "prim": "/World/TaskArea/Stations/Cryovial_1",
+     "label": "Cryovial_1",
+     "slot": null,
+     "authored_pos": [
+      -0.828,
+      0.232,
+      0.8817
+     ],
+     "grasp_z_offset": 0.015,
+     "size": [
+      0.0108,
+      0.0108,
+      0.0349
+     ]
+    }
+   ],
+   "goal": {
+    "type": "in_volume",
+    "object": "/World/TaskArea/Stations/Cryovial_1",
+    "volume": "/World/TaskArea/Stations/Dish100",
+    "target_xyz": [
+     -1.6081,
+     -0.549,
+     0.876
+    ],
+    "xy_tol_m": 0.026,
+    "z_expect": 0.876,
+    "z_tol_m": 0.005,
+    "floor_z": 0.876,
+    "container_h": 0.02,
+    "z_off_m": 0.0,
+    "z_off_src": "computed:容器外底+3mm+原点到盒底",
+    "landing": {
+     "method": "clearance_scan",
+     "walls": 16,
+     "footprint_mm": [
+      10.8,
+      10.8
+     ]
+    },
+    "oracle_pose_xyz": [
+     -1.6081,
+     -0.549,
+     0.876
+    ]
+   }
+  },
+  {
+   "id": "object_07",
+   "suite": "object",
+   "template": 0,
+   "cn": "取放",
+   "language": "把100 mm 培养皿拿起来，放到实验台面空着的地方。",
+   "init": [
+    {
+     "object": "dish_100mm",
+     "object_cn": "100 mm 培养皿",
+     "prim": "/World/TaskArea/Stations/Dish100_1",
+     "label": "Dish100_1",
+     "slot": null,
+     "authored_pos": [
+      -1.58,
+      0.56,
+      0.9567
+     ],
+     "grasp_z_offset": 0.004,
+     "size": [
+      0.089,
+      0.089,
+      0.02
+     ]
+    }
+   ],
+   "goal": {
+    "type": "in_volume",
+    "object": "/World/TaskArea/Stations/Dish100_1",
+    "volume": "/World/Environment/Lab_021/TableTopCollision_Physics",
+    "on_surface": true,
+    "target_xyz": [
+     -1.8948,
+     0.5673,
+     0.8737
+    ],
+    "xy_tol_m": 0.03,
+    "z_expect": 0.8737,
+    "z_tol_m": 0.005,
+    "footprint_mm": [
+     89.0,
+     89.0
+    ],
+    "z_off_src": "computed:台面顶+2mm+盒底到几何中心",
+    "oracle_pose_xyz": [
+     -1.8948,
+     0.5673,
+     0.8737
+    ]
+   }
+  },
+  {
+   "id": "object_08",
+   "suite": "object",
+   "template": 0,
+   "cn": "取放",
+   "language": "打开生物安全柜前窗。 打开CO2 培养箱箱门。 把100 mm 培养皿从生物安全柜台面的第 WorkSlots_00 位取出来，放进CO2 培养箱下层搁板的第 ShelfLowerSlots_00 位。",
+   "init": [
+    {
+     "object": "dish_100mm",
+     "object_cn": "100 mm 培养皿",
+     "prim": "/World/TaskArea/Stations/Dish100_1",
+     "label": "Dish100_1",
+     "slot": "/World/TaskArea/Stations/AClass/BiosafetyCabinet/SlotAnchors/WorkSlots_00",
+     "authored_pos": [
+      -1.58,
+      0.56,
+      0.9567
+     ],
+     "grasp_z_offset": 0.004,
+     "size": [
+      0.089,
+      0.089,
+      0.02
+     ]
+    }
+   ],
+   "goal": {
+    "type": "sequence",
+    "steps": [
+     {
+      "type": "joint_linear",
+      "joint": "/World/TaskArea/Stations/AClass/BiosafetyCabinet/Joints/sash",
+      "state": "open",
+      "axis": [
+       0.0,
+       0.0,
+       1.0
+      ],
+      "expect_m": 0.16,
+      "tol_m": 0.03
+     },
+     {
+      "type": "joint_angle",
+      "joint": "/World/TaskArea/Stations/AClass/Co2Incubator/Joints/door",
+      "state": "open",
+      "axis": [
+       0.0,
+       0.0,
+       1.0
+      ],
+      "expect_deg": -100.0,
+      "tol_deg": 20.0
+     },
+     {
+      "type": "in_slot",
+      "object": "/World/TaskArea/Stations/Dish100_1",
+      "slot": "/World/TaskArea/Stations/AClass/Co2Incubator/SlotAnchors/ShelfLowerSlots_00",
+      "target_xyz": [
+       -1.87,
+       -0.14,
+       1.0777
+      ],
+      "xy_tol_m": 0.012,
+      "z_off_m": 0.0,
+      "z_expect": 1.0777,
+      "z_tol_m": 0.03,
+      "oracle_pose_xyz": [
+       -1.87,
+       -0.14,
+       1.0777
+      ],
+      "z_off_src": "承托面实测"
+     }
+    ]
+   }
+  },
+  {
+   "id": "object_09",
+   "suite": "object",
+   "template": 0,
+   "cn": "取放",
+   "language": "打开冻存盒滑盖。 打开液氮罐盖。 把冻存管从25 位冻存盒的第 BoxSlots_04 位取出来，放进液氮罐提筒位的第 Canister_02 位。",
+   "init": [
+    {
+     "object": "cryovial",
+     "object_cn": "冻存管",
+     "prim": "/World/TaskArea/Stations/Cryovial_5",
+     "label": "Cryovial_5",
+     "slot": "/World/TaskArea/Stations/AClass/CryoBox25/SlotAnchors/BoxSlots_04",
+     "authored_pos": [
+      -0.732,
+      0.232,
+      0.8817
+     ],
+     "grasp_z_offset": 0.015,
+     "size": [
+      0.0108,
+      0.0108,
+      0.0349
+     ]
+    }
+   ],
+   "goal": {
+    "type": "sequence",
+    "steps": [
+     {
+      "type": "joint_linear",
+      "joint": "/World/TaskArea/Stations/AClass/CryoBox25/Joints/cryo_lid",
+      "state": "open",
+      "axis": [
+       1.0,
+       0.0,
+       0.0
+      ],
+      "expect_m": -0.1,
+      "tol_m": 0.03
+     },
+     {
+      "type": "joint_angle",
+      "joint": "/World/TaskArea/Stations/AClass/LN2Dewar/Joints/dewar_lid",
+      "state": "open",
+      "axis": [
+       0.0,
+       0.0,
+       1.0
+      ],
+      "expect_deg": 120.0,
+      "tol_deg": 20.0
+     },
+     {
+      "type": "in_slot",
+      "object": "/World/TaskArea/Stations/Cryovial_5",
+      "slot": "/World/TaskArea/Stations/AClass/LN2Dewar/SlotAnchors/Canister_02",
+      "target_xyz": [
+       -0.7275,
+       -0.4724,
+       1.2117
+      ],
+      "xy_tol_m": 0.012,
+      "z_off_m": -0.002,
+      "z_expect": 1.2117,
+      "z_tol_m": 0.03,
+      "oracle_pose_xyz": [
+       -0.7275,
+       -0.4724,
+       1.2117
+      ],
+      "release_z_m": 0.02,
+      "z_off_src": "承托面实测"
+     }
+    ]
+   }
+  },
+  {
+   "id": "goal_00",
+   "suite": "goal",
+   "template": 0,
+   "cn": "取放",
+   "language": "把1.5 mL 微量离心管从60 位离心管架取出来，放进试剂槽内。",
+   "init": [
+    {
+     "object": "tube_1p5ml",
+     "object_cn": "1.5 mL 微量离心管",
+     "prim": "/World/TaskArea/Objects/CentrifugeTubes/RackPool/Tube_R00_C03",
+     "label": "Tube_R00_C03",
+     "slot": "/World/TaskArea/Fixtures/CentrifugeTubeRack/CentrifugeTubeRack60/Frames/TubeSlots/Slot_R00_C03",
+     "authored_pos": [
+      -1.6776,
+      -1.7279,
+      0.8719
+     ],
+     "grasp_z_offset": 0.02,
+     "size": [
+      0.0124,
+      0.0124,
+      0.0446
+     ]
+    }
+   ],
+   "goal": {
+    "type": "in_volume",
+    "object": "/World/TaskArea/Objects/CentrifugeTubes/RackPool/Tube_R00_C03",
+    "volume": "/World/TaskArea/CultureMedia/Reservoir",
+    "target_xyz": [
+     -1.6498,
+     -0.3598,
+     0.876
+    ],
+    "xy_tol_m": 0.0116,
+    "z_expect": 0.876,
+    "z_tol_m": 0.005,
+    "floor_z": 0.876,
+    "container_h": 0.023,
+    "z_off_m": 0.0,
+    "z_off_src": "computed:容器外底+3mm+原点到盒底",
+    "landing": {
+     "method": "clearance_scan",
+     "walls": 4,
+     "footprint_mm": [
+      12.4,
+      12.4
+     ]
+    },
+    "oracle_pose_xyz": [
+     -1.6498,
+     -0.3598,
+     0.876
+    ]
+   }
+  },
+  {
+   "id": "goal_01",
+   "suite": "goal",
+   "template": 0,
+   "cn": "取放",
+   "language": "打开冻存盒滑盖。 把冻存管从25 位冻存盒取出来，放进100 mm 皿内。",
+   "init": [
+    {
+     "object": "cryovial",
+     "object_cn": "冻存管",
+     "prim": "/World/TaskArea/Stations/Cryovial_2",
+     "label": "Cryovial_2",
+     "slot": "/World/TaskArea/Stations/AClass/CryoBox25/SlotAnchors/BoxSlots_01",
+     "authored_pos": [
+      -0.804,
+      0.232,
+      0.8817
+     ],
+     "grasp_z_offset": 0.015,
+     "size": [
+      0.0108,
+      0.0108,
+      0.0349
+     ]
+    }
+   ],
+   "goal": {
+    "type": "sequence",
+    "steps": [
+     {
+      "type": "joint_linear",
+      "joint": "/World/TaskArea/Stations/AClass/CryoBox25/Joints/cryo_lid",
+      "state": "open",
+      "axis": [
+       1.0,
+       0.0,
+       0.0
+      ],
+      "expect_m": -0.1,
+      "tol_m": 0.03
+     },
+     {
+      "type": "in_volume",
+      "object": "/World/TaskArea/Stations/Cryovial_2",
+      "volume": "/World/TaskArea/Stations/Dish100",
+      "target_xyz": [
+       -1.6081,
+       -0.549,
+       0.876
+      ],
+      "xy_tol_m": 0.026,
+      "z_expect": 0.876,
+      "z_tol_m": 0.005,
+      "floor_z": 0.876,
+      "container_h": 0.02,
+      "z_off_m": 0.0,
+      "z_off_src": "computed:容器外底+3mm+原点到盒底",
+      "landing": {
+       "method": "clearance_scan",
+       "walls": 16,
+       "footprint_mm": [
+        10.8,
+        10.8
+       ]
+      },
+      "oracle_pose_xyz": [
+       -1.6081,
+       -0.549,
+       0.876
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "goal_02",
+   "suite": "goal",
+   "template": 0,
+   "cn": "取放",
+   "language": "把200 µL 枪头从96 位枪头架取出来，放进100 mm 皿内。",
+   "init": [
+    {
+     "object": "tip_200ul",
+     "object_cn": "200 µL 枪头",
+     "prim": "/World/TaskArea/Objects/Tips/RackPool/Tip_E10",
+     "label": "Tip_E10",
+     "slot": "/World/TaskArea/Fixtures/TipRack200uL/SlotAnchors/Slot_E10",
+     "authored_pos": [
+      -1.4495,
+      -1.1219,
+      0.9254
+     ],
+     "grasp_z_offset": 0.03,
+     "size": [
+      0.0058,
+      0.0057,
+      0.05
+     ]
+    }
+   ],
+   "goal": {
+    "type": "in_volume",
+    "object": "/World/TaskArea/Objects/Tips/RackPool/Tip_E10",
+    "volume": "/World/TaskArea/Stations/Dish100",
+    "target_xyz": [
+     -1.6416,
+     -0.5495,
+     0.878
+    ],
+    "xy_tol_m": 0.03,
+    "z_expect": 0.878,
+    "z_tol_m": 0.012,
+    "floor_z": 0.876,
+    "container_h": 0.02,
+    "z_off_m": 0.002,
+    "z_off_src": "computed:容器外底+3mm+躺倒原点高（锥形件终态=躺倒，倒向−x）",
+    "landing": {
+     "method": "clearance_scan",
+     "walls": 16,
+     "footprint_mm": [
+      5.8,
+      5.7
+     ]
+    },
+    "oracle_pose_xyz": [
+     -1.5916,
+     -0.5495,
+     0.926
+    ]
+   }
+  },
+  {
+   "id": "goal_03",
+   "suite": "goal",
+   "template": 0,
+   "cn": "取放",
+   "language": "把冻存管拿起来，放进100 mm 皿内。",
+   "init": [
+    {
+     "object": "cryovial",
+     "object_cn": "冻存管",
+     "prim": "/World/TaskArea/Stations/Cryovial_6",
+     "label": "Cryovial_6",
+     "slot": null,
+     "authored_pos": [
+      -0.828,
+      0.256,
+      0.8817
+     ],
+     "grasp_z_offset": 0.015,
+     "size": [
+      0.0108,
+      0.0108,
+      0.0349
+     ]
+    }
+   ],
+   "goal": {
+    "type": "in_volume",
+    "object": "/World/TaskArea/Stations/Cryovial_6",
+    "volume": "/World/TaskArea/Stations/Dish100",
+    "target_xyz": [
+     -1.6081,
+     -0.549,
+     0.876
+    ],
+    "xy_tol_m": 0.026,
+    "z_expect": 0.876,
+    "z_tol_m": 0.005,
+    "floor_z": 0.876,
+    "container_h": 0.02,
+    "z_off_m": 0.0,
+    "z_off_src": "computed:容器外底+3mm+原点到盒底",
+    "landing": {
+     "method": "clearance_scan",
+     "walls": 16,
+     "footprint_mm": [
+      10.8,
+      10.8
+     ]
+    },
+    "oracle_pose_xyz": [
+     -1.6081,
+     -0.549,
+     0.876
+    ]
+   }
+  },
+  {
+   "id": "goal_04",
+   "suite": "goal",
+   "template": 0,
+   "cn": "取放",
+   "language": "把1.5 mL 微量离心管从60 位离心管架的第 R03_C02 位取出来，放进B 号管架小管位的第 B02 位。",
+   "init": [
+    {
+     "object": "tube_1p5ml",
+     "object_cn": "1.5 mL 微量离心管",
+     "prim": "/World/TaskArea/Objects/CentrifugeTubes/RackPool/Tube_R03_C02",
+     "label": "Tube_R03_C02",
+     "slot": "/World/TaskArea/Fixtures/CentrifugeTubeRack/CentrifugeTubeRack60/Frames/TubeSlots/Slot_R03_C02",
+     "authored_pos": [
+      -1.638,
+      -1.7441,
+      0.8719
+     ],
+     "grasp_z_offset": 0.02,
+     "size": [
+      0.0124,
+      0.0124,
+      0.0446
+     ]
+    }
+   ],
+   "goal": {
+    "type": "in_slot",
+    "object": "/World/TaskArea/Objects/CentrifugeTubes/RackPool/Tube_R03_C02",
+    "slot": "/World/TaskArea/Fixtures/TubeRack_B/SlotAnchorsSmall/Slot_B02",
+    "target_xyz": [
+     -1.4034,
+     -1.7414,
+     0.8779
+    ],
+    "xy_tol_m": 0.012,
+    "z_off_m": -0.054,
+    "z_expect": 0.8779,
+    "z_tol_m": 0.03,
+    "oracle_pose_xyz": [
+     -1.4034,
+     -1.7414,
+     0.8779
+    ],
+    "release_z_m": 0.012,
+    "z_off_src": "承托面实测"
+   }
+  },
+  {
+   "id": "goal_05",
+   "suite": "goal",
+   "template": 0,
+   "cn": "取放",
+   "language": "把冻存管拿起来，放进试剂槽内。",
+   "init": [
+    {
+     "object": "cryovial",
+     "object_cn": "冻存管",
+     "prim": "/World/TaskArea/Stations/Cryovial",
+     "label": "Cryovial",
+     "slot": null,
+     "authored_pos": [
+      -1.519,
+      -0.61,
+      0.873
+     ],
+     "grasp_z_offset": 0.015,
+     "size": [
+      0.0108,
+      0.0108,
+      0.0349
+     ]
+    }
+   ],
+   "goal": {
+    "type": "in_volume",
+    "object": "/World/TaskArea/Stations/Cryovial",
+    "volume": "/World/TaskArea/CultureMedia/Reservoir",
+    "target_xyz": [
+     -1.6506,
+     -0.3606,
+     0.876
+    ],
+    "xy_tol_m": 0.012,
+    "z_expect": 0.876,
+    "z_tol_m": 0.005,
+    "floor_z": 0.876,
+    "container_h": 0.023,
+    "z_off_m": 0.0,
+    "z_off_src": "computed:容器外底+3mm+原点到盒底",
+    "landing": {
+     "method": "clearance_scan",
+     "walls": 4,
+     "footprint_mm": [
+      10.8,
+      10.8
+     ]
+    },
+    "oracle_pose_xyz": [
+     -1.6506,
+     -0.3606,
+     0.876
+    ]
+   }
+  },
+  {
+   "id": "goal_06",
+   "suite": "goal",
+   "template": 0,
+   "cn": "取放",
+   "language": "打开冻存盒滑盖。 把冻存管从25 位冻存盒取出来，放进试剂槽内。",
+   "init": [
+    {
+     "object": "cryovial",
+     "object_cn": "冻存管",
+     "prim": "/World/TaskArea/Stations/Cryovial_3",
+     "label": "Cryovial_3",
+     "slot": "/World/TaskArea/Stations/AClass/CryoBox25/SlotAnchors/BoxSlots_02",
+     "authored_pos": [
+      -0.78,
+      0.232,
+      0.8817
+     ],
+     "grasp_z_offset": 0.015,
+     "size": [
+      0.0108,
+      0.0108,
+      0.0349
+     ]
+    }
+   ],
+   "goal": {
+    "type": "sequence",
+    "steps": [
+     {
+      "type": "joint_linear",
+      "joint": "/World/TaskArea/Stations/AClass/CryoBox25/Joints/cryo_lid",
+      "state": "open",
+      "axis": [
+       1.0,
+       0.0,
+       0.0
+      ],
+      "expect_m": -0.1,
+      "tol_m": 0.03
+     },
+     {
+      "type": "in_volume",
+      "object": "/World/TaskArea/Stations/Cryovial_3",
+      "volume": "/World/TaskArea/CultureMedia/Reservoir",
+      "target_xyz": [
+       -1.6506,
+       -0.3606,
+       0.876
+      ],
+      "xy_tol_m": 0.012,
+      "z_expect": 0.876,
+      "z_tol_m": 0.005,
+      "floor_z": 0.876,
+      "container_h": 0.023,
+      "z_off_m": 0.0,
+      "z_off_src": "computed:容器外底+3mm+原点到盒底",
+      "landing": {
+       "method": "clearance_scan",
+       "walls": 4,
+       "footprint_mm": [
+        10.8,
+        10.8
+       ]
+      },
+      "oracle_pose_xyz": [
+       -1.6506,
+       -0.3606,
+       0.876
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "goal_07",
+   "suite": "goal",
+   "template": 0,
+   "cn": "取放",
+   "language": "打开生物安全柜前窗。 打开CO2 培养箱箱门。 把100 mm 培养皿从生物安全柜台面的第 WorkSlots_01 位取出来，放进CO2 培养箱下层搁板的第 ShelfLowerSlots_00 位。",
+   "init": [
+    {
+     "object": "dish_100mm",
+     "object_cn": "100 mm 培养皿",
+     "prim": "/World/TaskArea/Stations/Dish100_2",
+     "label": "Dish100_2",
+     "slot": "/World/TaskArea/Stations/AClass/BiosafetyCabinet/SlotAnchors/WorkSlots_01",
+     "authored_pos": [
+      -1.22,
+      0.56,
+      0.9567
+     ],
+     "grasp_z_offset": 0.004,
+     "size": [
+      0.089,
+      0.089,
+      0.02
+     ]
+    }
+   ],
+   "goal": {
+    "type": "sequence",
+    "steps": [
+     {
+      "type": "joint_linear",
+      "joint": "/World/TaskArea/Stations/AClass/BiosafetyCabinet/Joints/sash",
+      "state": "open",
+      "axis": [
+       0.0,
+       0.0,
+       1.0
+      ],
+      "expect_m": 0.16,
+      "tol_m": 0.03
+     },
+     {
+      "type": "joint_angle",
+      "joint": "/World/TaskArea/Stations/AClass/Co2Incubator/Joints/door",
+      "state": "open",
+      "axis": [
+       0.0,
+       0.0,
+       1.0
+      ],
+      "expect_deg": -100.0,
+      "tol_deg": 20.0
+     },
+     {
+      "type": "in_slot",
+      "object": "/World/TaskArea/Stations/Dish100_2",
+      "slot": "/World/TaskArea/Stations/AClass/Co2Incubator/SlotAnchors/ShelfLowerSlots_00",
+      "target_xyz": [
+       -1.87,
+       -0.14,
+       1.0777
+      ],
+      "xy_tol_m": 0.012,
+      "z_off_m": 0.0,
+      "z_expect": 1.0777,
+      "z_tol_m": 0.03,
+      "oracle_pose_xyz": [
+       -1.87,
+       -0.14,
+       1.0777
+      ],
+      "z_off_src": "承托面实测"
+     }
+    ]
+   }
+  },
+  {
+   "id": "goal_08",
+   "suite": "goal",
+   "template": 0,
+   "cn": "取放",
+   "language": "打开冻存盒滑盖。 把冻存管从25 位冻存盒取出来，放进试剂槽内。",
+   "init": [
+    {
+     "object": "cryovial",
+     "object_cn": "冻存管",
+     "prim": "/World/TaskArea/Stations/Cryovial_1",
+     "label": "Cryovial_1",
+     "slot": "/World/TaskArea/Stations/AClass/CryoBox25/SlotAnchors/BoxSlots_00",
+     "authored_pos": [
+      -0.828,
+      0.232,
+      0.8817
+     ],
+     "grasp_z_offset": 0.015,
+     "size": [
+      0.0108,
+      0.0108,
+      0.0349
+     ]
+    }
+   ],
+   "goal": {
+    "type": "sequence",
+    "steps": [
+     {
+      "type": "joint_linear",
+      "joint": "/World/TaskArea/Stations/AClass/CryoBox25/Joints/cryo_lid",
+      "state": "open",
+      "axis": [
+       1.0,
+       0.0,
+       0.0
+      ],
+      "expect_m": -0.1,
+      "tol_m": 0.03
+     },
+     {
+      "type": "in_volume",
+      "object": "/World/TaskArea/Stations/Cryovial_1",
+      "volume": "/World/TaskArea/CultureMedia/Reservoir",
+      "target_xyz": [
+       -1.6506,
+       -0.3606,
+       0.876
+      ],
+      "xy_tol_m": 0.012,
+      "z_expect": 0.876,
+      "z_tol_m": 0.005,
+      "floor_z": 0.876,
+      "container_h": 0.023,
+      "z_off_m": 0.0,
+      "z_off_src": "computed:容器外底+3mm+原点到盒底",
+      "landing": {
+       "method": "clearance_scan",
+       "walls": 4,
+       "footprint_mm": [
+        10.8,
+        10.8
+       ]
+      },
+      "oracle_pose_xyz": [
+       -1.6506,
+       -0.3606,
+       0.876
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "goal_09",
+   "suite": "goal",
+   "template": 0,
+   "cn": "取放",
+   "language": "把200 µL 枪头从96 位枪头架取出来，放进100 mm 皿内。",
+   "init": [
+    {
+     "object": "tip_200ul",
+     "object_cn": "200 µL 枪头",
+     "prim": "/World/TaskArea/Objects/Tips/RackPool/Tip_E06",
+     "label": "Tip_E06",
+     "slot": "/World/TaskArea/Fixtures/TipRack200uL/SlotAnchors/Slot_E06",
+     "authored_pos": [
+      -1.4495,
+      -1.1579,
+      0.9254
+     ],
+     "grasp_z_offset": 0.03,
+     "size": [
+      0.0058,
+      0.0057,
+      0.05
+     ]
+    }
+   ],
+   "goal": {
+    "type": "in_volume",
+    "object": "/World/TaskArea/Objects/Tips/RackPool/Tip_E06",
+    "volume": "/World/TaskArea/Stations/Dish100",
+    "target_xyz": [
+     -1.6416,
+     -0.5495,
+     0.878
+    ],
+    "xy_tol_m": 0.03,
+    "z_expect": 0.878,
+    "z_tol_m": 0.012,
+    "floor_z": 0.876,
+    "container_h": 0.02,
+    "z_off_m": 0.002,
+    "z_off_src": "computed:容器外底+3mm+躺倒原点高（锥形件终态=躺倒，倒向−x）",
+    "landing": {
+     "method": "clearance_scan",
+     "walls": 16,
+     "footprint_mm": [
+      5.8,
+      5.7
+     ]
+    },
+    "oracle_pose_xyz": [
+     -1.5916,
+     -0.5495,
+     0.926
+    ]
+   }
+  },
+  {
+   "id": "long_horizon_00",
+   "suite": "long_horizon",
+   "template": 0,
+   "cn": "掀计数仓盖 → 1.5 mL 管放进样品托 → 关仓盖",
+   "language": "打开计数仪仓盖。 → 把1.5 mL 微量离心管从60 位离心管架的第 R04_C09 位取出来，放进计数仪样品托的第 TraySlot 位。 → 把计数仪仓盖关上。",
+   "init": [
+    {
+     "object": "tube_1p5ml",
+     "object_cn": "1.5 mL 微量离心管",
+     "prim": "/World/TaskArea/Objects/CentrifugeTubes/RackPool/Tube_R04_C09",
+     "label": "Tube_R04_C09",
+     "slot": "/World/TaskArea/Fixtures/CentrifugeTubeRack/CentrifugeTubeRack60/Frames/TubeSlots/Slot_R04_C09",
+     "authored_pos": [
+      -1.6248,
+      -1.6307,
+      0.8719
+     ],
+     "grasp_z_offset": 0.02,
+     "size": [
+      0.0124,
+      0.0124,
+      0.0446
+     ]
+    }
+   ],
+   "goal": {
+    "type": "sequence",
+    "steps": [
+     {
+      "type": "joint_angle",
+      "joint": "/World/TaskArea/Stations/AClass/CellCounter/Joints/cnt_lid",
+      "state": "open",
+      "axis": [
+       1.0,
+       0.0,
+       0.0
+      ],
+      "expect_deg": -100.0,
+      "tol_deg": 15.0
+     },
+     {
+      "type": "in_slot",
+      "object": "/World/TaskArea/Objects/CentrifugeTubes/RackPool/Tube_R04_C09",
+      "slot": "/World/TaskArea/Stations/AClass/CellCounter/SlotAnchors/TraySlot",
+      "target_xyz": [
+       -0.78,
+       -0.08,
+       1.0867
+      ],
+      "xy_tol_m": 0.01,
+      "z_off_m": -0.006,
+      "z_expect": 1.0867,
+      "z_tol_m": 0.03,
+      "oracle_pose_xyz": [
+       -0.78,
+       -0.08,
+       1.0867
+      ],
+      "z_off_src": "承托面实测"
+     },
+     {
+      "type": "joint_angle",
+      "joint": "/World/TaskArea/Stations/AClass/CellCounter/Joints/cnt_lid",
+      "state": "closed",
+      "axis": [
+       1.0,
+       0.0,
+       0.0
+      ],
+      "expect_deg": 0.0,
+      "tol_deg": 15.0
+     }
+    ]
+   }
+  },
+  {
+   "id": "long_horizon_01",
+   "suite": "long_horizon",
+   "template": 0,
+   "cn": "开液氮罐盖 → 开冻存盒滑盖 → 取管放进提筒",
+   "language": "打开液氮罐盖。 → 打开冻存盒滑盖。 → 把冻存管从25 位冻存盒的第 BoxSlots_10 位取出来，放进液氮罐提筒位的第 Canister_01 位。",
+   "init": [
+    {
+     "object": "cryovial",
+     "object_cn": "冻存管",
+     "prim": "/World/TaskArea/Stations/Cryovial_6",
+     "label": "Cryovial_6",
+     "slot": "/World/TaskArea/Stations/AClass/CryoBox25/SlotAnchors/BoxSlots_10",
+     "authored_pos": [
+      -0.828,
+      0.256,
+      0.8817
+     ],
+     "grasp_z_offset": 0.015,
+     "size": [
+      0.0108,
+      0.0108,
+      0.0349
+     ]
+    }
+   ],
+   "goal": {
+    "type": "sequence",
+    "steps": [
+     {
+      "type": "joint_angle",
+      "joint": "/World/TaskArea/Stations/AClass/LN2Dewar/Joints/dewar_lid",
+      "state": "open",
+      "axis": [
+       0.0,
+       0.0,
+       1.0
+      ],
+      "expect_deg": 120.0,
+      "tol_deg": 20.0
+     },
+     {
+      "type": "joint_linear",
+      "joint": "/World/TaskArea/Stations/AClass/CryoBox25/Joints/cryo_lid",
+      "state": "open",
+      "axis": [
+       1.0,
+       0.0,
+       0.0
+      ],
+      "expect_m": -0.1,
+      "tol_m": 0.03
+     },
+     {
+      "type": "in_slot",
+      "object": "/World/TaskArea/Stations/Cryovial_6",
+      "slot": "/World/TaskArea/Stations/AClass/LN2Dewar/SlotAnchors/Canister_01",
+      "target_xyz": [
+       -0.6725,
+       -0.4724,
+       1.2117
+      ],
+      "xy_tol_m": 0.012,
+      "z_off_m": -0.002,
+      "z_expect": 1.2117,
+      "z_tol_m": 0.03,
+      "oracle_pose_xyz": [
+       -0.6725,
+       -0.4724,
+       1.2117
+      ],
+      "release_z_m": 0.02,
+      "z_off_src": "承托面实测"
+     }
+    ]
+   }
+  },
+  {
+   "id": "long_horizon_02",
+   "suite": "long_horizon",
+   "template": 0,
+   "cn": "开 C1000 盖 → 抬压杆 → 关盖",
+   "language": "打开C1000 机盖。 → 压下C1000 压杆。 → 把C1000 机盖关上。",
+   "init": [],
+   "goal": {
+    "type": "sequence",
+    "steps": [
+     {
+      "type": "joint_angle",
+      "joint": "/World/TaskArea/Stations/ThermalCycler/joints/lid",
+      "state": "open",
+      "axis": [
+       -0.0,
+       -1.0,
+       -0.0
+      ],
+      "expect_deg": -108.86,
+      "tol_deg": 25.0
+     },
+     {
+      "type": "joint_angle",
+      "joint": "/World/TaskArea/Stations/ThermalCycler/joints/lid_lever",
+      "state": "pressed",
+      "axis": [
+       -0.0,
+       -1.0,
+       -0.0
+      ],
+      "expect_deg": -53.86,
+      "tol_deg": 15.0
+     },
+     {
+      "type": "joint_angle",
+      "joint": "/World/TaskArea/Stations/ThermalCycler/joints/lid",
+      "state": "closed",
+      "axis": [
+       -0.0,
+       -1.0,
+       -0.0
+      ],
+      "expect_deg": 0.0,
+      "tol_deg": 25.0
+     }
+    ]
+   }
+  },
+  {
+   "id": "long_horizon_03",
+   "suite": "long_horizon",
+   "template": 0,
+   "cn": "开气阀 → 开培养箱门 → 96 孔板放进上层搁板 → 关门",
+   "language": "压下CO2 培养箱气阀旋钮。 → 打开CO2 培养箱箱门。 → 把96 孔板从生物安全柜台面的第 WorkSlots_02 位取出来，放进CO2 培养箱上层搁板的第 ShelfUpperSlots_00 位。 → 把CO2 培养箱箱门关上。",
+   "init": [
+    {
+     "object": "wellplate_96",
+     "object_cn": "96 孔板",
+     "prim": "/World/TaskArea/Stations/WellPlate96_1",
+     "label": "WellPlate96_1",
+     "slot": "/World/TaskArea/Stations/AClass/BiosafetyCabinet/SlotAnchors/WorkSlots_02",
+     "authored_pos": [
+      -0.86,
+      0.56,
+      0.9668
+     ],
+     "grasp_z_offset": 0.006,
+     "size": [
+      0.12,
+      0.08,
+      0.0202
+     ]
+    }
+   ],
+   "goal": {
+    "type": "sequence",
+    "steps": [
+     {
+      "type": "joint_angle",
+      "joint": "/World/TaskArea/Stations/AClass/Co2Incubator/Joints/gas_knob",
+      "state": "pressed",
+      "axis": [
+       1.0,
+       0.0,
+       0.0
+      ],
+      "expect_deg": 90.0,
+      "tol_deg": 15.0
+     },
+     {
+      "type": "joint_angle",
+      "joint": "/World/TaskArea/Stations/AClass/Co2Incubator/Joints/door",
+      "state": "open",
+      "axis": [
+       0.0,
+       0.0,
+       1.0
+      ],
+      "expect_deg": -100.0,
+      "tol_deg": 20.0
+     },
+     {
+      "type": "in_slot",
+      "object": "/World/TaskArea/Stations/WellPlate96_1",
+      "slot": "/World/TaskArea/Stations/AClass/Co2Incubator/SlotAnchors/ShelfUpperSlots_00",
+      "target_xyz": [
+       -1.87,
+       -0.14,
+       1.2878
+      ],
+      "xy_tol_m": 0.012,
+      "z_off_m": 0.0101,
+      "z_expect": 1.2878,
+      "z_tol_m": 0.03,
+      "oracle_pose_xyz": [
+       -1.87,
+       -0.14,
+       1.2878
+      ],
+      "z_off_src": "承托面实测"
+     },
+     {
+      "type": "joint_angle",
+      "joint": "/World/TaskArea/Stations/AClass/Co2Incubator/Joints/door",
+      "state": "closed",
+      "axis": [
+       0.0,
+       0.0,
+       1.0
+      ],
+      "expect_deg": 0.0,
+      "tol_deg": 20.0
+     }
+    ]
+   }
+  },
+  {
+   "id": "long_horizon_04",
+   "suite": "long_horizon",
+   "template": 0,
+   "cn": "整理管架 → 开 5430 盖 → 关盖",
+   "language": "把50 mL 离心管从A 号管架大管位的第 B01 位取出来，放进B 号管架大管位的第 A05 位。 → 打开5430 机盖。 → 把5430 机盖关上。",
+   "init": [
+    {
+     "object": "tube_50ml",
+     "object_cn": "50 mL 离心管",
+     "prim": "/World/TaskArea/Objects/Tubes/RackPoolLarge/Tube_B01/TubeWithCap/Tube/Tube",
+     "label": "TubeWithCap",
+     "slot": "/World/TaskArea/Fixtures/TubeRack/SlotAnchorsLarge/Slot_B01",
+     "authored_pos": [
+      -1.6222,
+      -1.5022,
+      0.8823
+     ],
+     "grasp_z_offset": 0.045,
+     "size": [
+      0.0291,
+      0.0291,
+      0.1146
+     ]
+    }
+   ],
+   "goal": {
+    "type": "sequence",
+    "steps": [
+     {
+      "type": "in_slot",
+      "object": "/World/TaskArea/Objects/Tubes/RackPoolLarge/Tube_B01/TubeWithCap/Tube/Tube",
+      "slot": "/World/TaskArea/Fixtures/TubeRack_B/SlotAnchorsLarge/Slot_A05",
+      "target_xyz": [
+       -1.4214,
+       -1.6154,
+       0.8823
+      ],
+      "xy_tol_m": 0.012,
+      "z_off_m": -0.0496,
+      "z_expect": 0.8823,
+      "z_tol_m": 0.024,
+      "oracle_pose_xyz": [
+       -1.4214,
+       -1.6154,
+       0.8823
+      ],
+      "release_z_m": 0.012,
+      "z_off_src": "等高组实测"
+     },
+     {
+      "type": "joint_angle",
+      "joint": "/World/TaskArea/Equipment/Centrifuge/Joints/LidJoint",
+      "state": "open",
+      "axis": [
+       0.0,
+       1.0,
+       0.0
+      ],
+      "expect_deg": -98.72,
+      "tol_deg": 20.0
+     },
+     {
+      "type": "joint_angle",
+      "joint": "/World/TaskArea/Equipment/Centrifuge/Joints/LidJoint",
+      "state": "closed",
+      "axis": [
+       0.0,
+       1.0,
+       0.0
+      ],
+      "expect_deg": 0.0,
+      "tol_deg": 20.0
+     }
+    ]
+   }
+  },
+  {
+   "id": "long_horizon_05",
+   "suite": "long_horizon",
+   "template": 0,
+   "cn": "开培养箱门 → 把安全柜里的皿放进下层搁板 → 关门",
+   "language": "打开CO2 培养箱箱门。 → 把100 mm 培养皿从生物安全柜台面的第 WorkSlots_00 位取出来，放进CO2 培养箱下层搁板的第 ShelfLowerSlots_01 位。 → 把CO2 培养箱箱门关上。",
+   "init": [
+    {
+     "object": "dish_100mm",
+     "object_cn": "100 mm 培养皿",
+     "prim": "/World/TaskArea/Stations/Dish100_1",
+     "label": "Dish100_1",
+     "slot": "/World/TaskArea/Stations/AClass/BiosafetyCabinet/SlotAnchors/WorkSlots_00",
+     "authored_pos": [
+      -1.58,
+      0.56,
+      0.9567
+     ],
+     "grasp_z_offset": 0.004,
+     "size": [
+      0.089,
+      0.089,
+      0.02
+     ]
+    }
+   ],
+   "goal": {
+    "type": "sequence",
+    "steps": [
+     {
+      "type": "joint_angle",
+      "joint": "/World/TaskArea/Stations/AClass/Co2Incubator/Joints/door",
+      "state": "open",
+      "axis": [
+       0.0,
+       0.0,
+       1.0
+      ],
+      "expect_deg": -100.0,
+      "tol_deg": 20.0
+     },
+     {
+      "type": "in_slot",
+      "object": "/World/TaskArea/Stations/Dish100_1",
+      "slot": "/World/TaskArea/Stations/AClass/Co2Incubator/SlotAnchors/ShelfLowerSlots_01",
+      "target_xyz": [
+       -1.72,
+       -0.14,
+       1.0777
+      ],
+      "xy_tol_m": 0.012,
+      "z_off_m": 0.0,
+      "z_expect": 1.0777,
+      "z_tol_m": 0.03,
+      "oracle_pose_xyz": [
+       -1.72,
+       -0.14,
+       1.0777
+      ],
+      "z_off_src": "承托面实测"
+     },
+     {
+      "type": "joint_angle",
+      "joint": "/World/TaskArea/Stations/AClass/Co2Incubator/Joints/door",
+      "state": "closed",
+      "axis": [
+       0.0,
+       0.0,
+       1.0
+      ],
+      "expect_deg": 0.0,
+      "tol_deg": 20.0
+     }
+    ]
+   }
+  },
+  {
+   "id": "long_horizon_06",
+   "suite": "long_horizon",
+   "template": 0,
+   "cn": "开 5430 盖 → 关盖",
+   "language": "打开5430 机盖。 → 把5430 机盖关上。",
+   "init": [],
+   "goal": {
+    "type": "sequence",
+    "steps": [
+     {
+      "type": "joint_angle",
+      "joint": "/World/TaskArea/Equipment/Centrifuge/Joints/LidJoint",
+      "state": "open",
+      "axis": [
+       0.0,
+       1.0,
+       0.0
+      ],
+      "expect_deg": -98.72,
+      "tol_deg": 20.0
+     },
+     {
+      "type": "joint_angle",
+      "joint": "/World/TaskArea/Equipment/Centrifuge/Joints/LidJoint",
+      "state": "closed",
+      "axis": [
+       0.0,
+       1.0,
+       0.0
+      ],
+      "expect_deg": 0.0,
+      "tol_deg": 20.0
+     }
+    ]
+   }
+  },
+  {
+   "id": "long_horizon_07",
+   "suite": "long_horizon",
+   "template": 0,
+   "cn": "抬安全柜前窗 → 皿放进柜内台面 → 关前窗",
+   "language": "打开生物安全柜前窗。 → 把100 mm 培养皿从实验台面取出来，放进生物安全柜台面的第 WorkSlots_11 位。 → 把生物安全柜前窗关上。",
+   "init": [
+    {
+     "object": "dish_100mm",
+     "object_cn": "100 mm 培养皿",
+     "prim": "/World/TaskArea/Stations/Dish100_2",
+     "label": "Dish100_2",
+     "slot": null,
+     "authored_pos": [
+      -1.22,
+      0.56,
+      0.9567
+     ],
+     "grasp_z_offset": 0.004,
+     "size": [
+      0.089,
+      0.089,
+      0.02
+     ]
+    }
+   ],
+   "goal": {
+    "type": "sequence",
+    "steps": [
+     {
+      "type": "joint_linear",
+      "joint": "/World/TaskArea/Stations/AClass/BiosafetyCabinet/Joints/sash",
+      "state": "open",
+      "axis": [
+       0.0,
+       0.0,
+       1.0
+      ],
+      "expect_m": 0.16,
+      "tol_m": 0.03
+     },
+     {
+      "type": "in_slot",
+      "object": "/World/TaskArea/Stations/Dish100_2",
+      "slot": "/World/TaskArea/Stations/AClass/BiosafetyCabinet/SlotAnchors/WorkSlots_11",
+      "target_xyz": [
+       -1.22,
+       0.8,
+       0.9567
+      ],
+      "xy_tol_m": 0.012,
+      "z_off_m": 0.0,
+      "z_expect": 0.9567,
+      "z_tol_m": 0.024,
+      "oracle_pose_xyz": [
+       -1.22,
+       0.8,
+       0.9567
+      ],
+      "z_off_src": "同组实测"
+     },
+     {
+      "type": "joint_linear",
+      "joint": "/World/TaskArea/Stations/AClass/BiosafetyCabinet/Joints/sash",
+      "state": "closed",
+      "axis": [
+       0.0,
+       0.0,
+       1.0
+      ],
+      "expect_m": 0.0,
+      "tol_m": 0.03
+     }
+    ]
+   }
+  },
+  {
+   "id": "long_horizon_08",
+   "suite": "long_horizon",
+   "template": 0,
+   "cn": "开培养箱门 → 把安全柜里的皿放进下层搁板 → 关门",
+   "language": "打开CO2 培养箱箱门。 → 把100 mm 培养皿从生物安全柜台面的第 WorkSlots_01 位取出来，放进CO2 培养箱下层搁板的第 ShelfLowerSlots_01 位。 → 把CO2 培养箱箱门关上。",
+   "init": [
+    {
+     "object": "dish_100mm",
+     "object_cn": "100 mm 培养皿",
+     "prim": "/World/TaskArea/Stations/Dish100_2",
+     "label": "Dish100_2",
+     "slot": "/World/TaskArea/Stations/AClass/BiosafetyCabinet/SlotAnchors/WorkSlots_01",
+     "authored_pos": [
+      -1.22,
+      0.56,
+      0.9567
+     ],
+     "grasp_z_offset": 0.004,
+     "size": [
+      0.089,
+      0.089,
+      0.02
+     ]
+    }
+   ],
+   "goal": {
+    "type": "sequence",
+    "steps": [
+     {
+      "type": "joint_angle",
+      "joint": "/World/TaskArea/Stations/AClass/Co2Incubator/Joints/door",
+      "state": "open",
+      "axis": [
+       0.0,
+       0.0,
+       1.0
+      ],
+      "expect_deg": -100.0,
+      "tol_deg": 20.0
+     },
+     {
+      "type": "in_slot",
+      "object": "/World/TaskArea/Stations/Dish100_2",
+      "slot": "/World/TaskArea/Stations/AClass/Co2Incubator/SlotAnchors/ShelfLowerSlots_01",
+      "target_xyz": [
+       -1.72,
+       -0.14,
+       1.0777
+      ],
+      "xy_tol_m": 0.012,
+      "z_off_m": 0.0,
+      "z_expect": 1.0777,
+      "z_tol_m": 0.03,
+      "oracle_pose_xyz": [
+       -1.72,
+       -0.14,
+       1.0777
+      ],
+      "z_off_src": "承托面实测"
+     },
+     {
+      "type": "joint_angle",
+      "joint": "/World/TaskArea/Stations/AClass/Co2Incubator/Joints/door",
+      "state": "closed",
+      "axis": [
+       0.0,
+       0.0,
+       1.0
+      ],
+      "expect_deg": 0.0,
+      "tol_deg": 20.0
+     }
+    ]
+   }
+  },
+  {
+   "id": "long_horizon_09",
+   "suite": "long_horizon",
+   "template": 0,
+   "cn": "开液氮罐盖 → 开冻存盒滑盖 → 取管放进提筒",
+   "language": "打开液氮罐盖。 → 打开冻存盒滑盖。 → 把冻存管从25 位冻存盒的第 BoxSlots_03 位取出来，放进液氮罐提筒位的第 Canister_03 位。",
+   "init": [
+    {
+     "object": "cryovial",
+     "object_cn": "冻存管",
+     "prim": "/World/TaskArea/Stations/Cryovial_4",
+     "label": "Cryovial_4",
+     "slot": "/World/TaskArea/Stations/AClass/CryoBox25/SlotAnchors/BoxSlots_03",
+     "authored_pos": [
+      -0.756,
+      0.232,
+      0.8817
+     ],
+     "grasp_z_offset": 0.015,
+     "size": [
+      0.0108,
+      0.0108,
+      0.0349
+     ]
+    }
+   ],
+   "goal": {
+    "type": "sequence",
+    "steps": [
+     {
+      "type": "joint_angle",
+      "joint": "/World/TaskArea/Stations/AClass/LN2Dewar/Joints/dewar_lid",
+      "state": "open",
+      "axis": [
+       0.0,
+       0.0,
+       1.0
+      ],
+      "expect_deg": 120.0,
+      "tol_deg": 20.0
+     },
+     {
+      "type": "joint_linear",
+      "joint": "/World/TaskArea/Stations/AClass/CryoBox25/Joints/cryo_lid",
+      "state": "open",
+      "axis": [
+       1.0,
+       0.0,
+       0.0
+      ],
+      "expect_m": -0.1,
+      "tol_m": 0.03
+     },
+     {
+      "type": "in_slot",
+      "object": "/World/TaskArea/Stations/Cryovial_4",
+      "slot": "/World/TaskArea/Stations/AClass/LN2Dewar/SlotAnchors/Canister_03",
+      "target_xyz": [
+       -0.755,
+       -0.52,
+       1.2117
+      ],
+      "xy_tol_m": 0.012,
+      "z_off_m": -0.002,
+      "z_expect": 1.2117,
+      "z_tol_m": 0.03,
+      "oracle_pose_xyz": [
+       -0.755,
+       -0.52,
+       1.2117
+      ],
+      "release_z_m": 0.02,
+      "z_off_src": "承托面实测"
+     }
+    ]
+   }
+  }
+ ],
+ "blocked_capabilities": [
+  {
+   "capability": "吸液/排液/吹打/分种",
+   "reason": "无体积守恒的液体抽象（覆盖矩阵 B6），吸排全是空动作"
+  },
+  {
+   "capability": "拧管盖/瓶帽",
+   "reason": "管盖是无关节的独立自由刚体，螺旋耦合不存在（B7）"
+  },
+  {
+   "capability": "镜下判读消化程度",
+   "reason": "无显微镜工位，也无细胞密度/消化度等不可见状态量（B8）"
+  },
+  {
+   "capability": "培养箱内环境（CO2/温度/湿度）",
+   "reason": "工位只有门和气阀这两个几何量可判， 气阀拧到 90° 不代表箱内真的升到 5% CO2 —— 没有环境状态量，不写成判据"
+  },
+  {
+   "capability": "自动计数读数",
+   "reason": "计数仪（A4）能判\"管子送没送到检测位\"， 给不出细胞密度/活率；\"数出多少\"仍然缺（B8 同源）"
+  },
+  {
+   "capability": "冻存管浸入液氮/程序降温曲线",
+   "reason": "罐内无液位、无温度， 冷链只判得到\"管落在提筒位\"；且\"放好管再合罐盖\"几何不成立（管顶高出罐口 3 mm）"
+  },
+  {
+   "capability": "安全柜气流/无菌区",
+   "reason": "前窗只是一个平移副，无气流场、无无菌计时"
+  },
+  {
+   "capability": "转子内管子不掉出",
+   "reason": "2026-12-01 GPU 实测判不可行（不是未验收）：转子孔是锥形盲孔， 座深处半径≈管半径（2.5–2.9 mm vs 管 2.9 mm），+30/+20.5/+10/+8/+5.4 mm 落差释放全部弹跳倒伏、径向滚出 79–182 mm；+6 mm 深处 spawn 直接穿透锥壁 弹飞（z=−2520）。插管已从套件模板撤除，离心机任务只剩盖开关"
+  }
+ ],
+ "difficulty": {
+  "easy": {
+   "cn": "布局与源场景一致",
+   "randomize": []
+  },
+  "hard": {
+   "cn": "域随机化",
+   "randomize": [
+    "slot_layout",
+    "table_height",
+    "lighting",
+    "clutter",
+    "background"
+   ],
+   "ranges": {
+    "table_height": [
+     -0.03,
+     0.03
+    ],
+    "lighting": [
+     0.4,
+     2.0
+    ],
+    "clutter": [
+     0,
+     12
+    ]
+   }
+  }
+ }
+}

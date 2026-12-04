@@ -1,0 +1,260 @@
+#usda 1.0
+(
+    # 官方 2F-85 换装场景：gripper_official_v01 停用旧 Gripper1/2Temp 并在
+    # 同一腕部焊上 vendor/isaacsim_assets 官方夹爪（无 PadBox/CAD 指片烘焙）。
+    #
+    # 2026-12-04 皿碰撞环修复（本 overlay 追加，不动 tracked 基础资产）：
+    # 基础资产 cell_dish_100.usda 的 Collision/box_01..16 是 16 块**未旋转**
+    # 且 physicalSize 按 size=2 立方体缩放（实际全幅=2×physicalSize）的板条：
+    # 拼成的"环"在 4 个正交方位外凸到 51.3mm（视觉皿半径仅 44.5），板条间
+    # 留 ~14mm 豁口 —— 实测（probe42 径向图 + fore3 推挡射线）垫尖从豁口
+    # 穿过、零接触。此处停用有缺陷的 16 块板条，按视觉 Ø89 重铺 16 段
+    # 切向环（外缘 44.5、厚 1.6、弦向覆盖 22.5° 扇区、高 18mm 如原意；
+    # 盒长轴=局部 x，切向需 rotateZ = 方位角+90°），保留底部 cylinder_00。
+    metersPerUnit = 1
+    subLayers = [
+        @../../assets/scenes/gripper_official_v01.usda@,
+        @./asset_dish_100mm.usda@
+    ]
+    upAxis = "Z"
+)
+
+over "World"
+{
+    over "TaskArea"
+    {
+        over "Stations"
+        {
+            over "Dish100"
+            {
+                over "Collision"
+                {
+                    over "box_01" ( active = false ) { }
+                    over "box_02" ( active = false ) { }
+                    over "box_03" ( active = false ) { }
+                    over "box_04" ( active = false ) { }
+                    over "box_05" ( active = false ) { }
+                    over "box_06" ( active = false ) { }
+                    over "box_07" ( active = false ) { }
+                    over "box_08" ( active = false ) { }
+                    over "box_09" ( active = false ) { }
+                    over "box_10" ( active = false ) { }
+                    over "box_11" ( active = false ) { }
+                    over "box_12" ( active = false ) { }
+                    over "box_13" ( active = false ) { }
+                    over "box_14" ( active = false ) { }
+                    over "box_15" ( active = false ) { }
+                    over "box_16" ( active = false ) { }
+
+                    def Cube "ring_w00" (
+                        prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI"]
+                    )
+                    {
+                        custom float physxCollision:contactOffset = 0.0001
+                        token visibility = "invisible"
+                        double size = 2
+                        custom float3 xformOp:scale:physicalSize = (0.0089, 0.0008, 0.009)
+                        double3 xformOp:translate = (0.0437, 0, 0.011)
+                        float3 xformOp:rotateXYZ = (0, 0, 90)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ", "xformOp:scale:physicalSize"]
+                    }
+
+                    def Cube "ring_w01" (
+                        prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI"]
+                    )
+                    {
+                        custom float physxCollision:contactOffset = 0.0001
+                        token visibility = "invisible"
+                        double size = 2
+                        custom float3 xformOp:scale:physicalSize = (0.0089, 0.0008, 0.009)
+                        double3 xformOp:translate = (0.040374, 0.016723, 0.011)
+                        float3 xformOp:rotateXYZ = (0, 0, 112.5)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ", "xformOp:scale:physicalSize"]
+                    }
+
+                    def Cube "ring_w02" (
+                        prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI"]
+                    )
+                    {
+                        custom float physxCollision:contactOffset = 0.0001
+                        token visibility = "invisible"
+                        double size = 2
+                        custom float3 xformOp:scale:physicalSize = (0.0089, 0.0008, 0.009)
+                        double3 xformOp:translate = (0.030901, 0.030901, 0.011)
+                        float3 xformOp:rotateXYZ = (0, 0, 135)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ", "xformOp:scale:physicalSize"]
+                    }
+
+                    def Cube "ring_w03" (
+                        prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI"]
+                    )
+                    {
+                        custom float physxCollision:contactOffset = 0.0001
+                        token visibility = "invisible"
+                        double size = 2
+                        custom float3 xformOp:scale:physicalSize = (0.0089, 0.0008, 0.009)
+                        double3 xformOp:translate = (0.016723, 0.040374, 0.011)
+                        float3 xformOp:rotateXYZ = (0, 0, 157.5)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ", "xformOp:scale:physicalSize"]
+                    }
+
+                    def Cube "ring_w04" (
+                        prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI"]
+                    )
+                    {
+                        custom float physxCollision:contactOffset = 0.0001
+                        token visibility = "invisible"
+                        double size = 2
+                        custom float3 xformOp:scale:physicalSize = (0.0089, 0.0008, 0.009)
+                        double3 xformOp:translate = (0, 0.0437, 0.011)
+                        float3 xformOp:rotateXYZ = (0, 0, 180)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ", "xformOp:scale:physicalSize"]
+                    }
+
+                    def Cube "ring_w05" (
+                        prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI"]
+                    )
+                    {
+                        custom float physxCollision:contactOffset = 0.0001
+                        token visibility = "invisible"
+                        double size = 2
+                        custom float3 xformOp:scale:physicalSize = (0.0089, 0.0008, 0.009)
+                        double3 xformOp:translate = (-0.016723, 0.040374, 0.011)
+                        float3 xformOp:rotateXYZ = (0, 0, 202.5)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ", "xformOp:scale:physicalSize"]
+                    }
+
+                    def Cube "ring_w06" (
+                        prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI"]
+                    )
+                    {
+                        custom float physxCollision:contactOffset = 0.0001
+                        token visibility = "invisible"
+                        double size = 2
+                        custom float3 xformOp:scale:physicalSize = (0.0089, 0.0008, 0.009)
+                        double3 xformOp:translate = (-0.030901, 0.030901, 0.011)
+                        float3 xformOp:rotateXYZ = (0, 0, 225)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ", "xformOp:scale:physicalSize"]
+                    }
+
+                    def Cube "ring_w07" (
+                        prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI"]
+                    )
+                    {
+                        custom float physxCollision:contactOffset = 0.0001
+                        token visibility = "invisible"
+                        double size = 2
+                        custom float3 xformOp:scale:physicalSize = (0.0089, 0.0008, 0.009)
+                        double3 xformOp:translate = (-0.040374, 0.016723, 0.011)
+                        float3 xformOp:rotateXYZ = (0, 0, 247.5)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ", "xformOp:scale:physicalSize"]
+                    }
+
+                    def Cube "ring_w08" (
+                        prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI"]
+                    )
+                    {
+                        custom float physxCollision:contactOffset = 0.0001
+                        token visibility = "invisible"
+                        double size = 2
+                        custom float3 xformOp:scale:physicalSize = (0.0089, 0.0008, 0.009)
+                        double3 xformOp:translate = (-0.0437, 0, 0.011)
+                        float3 xformOp:rotateXYZ = (0, 0, 270)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ", "xformOp:scale:physicalSize"]
+                    }
+
+                    def Cube "ring_w09" (
+                        prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI"]
+                    )
+                    {
+                        custom float physxCollision:contactOffset = 0.0001
+                        token visibility = "invisible"
+                        double size = 2
+                        custom float3 xformOp:scale:physicalSize = (0.0089, 0.0008, 0.009)
+                        double3 xformOp:translate = (-0.040374, -0.016723, 0.011)
+                        float3 xformOp:rotateXYZ = (0, 0, 292.5)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ", "xformOp:scale:physicalSize"]
+                    }
+
+                    def Cube "ring_w10" (
+                        prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI"]
+                    )
+                    {
+                        custom float physxCollision:contactOffset = 0.0001
+                        token visibility = "invisible"
+                        double size = 2
+                        custom float3 xformOp:scale:physicalSize = (0.0089, 0.0008, 0.009)
+                        double3 xformOp:translate = (-0.030901, -0.030901, 0.011)
+                        float3 xformOp:rotateXYZ = (0, 0, 315)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ", "xformOp:scale:physicalSize"]
+                    }
+
+                    def Cube "ring_w11" (
+                        prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI"]
+                    )
+                    {
+                        custom float physxCollision:contactOffset = 0.0001
+                        token visibility = "invisible"
+                        double size = 2
+                        custom float3 xformOp:scale:physicalSize = (0.0089, 0.0008, 0.009)
+                        double3 xformOp:translate = (-0.016723, -0.040374, 0.011)
+                        float3 xformOp:rotateXYZ = (0, 0, 337.5)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ", "xformOp:scale:physicalSize"]
+                    }
+
+                    def Cube "ring_w12" (
+                        prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI"]
+                    )
+                    {
+                        custom float physxCollision:contactOffset = 0.0001
+                        token visibility = "invisible"
+                        double size = 2
+                        custom float3 xformOp:scale:physicalSize = (0.0089, 0.0008, 0.009)
+                        double3 xformOp:translate = (0, -0.0437, 0.011)
+                        float3 xformOp:rotateXYZ = (0, 0, 0)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ", "xformOp:scale:physicalSize"]
+                    }
+
+                    def Cube "ring_w13" (
+                        prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI"]
+                    )
+                    {
+                        custom float physxCollision:contactOffset = 0.0001
+                        token visibility = "invisible"
+                        double size = 2
+                        custom float3 xformOp:scale:physicalSize = (0.0089, 0.0008, 0.009)
+                        double3 xformOp:translate = (0.016723, -0.040374, 0.011)
+                        float3 xformOp:rotateXYZ = (0, 0, 22.5)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ", "xformOp:scale:physicalSize"]
+                    }
+
+                    def Cube "ring_w14" (
+                        prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI"]
+                    )
+                    {
+                        custom float physxCollision:contactOffset = 0.0001
+                        token visibility = "invisible"
+                        double size = 2
+                        custom float3 xformOp:scale:physicalSize = (0.0089, 0.0008, 0.009)
+                        double3 xformOp:translate = (0.030901, -0.030901, 0.011)
+                        float3 xformOp:rotateXYZ = (0, 0, 45)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ", "xformOp:scale:physicalSize"]
+                    }
+
+                    def Cube "ring_w15" (
+                        prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI"]
+                    )
+                    {
+                        custom float physxCollision:contactOffset = 0.0001
+                        token visibility = "invisible"
+                        double size = 2
+                        custom float3 xformOp:scale:physicalSize = (0.0089, 0.0008, 0.009)
+                        double3 xformOp:translate = (0.040374, -0.016723, 0.011)
+                        float3 xformOp:rotateXYZ = (0, 0, 67.5)
+                        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ", "xformOp:scale:physicalSize"]
+                    }
+                }
+            }
+        }
+    }
+}

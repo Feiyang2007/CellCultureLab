@@ -1,0 +1,96 @@
+{
+ "mode": "record",
+ "suite": "v01.5",
+ "seed": 0,
+ "isolated": true,
+ "dir": "outputs/demo_arm_v015",
+ "rows": [
+  {
+   "id": "spatial_02",
+   "verdict": "well-formed",
+   "frames": 263,
+   "images": 104,
+   "secs": 32.2
+  },
+  {
+   "id": "spatial_03",
+   "verdict": "well-formed",
+   "frames": 339,
+   "images": 134,
+   "secs": 34.3
+  },
+  {
+   "id": "spatial_05",
+   "verdict": "well-formed",
+   "frames": 156,
+   "images": 62,
+   "secs": 28.0
+  },
+  {
+   "id": "spatial_07",
+   "verdict": "well-formed",
+   "frames": 259,
+   "images": 102,
+   "secs": 32.1
+  },
+  {
+   "id": "spatial_09",
+   "verdict": "well-formed",
+   "frames": 385,
+   "images": 154,
+   "secs": 43.1
+  },
+  {
+   "id": "object_05",
+   "verdict": "well-formed",
+   "frames": 364,
+   "images": 144,
+   "secs": 34.2
+  },
+  {
+   "id": "object_09",
+   "verdict": "well-formed",
+   "frames": 593,
+   "images": 236,
+   "secs": 37.2
+  },
+  {
+   "id": "goal_01",
+   "verdict": "well-formed",
+   "frames": 226,
+   "images": 90,
+   "secs": 30.0
+  },
+  {
+   "id": "goal_04",
+   "verdict": "well-formed",
+   "frames": 285,
+   "images": 114,
+   "secs": 31.5
+  },
+  {
+   "id": "goal_07",
+   "verdict": "well-formed",
+   "frames": 593,
+   "images": 236,
+   "secs": 35.5
+  },
+  {
+   "id": "goal_08",
+   "verdict": "well-formed",
+   "frames": 297,
+   "images": 118,
+   "secs": 29.9
+  },
+  {
+   "id": "goal_09",
+   "verdict": "well-formed",
+   "frames": 279,
+   "images": 110,
+   "secs": 35.0
+  }
+ ],
+ "tally": {
+  "well-formed": 12
+ }
+}

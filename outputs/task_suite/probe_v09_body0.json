@@ -1,0 +1,261 @@
+{
+ "worst_drift_m": 7.425628449061277e-08,
+ "joints": [
+  {
+   "path": "/World/TaskArea/Equipment/Centrifuge/Joints/LidJoint",
+   "kind": "revolute",
+   "axis": "X",
+   "lo": -98.72062683105469,
+   "hi": 0.0,
+   "body": "/World/TaskArea/Equipment/Centrifuge/Lid",
+   "body0": "/World/TaskArea/Equipment/Centrifuge/Body",
+   "stiffness": 4.0,
+   "max_force": 20.0,
+   "dof_idx": null,
+   "chan": {
+    "usd": 180.0,
+    "dof": NaN,
+    "force": NaN,
+    "dof_read": null,
+    "dof_read_b": null,
+    "tol": 8.0,
+    "want": -98.721
+   },
+   "open": {
+    "want": -98.721,
+    "measured": 180.0,
+    "via": "A",
+    "pass_": false
+   },
+   "close": {
+    "measured": -0.0,
+    "err": 0.0,
+    "pass_": true
+   }
+  },
+  {
+   "path": "/World/TaskArea/Stations/AClass/Co2Incubator/Joints/door",
+   "kind": "revolute",
+   "axis": "Z",
+   "lo": -100.0,
+   "hi": 0.0,
+   "body": "/World/TaskArea/Stations/AClass/Co2Incubator/door",
+   "body0": "/World/TaskArea/Stations/AClass/Co2Incubator/shell_bottom",
+   "stiffness": 8.0,
+   "max_force": 4.0,
+   "dof_idx": null,
+   "chan": {
+    "usd": -99.698,
+    "dof": NaN,
+    "force": NaN,
+    "dof_read": null,
+    "dof_read_b": null,
+    "tol": 8.0,
+    "want": -100.0
+   },
+   "open": {
+    "want": -100.0,
+    "measured": -99.698,
+    "via": "A",
+    "pass_": true
+   },
+   "close": {
+    "measured": -0.235,
+    "err": 0.235,
+    "pass_": true
+   }
+  },
+  {
+   "path": "/World/TaskArea/Stations/AClass/Co2Incubator/Joints/gas_knob",
+   "kind": "revolute",
+   "axis": "X",
+   "lo": 0.0,
+   "hi": 90.0,
+   "body": "/World/TaskArea/Stations/AClass/Co2Incubator/gas_knob",
+   "body0": "/World/TaskArea/Stations/AClass/Co2Incubator/shell_bottom",
+   "stiffness": 4.0,
+   "max_force": 1.5,
+   "dof_idx": null,
+   "chan": {
+    "usd": 85.531,
+    "dof": NaN,
+    "force": NaN,
+    "dof_read": null,
+    "dof_read_b": null,
+    "tol": 8.0,
+    "want": 90.0
+   },
+   "open": {
+    "want": 90.0,
+    "measured": 85.531,
+    "via": "A",
+    "pass_": true
+   },
+   "close": {
+    "measured": 5.153,
+    "err": 5.153,
+    "pass_": true
+   }
+  },
+  {
+   "path": "/World/TaskArea/Stations/AClass/BiosafetyCabinet/Joints/sash",
+   "kind": "prismatic",
+   "axis": "Z",
+   "lo": 0.0,
+   "hi": 0.1599999964237213,
+   "body": "/World/TaskArea/Stations/AClass/BiosafetyCabinet/sash",
+   "body0": "/World/TaskArea/Stations/AClass/BiosafetyCabinet/cab_base",
+   "stiffness": 200.0,
+   "max_force": 60.0,
+   "dof_idx": null,
+   "chan": {
+    "usd": 0.121,
+    "dof": NaN,
+    "force": NaN,
+    "dof_read": null,
+    "dof_read_b": null,
+    "tol": 0.02,
+    "want": 0.16
+   },
+   "open": {
+    "want": 0.16,
+    "measured": 0.121,
+    "via": "A",
+    "pass_": true
+   },
+   "close": {
+    "measured": 0.0,
+    "err": 0.0,
+    "pass_": true
+   }
+  },
+  {
+   "path": "/World/TaskArea/Stations/AClass/CellCounter/Joints/tray",
+   "kind": "prismatic",
+   "axis": "Y",
+   "lo": -0.10999999940395355,
+   "hi": 0.0,
+   "body": "/World/TaskArea/Stations/AClass/CellCounter/tray",
+   "body0": "/World/TaskArea/Stations/AClass/CellCounter/cnt_body",
+   "stiffness": 120.0,
+   "max_force": 25.0,
+   "dof_idx": null,
+   "chan": {
+    "usd": -0.109,
+    "dof": NaN,
+    "force": NaN,
+    "dof_read": null,
+    "dof_read_b": null,
+    "tol": 0.02,
+    "want": -0.11
+   },
+   "open": {
+    "want": -0.11,
+    "measured": -0.109,
+    "via": "A",
+    "pass_": true
+   },
+   "close": {
+    "measured": -0.001,
+    "err": 0.001,
+    "pass_": true
+   }
+  },
+  {
+   "path": "/World/TaskArea/Stations/AClass/CellCounter/Joints/cnt_lid",
+   "kind": "revolute",
+   "axis": "X",
+   "lo": -100.0,
+   "hi": 0.0,
+   "body": "/World/TaskArea/Stations/AClass/CellCounter/cnt_lid",
+   "body0": "/World/TaskArea/Stations/AClass/CellCounter/cnt_body",
+   "stiffness": 3.0,
+   "max_force": 1.2000000476837158,
+   "dof_idx": null,
+   "chan": {
+    "usd": -99.415,
+    "dof": NaN,
+    "force": NaN,
+    "dof_read": null,
+    "dof_read_b": null,
+    "tol": 8.0,
+    "want": -100.0
+   },
+   "open": {
+    "want": -100.0,
+    "measured": -99.415,
+    "via": "A",
+    "pass_": true
+   },
+   "close": {
+    "measured": -0.805,
+    "err": 0.805,
+    "pass_": true
+   }
+  },
+  {
+   "path": "/World/TaskArea/Stations/AClass/CryoBox25/Joints/cryo_lid",
+   "kind": "prismatic",
+   "axis": "X",
+   "lo": -0.10000000149011612,
+   "hi": 0.0,
+   "body": "/World/TaskArea/Stations/AClass/CryoBox25/cryo_lid",
+   "body0": "/World/TaskArea/Stations/AClass/CryoBox25/box_bottom",
+   "stiffness": 60.0,
+   "max_force": 20.0,
+   "dof_idx": null,
+   "chan": {
+    "usd": -0.099,
+    "dof": NaN,
+    "force": NaN,
+    "dof_read": null,
+    "dof_read_b": null,
+    "tol": 0.02,
+    "want": -0.1
+   },
+   "open": {
+    "want": -0.1,
+    "measured": -0.099,
+    "via": "A",
+    "pass_": true
+   },
+   "close": {
+    "measured": -0.005,
+    "err": 0.005,
+    "pass_": true
+   }
+  },
+  {
+   "path": "/World/TaskArea/Stations/AClass/LN2Dewar/Joints/dewar_lid",
+   "kind": "revolute",
+   "axis": "Z",
+   "lo": 0.0,
+   "hi": 120.0,
+   "body": "/World/TaskArea/Stations/AClass/LN2Dewar/dewar_lid",
+   "body0": "/World/TaskArea/Stations/AClass/LN2Dewar/dewar_body",
+   "stiffness": 2.5,
+   "max_force": 1.0,
+   "dof_idx": null,
+   "chan": {
+    "usd": 119.427,
+    "dof": NaN,
+    "force": NaN,
+    "dof_read": null,
+    "dof_read_b": null,
+    "tol": 8.0,
+    "want": 120.0
+   },
+   "open": {
+    "want": 120.0,
+    "measured": 119.427,
+    "via": "A",
+    "pass_": true
+   },
+   "close": {
+    "measured": 0.57,
+    "err": 0.57,
+    "pass_": true
+   }
+  }
+ ]
+}

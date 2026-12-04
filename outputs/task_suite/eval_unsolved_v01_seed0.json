@@ -1,0 +1,1433 @@
+{
+ "mode": "unsolved",
+ "scene": "biolab_main_v07.usda",
+ "n": 40,
+ "tally": {
+  "well-formed": 40
+ },
+ "unreadable": [],
+ "rows": [
+  {
+   "id": "spatial_00",
+   "suite": "spatial",
+   "language": "把50 mL 离心管从A 号管架大管位的第 B04 位取出来，放进B 号管架大管位的第 B05 位。",
+   "verdict": "well-formed",
+   "detail": {
+    "ok": false,
+    "result": "measured",
+    "pos": [
+     -1.6222,
+     -1.3942,
+     0.8823
+    ],
+    "dxy": [
+     0.2368,
+     0.2212
+    ],
+    "dz": -0.0,
+    "xy_tol": 0.012,
+    "z_tol": 0.024
+   }
+  },
+  {
+   "id": "spatial_01",
+   "suite": "spatial",
+   "language": "把1.5 mL 微量离心管从60 位离心管架取出来，放到实验台面空着的地方。",
+   "verdict": "well-formed",
+   "detail": {
+    "ok": false,
+    "result": "measured",
+    "pos": [
+     -1.6248,
+     -1.5983,
+     0.8719
+    ],
+    "dxy": [
+     0.0883,
+     0.0473
+    ],
+    "dz": -0.0018,
+    "xy_tol": 0.03,
+    "z_tol": 0.005
+   }
+  },
+  {
+   "id": "spatial_02",
+   "suite": "spatial",
+   "language": "把1.5 mL 微量离心管从60 位离心管架取出来，放到实验台面空着的地方。",
+   "verdict": "well-formed",
+   "detail": {
+    "ok": false,
+    "result": "measured",
+    "pos": [
+     -1.6248,
+     -1.7441,
+     0.8719
+    ],
+    "dxy": [
+     0.0717,
+     0.0731
+    ],
+    "dz": -0.0018,
+    "xy_tol": 0.03,
+    "z_tol": 0.005
+   }
+  },
+  {
+   "id": "spatial_03",
+   "suite": "spatial",
+   "language": "把200 µL 枪头从96 位枪头架取出来，放到实验台面空着的地方。",
+   "verdict": "well-formed",
+   "detail": {
+    "ok": false,
+    "result": "measured",
+    "pos": [
+     -1.4316,
+     -1.122,
+     0.9239
+    ],
+    "dxy": [
+     0.0952,
+     0.0323
+    ],
+    "dz": 0.0002,
+    "xy_tol": 0.03,
+    "z_tol": 0.005
+   }
+  },
+  {
+   "id": "spatial_04",
+   "suite": "spatial",
+   "language": "把200 µL 枪头从96 位枪头架取出来，放到实验台面空着的地方。",
+   "verdict": "well-formed",
+   "detail": {
+    "ok": false,
+    "result": "measured",
+    "pos": [
+     -1.4226,
+     -1.1939,
+     0.9239
+    ],
+    "dxy": [
+     0.0062,
+     0.1004
+    ],
+    "dz": 0.0002,
+    "xy_tol": 0.03,
+    "z_tol": 0.005
+   }
+  },
+  {
+   "id": "spatial_05",
+   "suite": "spatial",
+   "language": "把1.5 mL 微量离心管从60 位离心管架取出来，放到实验台面空着的地方。",
+   "verdict": "well-formed",
+   "detail": {
+    "ok": false,
+    "result": "measured",
+    "pos": [
+     -1.6644,
+     -1.7765,
+     0.8719
+    ],
+    "dxy": [
+     0.0687,
+     0.0745
+    ],
+    "dz": -0.0018,
+    "xy_tol": 0.03,
+    "z_tol": 0.005
+   }
+  },
+  {
+   "id": "spatial_06",
+   "suite": "spatial",
+   "language": "把50 mL 离心管从A 号管架大管位的第 B05 位取出来，放进B 号管架大管位的第 B03 位。",
+   "verdict": "well-formed",
+   "detail": {
+    "ok": false,
+    "result": "measured",
+    "pos": [
+     -1.6222,
+     -1.3582,
+     0.8823
+    ],
+    "dxy": [
+     0.2368,
+     0.3292
+    ],
+    "dz": -0.0,
+    "xy_tol": 0.012,
+    "z_tol": 0.024
+   }
+  },
+  {
+   "id": "spatial_07",
+   "suite": "spatial",
+   "language": "把1.5 mL 微量离心管从60 位离心管架取出来，放到实验台面空着的地方。",
+   "verdict": "well-formed",
+   "detail": {
+    "ok": false,
+    "result": "measured",
+    "pos": [
+     -1.6248,
+     -1.6631,
+     0.8719
+    ],
+    "dxy": [
+     0.0717,
+     0.0721
+    ],
+    "dz": -0.0018,
+    "xy_tol": 0.03,
+    "z_tol": 0.005
+   }
+  },
+  {
+   "id": "spatial_08",
+   "suite": "spatial",
+   "language": "把200 µL 枪头从96 位枪头架取出来，放到实验台面空着的地方。",
+   "verdict": "well-formed",
+   "detail": {
+    "ok": false,
+    "result": "measured",
+    "pos": [
+     -1.4406,
+     -1.1129,
+     0.9239
+    ],
+    "dxy": [
+     0.0642,
+     0.1014
+    ],
+    "dz": 0.0002,
+    "xy_tol": 0.03,
+    "z_tol": 0.005
+   }
+  },
+  {
+   "id": "spatial_09",
+   "suite": "spatial",
+   "language": "把1.5 mL 微量离心管从60 位离心管架取出来，放到实验台面空着的地方。",
+   "verdict": "well-formed",
+   "detail": {
+    "ok": false,
+    "result": "measured",
+    "pos": [
+     -1.638,
+     -1.7603,
+     0.8719
+    ],
+    "dxy": [
+     0.1049,
+     0.0093
+    ],
+    "dz": -0.0018,
+    "xy_tol": 0.03,
+    "z_tol": 0.005
+   }
+  },
+  {
+   "id": "object_00",
+   "suite": "object",
+   "language": "把1.5 mL 微量离心管从60 位离心管架的第 R04_C03 位取出来，放进A 号管架小管位的第 B01 位。",
+   "verdict": "well-formed",
+   "detail": {
+    "ok": false,
+    "result": "measured",
+    "pos": [
+     -1.6248,
+     -1.7279,
+     0.8719
+    ],
+    "dxy": [
+     0.0154,
+     0.2077
+    ],
+    "dz": -0.06,
+    "xy_tol": 0.012,
+    "z_tol": 0.03
+   }
+  },
+  {
+   "id": "object_01",
+   "suite": "object",
+   "language": "把1.5 mL 微量离心管从60 位离心管架的第 R04_C00 位取出来，放进A 号管架小管位的第 C06 位。",
+   "verdict": "well-formed",
+   "detail": {
+    "ok": false,
+    "result": "measured",
+    "pos": [
+     -1.6248,
+     -1.7765,
+     0.8719
+    ],
+    "dxy": [
+     0.0206,
+     0.4363
+    ],
+    "dz": -0.06,
+    "xy_tol": 0.012,
+    "z_tol": 0.03
+   }
+  },
+  {
+   "id": "object_02",
+   "suite": "object",
+   "language": "把96 孔板拿起来，放到实验台面空着的地方。",
+   "verdict": "well-formed",
+   "detail": {
+    "ok": false,
+    "result": "measured",
+    "pos": [
+     -1.579,
+     -0.79,
+     0.8818
+    ],
+    "dxy": [
+     0.0003,
+     0.1128
+    ],
+    "dz": -0.002,
+    "xy_tol": 0.03,
+    "z_tol": 0.005
+   }
+  },
+  {
+   "id": "object_03",
+   "suite": "object",
+   "language": "把200 µL 枪头从96 位枪头架取出来，放进枪头盒内。",
+   "verdict": "well-formed",
+   "detail": {
+    "ok": false,
+    "result": "measured",
+    "pos": [
+     -1.4586,
+     -1.1849,
+     0.9239
+    ],
+    "dxy": [
+     0.0304,
+     0.7249
+    ],
+    "dz": -0.0013,
+    "xy_tol": 0.0151,
+    "z_tol": 0.005
+   }
+  },
+  {
+   "id": "object_04",
+   "suite": "object",
+   "language": "把冻存管拿起来，放进100 mm 皿内。",
+   "verdict": "well-formed",
+   "detail": {
+    "ok": false,
+    "result": "measured",
+    "pos": [
+     -1.519,
+     -0.61,
+     0.8717
+    ],
+    "dxy": [
+     0.09,
+     0.06
+    ],
+    "dz": -0.0043,
+    "xy_tol": 0.0391,
+    "z_tol": 0.005
+   }
+  },
+  {
+   "id": "object_05",
+   "suite": "object",
+   "language": "把100 mm 培养皿拿起来，放到实验台面空着的地方。",
+   "verdict": "well-formed",
+   "detail": {
+    "ok": false,
+    "result": "measured",
+    "pos": [
+     -1.609,
+     -0.55,
+     0.8717
+    ],
+    "dxy": [
+     0.1258,
+     0.0027
+    ],
+    "dz": -0.002,
+    "xy_tol": 0.03,
+    "z_tol": 0.005
+   }
+  },
+  {
+   "id": "object_06",
+   "suite": "object",
+   "language": "把200 µL 枪头从96 位枪头架取出来，放进枪头盒内。",
+   "verdict": "well-formed",
+   "detail": {
+    "ok": false,
+    "result": "measured",
+    "pos": [
+     -1.4496,
+     -1.1668,
+     0.9239
+    ],
+    "dxy": [
+     0.0394,
+     0.7068
+    ],
+    "dz": -0.0013,
+    "xy_tol": 0.0151,
+    "z_tol": 0.005
+   }
+  },
+  {
+   "id": "object_07",
+   "suite": "object",
+   "language": "把1.5 mL 微量离心管从60 位离心管架的第 R04_C05 位取出来，放进A 号管架小管位的第 C05 位。",
+   "verdict": "well-formed",
+   "detail": {
+    "ok": false,
+    "result": "measured",
+    "pos": [
+     -1.6248,
+     -1.6955,
+     0.8719
+    ],
+    "dxy": [
+     0.0206,
+     0.3193
+    ],
+    "dz": -0.06,
+    "xy_tol": 0.012,
+    "z_tol": 0.03
+   }
+  },
+  {
+   "id": "object_08",
+   "suite": "object",
+   "language": "把1.5 mL 微量离心管从60 位离心管架的第 R00_C10 位取出来，放进A 号管架小管位的第 A04 位。",
+   "verdict": "well-formed",
+   "detail": {
+    "ok": false,
+    "result": "measured",
+    "pos": [
+     -1.6776,
+     -1.6145,
+     0.8719
+    ],
+    "dxy": [
+     0.0014,
+     0.2023
+    ],
+    "dz": -0.06,
+    "xy_tol": 0.012,
+    "z_tol": 0.03
+   }
+  },
+  {
+   "id": "object_09",
+   "suite": "object",
+   "language": "把200 µL 枪头从96 位枪头架取出来，放进枪头盒内。",
+   "verdict": "well-formed",
+   "detail": {
+    "ok": false,
+    "result": "measured",
+    "pos": [
+     -1.4316,
+     -1.1399,
+     0.9239
+    ],
+    "dxy": [
+     0.0574,
+     0.6799
+    ],
+    "dz": -0.0013,
+    "xy_tol": 0.0151,
+    "z_tol": 0.005
+   }
+  },
+  {
+   "id": "goal_00",
+   "suite": "goal",
+   "language": "把200 µL 枪头从96 位枪头架取出来，放进100 mm 皿内。",
+   "verdict": "well-formed",
+   "detail": {
+    "ok": false,
+    "result": "measured",
+    "pos": [
+     -1.4766,
+     -1.1759,
+     0.9239
+    ],
+    "dxy": [
+     0.1324,
+     0.6259
+    ],
+    "dz": -0.0021,
+    "xy_tol": 0.0416,
+    "z_tol": 0.005
+   }
+  },
+  {
+   "id": "goal_01",
+   "suite": "goal",
+   "language": "把冻存管拿起来，放进100 mm 皿内。",
+   "verdict": "well-formed",
+   "detail": {
+    "ok": false,
+    "result": "measured",
+    "pos": [
+     -1.519,
+     -0.61,
+     0.8717
+    ],
+    "dxy": [
+     0.09,
+     0.06
+    ],
+    "dz": -0.0043,
+    "xy_tol": 0.0391,
+    "z_tol": 0.005
+   }
+  },
+  {
+   "id": "goal_02",
+   "suite": "goal",
+   "language": "把1.5 mL 微量离心管从60 位离心管架取出来，放进试剂槽内。",
+   "verdict": "well-formed",
+   "detail": {
+    "ok": false,
+    "result": "measured",
+    "pos": [
+     -1.6512,
+     -1.7441,
+     0.8719
+    ],
+    "dxy": [
+     0.0012,
+     1.3841
+    ],
+    "dz": -0.0041,
+    "xy_tol": 0.0138,
+    "z_tol": 0.005
+   }
+  },
+  {
+   "id": "goal_03",
+   "suite": "goal",
+   "language": "把200 µL 枪头从96 位枪头架取出来，放进100 mm 皿内。",
+   "verdict": "well-formed",
+   "detail": {
+    "ok": false,
+    "result": "measured",
+    "pos": [
+     -1.4676,
+     -1.1489,
+     0.9239
+    ],
+    "dxy": [
+     0.1414,
+     0.5989
+    ],
+    "dz": -0.0021,
+    "xy_tol": 0.0416,
+    "z_tol": 0.005
+   }
+  },
+  {
+   "id": "goal_04",
+   "suite": "goal",
+   "language": "把200 µL 枪头从96 位枪头架取出来，放进96 孔板内。",
+   "verdict": "well-formed",
+   "detail": {
+    "ok": false,
+    "result": "measured",
+    "pos": [
+     -1.4766,
+     -1.1849,
+     0.9239
+    ],
+    "dxy": [
+     0.1024,
+     0.3949
+    ],
+    "dz": -0.0013,
+    "xy_tol": 0.0371,
+    "z_tol": 0.005
+   }
+  },
+  {
+   "id": "goal_05",
+   "suite": "goal",
+   "language": "把200 µL 枪头从96 位枪头架取出来，放进枪头盒内。",
+   "verdict": "well-formed",
+   "detail": {
+    "ok": false,
+    "result": "measured",
+    "pos": [
+     -1.4316,
+     -1.1759,
+     0.9239
+    ],
+    "dxy": [
+     0.0574,
+     0.7159
+    ],
+    "dz": -0.0013,
+    "xy_tol": 0.0151,
+    "z_tol": 0.005
+   }
+  },
+  {
+   "id": "goal_06",
+   "suite": "goal",
+   "language": "把200 µL 枪头从96 位枪头架取出来，放进100 mm 皿内。",
+   "verdict": "well-formed",
+   "detail": {
+    "ok": false,
+    "result": "measured",
+    "pos": [
+     -1.4316,
+     -1.1489,
+     0.9239
+    ],
+    "dxy": [
+     0.1774,
+     0.5989
+    ],
+    "dz": -0.0021,
+    "xy_tol": 0.0416,
+    "z_tol": 0.005
+   }
+  },
+  {
+   "id": "goal_07",
+   "suite": "goal",
+   "language": "把200 µL 枪头从96 位枪头架取出来，放进96 孔板内。",
+   "verdict": "well-formed",
+   "detail": {
+    "ok": false,
+    "result": "measured",
+    "pos": [
+     -1.4856,
+     -1.1939,
+     0.9239
+    ],
+    "dxy": [
+     0.0934,
+     0.4039
+    ],
+    "dz": -0.0013,
+    "xy_tol": 0.0371,
+    "z_tol": 0.005
+   }
+  },
+  {
+   "id": "goal_08",
+   "suite": "goal",
+   "language": "把200 µL 枪头从96 位枪头架取出来，放进枪头盒内。",
+   "verdict": "well-formed",
+   "detail": {
+    "ok": false,
+    "result": "measured",
+    "pos": [
+     -1.4586,
+     -1.1039,
+     0.9239
+    ],
+    "dxy": [
+     0.0304,
+     0.6439
+    ],
+    "dz": -0.0013,
+    "xy_tol": 0.0151,
+    "z_tol": 0.005
+   }
+  },
+  {
+   "id": "goal_09",
+   "suite": "goal",
+   "language": "把200 µL 枪头从96 位枪头架取出来，放进枪头盒内。",
+   "verdict": "well-formed",
+   "detail": {
+    "ok": false,
+    "result": "measured",
+    "pos": [
+     -1.4856,
+     -1.1489,
+     0.9239
+    ],
+    "dxy": [
+     0.0034,
+     0.6889
+    ],
+    "dz": -0.0013,
+    "xy_tol": 0.0151,
+    "z_tol": 0.005
+   }
+  },
+  {
+   "id": "long_horizon_00",
+   "suite": "long_horizon",
+   "language": "把50 mL 离心管从A 号管架大管位的第 B01 位取出来，放进B 号管架大管位的第 B01 位。 → 打开5430 机盖。 → 把1.5 mL 微量离心管从60 位离心管架的第 R01_C06 位取出来，放进5430 转子孔位的第 20 位。 → 把5430 机盖关上。",
+   "verdict": "well-formed",
+   "detail": {
+    "ok": true,
+    "result": "last_step",
+    "first": {
+     "ok": false,
+     "result": "measured",
+     "pos": [
+      -1.6222,
+      -1.5022,
+      0.8823
+     ],
+     "dxy": [
+      0.2368,
+      0.2572
+     ],
+     "dz": -0.0,
+     "xy_tol": 0.012,
+     "z_tol": 0.024
+    },
+    "last": {
+     "ok": true,
+     "result": "measured",
+     "angle_deg": -0.0,
+     "expect_deg": 0.0,
+     "tol_deg": 20.0,
+     "lid": "/World/TaskArea/Equipment/Centrifuge/Lid",
+     "terminal_hit": true,
+     "ever_seen": false,
+     "caveat": "绕轴角由盖子四元数推得，未与 articulation 关节读数交叉验证"
+    },
+    "steps": [
+     {
+      "ok": false,
+      "result": "measured",
+      "pos": [
+       -1.6222,
+       -1.5022,
+       0.8823
+      ],
+      "dxy": [
+       0.2368,
+       0.2572
+      ],
+      "dz": -0.0,
+      "xy_tol": 0.012,
+      "z_tol": 0.024
+     },
+     {
+      "ok": false,
+      "result": "measured",
+      "angle_deg": -0.0,
+      "expect_deg": -98.72,
+      "tol_deg": 20.0,
+      "lid": "/World/TaskArea/Equipment/Centrifuge/Lid",
+      "terminal_hit": false,
+      "ever_seen": false,
+      "caveat": "绕轴角由盖子四元数推得，未与 articulation 关节读数交叉验证"
+     },
+     {
+      "ok": false,
+      "result": "measured",
+      "pos": [
+       -1.6644,
+       -1.6793,
+       0.8719
+      ],
+      "dxy": [
+       0.0826,
+       0.8792
+      ],
+      "dz": -0.1537,
+      "xy_tol": 0.0062,
+      "z_tol": 0.03
+     },
+     {
+      "ok": true,
+      "result": "measured",
+      "angle_deg": -0.0,
+      "expect_deg": 0.0,
+      "tol_deg": 20.0,
+      "lid": "/World/TaskArea/Equipment/Centrifuge/Lid",
+      "terminal_hit": true,
+      "ever_seen": false,
+      "caveat": "绕轴角由盖子四元数推得，未与 articulation 关节读数交叉验证"
+     }
+    ]
+   }
+  },
+  {
+   "id": "long_horizon_01",
+   "suite": "long_horizon",
+   "language": "打开C1000 机盖。 → 压下C1000 压杆。 → 把C1000 机盖关上。",
+   "verdict": "well-formed",
+   "detail": {
+    "ok": true,
+    "result": "last_step",
+    "first": {
+     "ok": false,
+     "result": "measured",
+     "angle_deg": 2.0,
+     "expect_deg": -108.86,
+     "tol_deg": 25.0,
+     "lid": "/World/TaskArea/Stations/ThermalCycler/body/lid",
+     "terminal_hit": false,
+     "ever_seen": false,
+     "caveat": "绕轴角由盖子四元数推得，未与 articulation 关节读数交叉验证"
+    },
+    "last": {
+     "ok": true,
+     "result": "measured",
+     "angle_deg": 2.0,
+     "expect_deg": 0.0,
+     "tol_deg": 25.0,
+     "lid": "/World/TaskArea/Stations/ThermalCycler/body/lid",
+     "terminal_hit": true,
+     "ever_seen": false,
+     "caveat": "绕轴角由盖子四元数推得，未与 articulation 关节读数交叉验证"
+    },
+    "steps": [
+     {
+      "ok": false,
+      "result": "measured",
+      "angle_deg": 2.0,
+      "expect_deg": -108.86,
+      "tol_deg": 25.0,
+      "lid": "/World/TaskArea/Stations/ThermalCycler/body/lid",
+      "terminal_hit": false,
+      "ever_seen": false,
+      "caveat": "绕轴角由盖子四元数推得，未与 articulation 关节读数交叉验证"
+     },
+     {
+      "ok": false,
+      "result": "measured",
+      "angle_deg": 17.54,
+      "expect_deg": -53.86,
+      "tol_deg": 15.0,
+      "lid": "/World/TaskArea/Stations/ThermalCycler/body/lid_lever",
+      "terminal_hit": false,
+      "ever_seen": false,
+      "caveat": "绕轴角由盖子四元数推得，未与 articulation 关节读数交叉验证"
+     },
+     {
+      "ok": true,
+      "result": "measured",
+      "angle_deg": 2.0,
+      "expect_deg": 0.0,
+      "tol_deg": 25.0,
+      "lid": "/World/TaskArea/Stations/ThermalCycler/body/lid",
+      "terminal_hit": true,
+      "ever_seen": false,
+      "caveat": "绕轴角由盖子四元数推得，未与 articulation 关节读数交叉验证"
+     }
+    ]
+   }
+  },
+  {
+   "id": "long_horizon_02",
+   "suite": "long_horizon",
+   "language": "打开5430 机盖。 → 把1.5 mL 微量离心管从60 位离心管架的第 R01_C10 位取出来，放进5430 转子孔位的第 15 位。 → 把5430 机盖关上。",
+   "verdict": "well-formed",
+   "detail": {
+    "ok": true,
+    "result": "last_step",
+    "first": {
+     "ok": false,
+     "result": "measured",
+     "angle_deg": -0.0,
+     "expect_deg": -98.72,
+     "tol_deg": 20.0,
+     "lid": "/World/TaskArea/Equipment/Centrifuge/Lid",
+     "terminal_hit": false,
+     "ever_seen": false,
+     "caveat": "绕轴角由盖子四元数推得，未与 articulation 关节读数交叉验证"
+    },
+    "last": {
+     "ok": true,
+     "result": "measured",
+     "angle_deg": -0.0,
+     "expect_deg": 0.0,
+     "tol_deg": 20.0,
+     "lid": "/World/TaskArea/Equipment/Centrifuge/Lid",
+     "terminal_hit": true,
+     "ever_seen": false,
+     "caveat": "绕轴角由盖子四元数推得，未与 articulation 关节读数交叉验证"
+    },
+    "steps": [
+     {
+      "ok": false,
+      "result": "measured",
+      "angle_deg": -0.0,
+      "expect_deg": -98.72,
+      "tol_deg": 20.0,
+      "lid": "/World/TaskArea/Equipment/Centrifuge/Lid",
+      "terminal_hit": false,
+      "ever_seen": false,
+      "caveat": "绕轴角由盖子四元数推得，未与 articulation 关节读数交叉验证"
+     },
+     {
+      "ok": false,
+      "result": "measured",
+      "pos": [
+       -1.6644,
+       -1.6145,
+       0.8719
+      ],
+      "dxy": [
+       0.0078,
+       0.9458
+      ],
+      "dz": -0.1537,
+      "xy_tol": 0.0062,
+      "z_tol": 0.03
+     },
+     {
+      "ok": true,
+      "result": "measured",
+      "angle_deg": -0.0,
+      "expect_deg": 0.0,
+      "tol_deg": 20.0,
+      "lid": "/World/TaskArea/Equipment/Centrifuge/Lid",
+      "terminal_hit": true,
+      "ever_seen": false,
+      "caveat": "绕轴角由盖子四元数推得，未与 articulation 关节读数交叉验证"
+     }
+    ]
+   }
+  },
+  {
+   "id": "long_horizon_03",
+   "suite": "long_horizon",
+   "language": "把50 mL 离心管从A 号管架大管位的第 A05 位取出来，放进B 号管架大管位的第 A04 位。 → 打开5430 机盖。 → 把1.5 mL 微量离心管从60 位离心管架的第 R01_C01 位取出来，放进5430 转子孔位的第 15 位。 → 把5430 机盖关上。",
+   "verdict": "well-formed",
+   "detail": {
+    "ok": true,
+    "result": "last_step",
+    "first": {
+     "ok": false,
+     "result": "measured",
+     "pos": [
+      -1.6582,
+      -1.3582,
+      0.8823
+     ],
+     "dxy": [
+      0.2368,
+      0.2932
+     ],
+     "dz": -0.0,
+     "xy_tol": 0.012,
+     "z_tol": 0.024
+    },
+    "last": {
+     "ok": true,
+     "result": "measured",
+     "angle_deg": -0.0,
+     "expect_deg": 0.0,
+     "tol_deg": 20.0,
+     "lid": "/World/TaskArea/Equipment/Centrifuge/Lid",
+     "terminal_hit": true,
+     "ever_seen": false,
+     "caveat": "绕轴角由盖子四元数推得，未与 articulation 关节读数交叉验证"
+    },
+    "steps": [
+     {
+      "ok": false,
+      "result": "measured",
+      "pos": [
+       -1.6582,
+       -1.3582,
+       0.8823
+      ],
+      "dxy": [
+       0.2368,
+       0.2932
+      ],
+      "dz": -0.0,
+      "xy_tol": 0.012,
+      "z_tol": 0.024
+     },
+     {
+      "ok": false,
+      "result": "measured",
+      "angle_deg": -0.0,
+      "expect_deg": -98.72,
+      "tol_deg": 20.0,
+      "lid": "/World/TaskArea/Equipment/Centrifuge/Lid",
+      "terminal_hit": false,
+      "ever_seen": false,
+      "caveat": "绕轴角由盖子四元数推得，未与 articulation 关节读数交叉验证"
+     },
+     {
+      "ok": false,
+      "result": "measured",
+      "pos": [
+       -1.6644,
+       -1.7603,
+       0.8719
+      ],
+      "dxy": [
+       0.0078,
+       0.8
+      ],
+      "dz": -0.1537,
+      "xy_tol": 0.0062,
+      "z_tol": 0.03
+     },
+     {
+      "ok": true,
+      "result": "measured",
+      "angle_deg": -0.0,
+      "expect_deg": 0.0,
+      "tol_deg": 20.0,
+      "lid": "/World/TaskArea/Equipment/Centrifuge/Lid",
+      "terminal_hit": true,
+      "ever_seen": false,
+      "caveat": "绕轴角由盖子四元数推得，未与 articulation 关节读数交叉验证"
+     }
+    ]
+   }
+  },
+  {
+   "id": "long_horizon_04",
+   "suite": "long_horizon",
+   "language": "打开C1000 机盖。 → 压下C1000 压杆。 → 把C1000 机盖关上。",
+   "verdict": "well-formed",
+   "detail": {
+    "ok": true,
+    "result": "last_step",
+    "first": {
+     "ok": false,
+     "result": "measured",
+     "angle_deg": 2.0,
+     "expect_deg": -108.86,
+     "tol_deg": 25.0,
+     "lid": "/World/TaskArea/Stations/ThermalCycler/body/lid",
+     "terminal_hit": false,
+     "ever_seen": false,
+     "caveat": "绕轴角由盖子四元数推得，未与 articulation 关节读数交叉验证"
+    },
+    "last": {
+     "ok": true,
+     "result": "measured",
+     "angle_deg": 2.0,
+     "expect_deg": 0.0,
+     "tol_deg": 25.0,
+     "lid": "/World/TaskArea/Stations/ThermalCycler/body/lid",
+     "terminal_hit": true,
+     "ever_seen": false,
+     "caveat": "绕轴角由盖子四元数推得，未与 articulation 关节读数交叉验证"
+    },
+    "steps": [
+     {
+      "ok": false,
+      "result": "measured",
+      "angle_deg": 2.0,
+      "expect_deg": -108.86,
+      "tol_deg": 25.0,
+      "lid": "/World/TaskArea/Stations/ThermalCycler/body/lid",
+      "terminal_hit": false,
+      "ever_seen": false,
+      "caveat": "绕轴角由盖子四元数推得，未与 articulation 关节读数交叉验证"
+     },
+     {
+      "ok": false,
+      "result": "measured",
+      "angle_deg": 17.54,
+      "expect_deg": -53.86,
+      "tol_deg": 15.0,
+      "lid": "/World/TaskArea/Stations/ThermalCycler/body/lid_lever",
+      "terminal_hit": false,
+      "ever_seen": false,
+      "caveat": "绕轴角由盖子四元数推得，未与 articulation 关节读数交叉验证"
+     },
+     {
+      "ok": true,
+      "result": "measured",
+      "angle_deg": 2.0,
+      "expect_deg": 0.0,
+      "tol_deg": 25.0,
+      "lid": "/World/TaskArea/Stations/ThermalCycler/body/lid",
+      "terminal_hit": true,
+      "ever_seen": false,
+      "caveat": "绕轴角由盖子四元数推得，未与 articulation 关节读数交叉验证"
+     }
+    ]
+   }
+  },
+  {
+   "id": "long_horizon_05",
+   "suite": "long_horizon",
+   "language": "打开C1000 机盖。 → 压下C1000 压杆。 → 把C1000 机盖关上。",
+   "verdict": "well-formed",
+   "detail": {
+    "ok": true,
+    "result": "last_step",
+    "first": {
+     "ok": false,
+     "result": "measured",
+     "angle_deg": 2.0,
+     "expect_deg": -108.86,
+     "tol_deg": 25.0,
+     "lid": "/World/TaskArea/Stations/ThermalCycler/body/lid",
+     "terminal_hit": false,
+     "ever_seen": false,
+     "caveat": "绕轴角由盖子四元数推得，未与 articulation 关节读数交叉验证"
+    },
+    "last": {
+     "ok": true,
+     "result": "measured",
+     "angle_deg": 2.0,
+     "expect_deg": 0.0,
+     "tol_deg": 25.0,
+     "lid": "/World/TaskArea/Stations/ThermalCycler/body/lid",
+     "terminal_hit": true,
+     "ever_seen": false,
+     "caveat": "绕轴角由盖子四元数推得，未与 articulation 关节读数交叉验证"
+    },
+    "steps": [
+     {
+      "ok": false,
+      "result": "measured",
+      "angle_deg": 2.0,
+      "expect_deg": -108.86,
+      "tol_deg": 25.0,
+      "lid": "/World/TaskArea/Stations/ThermalCycler/body/lid",
+      "terminal_hit": false,
+      "ever_seen": false,
+      "caveat": "绕轴角由盖子四元数推得，未与 articulation 关节读数交叉验证"
+     },
+     {
+      "ok": false,
+      "result": "measured",
+      "angle_deg": 17.54,
+      "expect_deg": -53.86,
+      "tol_deg": 15.0,
+      "lid": "/World/TaskArea/Stations/ThermalCycler/body/lid_lever",
+      "terminal_hit": false,
+      "ever_seen": false,
+      "caveat": "绕轴角由盖子四元数推得，未与 articulation 关节读数交叉验证"
+     },
+     {
+      "ok": true,
+      "result": "measured",
+      "angle_deg": 2.0,
+      "expect_deg": 0.0,
+      "tol_deg": 25.0,
+      "lid": "/World/TaskArea/Stations/ThermalCycler/body/lid",
+      "terminal_hit": true,
+      "ever_seen": false,
+      "caveat": "绕轴角由盖子四元数推得，未与 articulation 关节读数交叉验证"
+     }
+    ]
+   }
+  },
+  {
+   "id": "long_horizon_06",
+   "suite": "long_horizon",
+   "language": "把200 µL 枪头从96 位枪头架取出来，放进枪头盒内。 → 把200 µL 枪头从96 位枪头架取出来，放进96 孔板内。",
+   "verdict": "well-formed",
+   "detail": {
+    "ok": false,
+    "result": "last_step",
+    "first": {
+     "ok": false,
+     "result": "measured",
+     "pos": [
+      -1.4856,
+      -1.1759,
+      0.9239
+     ],
+     "dxy": [
+      0.0034,
+      0.7159
+     ],
+     "dz": -0.0013,
+     "xy_tol": 0.0151,
+     "z_tol": 0.005
+    },
+    "last": {
+     "ok": false,
+     "result": "measured",
+     "pos": [
+      -1.4586,
+      -1.113,
+      0.9239
+     ],
+     "dxy": [
+      0.1204,
+      0.323
+     ],
+     "dz": -0.0013,
+     "xy_tol": 0.0371,
+     "z_tol": 0.005
+    },
+    "steps": [
+     {
+      "ok": false,
+      "result": "measured",
+      "pos": [
+       -1.4856,
+       -1.1759,
+       0.9239
+      ],
+      "dxy": [
+       0.0034,
+       0.7159
+      ],
+      "dz": -0.0013,
+      "xy_tol": 0.0151,
+      "z_tol": 0.005
+     },
+     {
+      "ok": false,
+      "result": "measured",
+      "pos": [
+       -1.4586,
+       -1.113,
+       0.9239
+      ],
+      "dxy": [
+       0.1204,
+       0.323
+      ],
+      "dz": -0.0013,
+      "xy_tol": 0.0371,
+      "z_tol": 0.005
+     }
+    ]
+   }
+  },
+  {
+   "id": "long_horizon_07",
+   "suite": "long_horizon",
+   "language": "打开C1000 机盖。 → 压下C1000 压杆。 → 把C1000 机盖关上。",
+   "verdict": "well-formed",
+   "detail": {
+    "ok": true,
+    "result": "last_step",
+    "first": {
+     "ok": false,
+     "result": "measured",
+     "angle_deg": 2.0,
+     "expect_deg": -108.86,
+     "tol_deg": 25.0,
+     "lid": "/World/TaskArea/Stations/ThermalCycler/body/lid",
+     "terminal_hit": false,
+     "ever_seen": false,
+     "caveat": "绕轴角由盖子四元数推得，未与 articulation 关节读数交叉验证"
+    },
+    "last": {
+     "ok": true,
+     "result": "measured",
+     "angle_deg": 2.0,
+     "expect_deg": 0.0,
+     "tol_deg": 25.0,
+     "lid": "/World/TaskArea/Stations/ThermalCycler/body/lid",
+     "terminal_hit": true,
+     "ever_seen": false,
+     "caveat": "绕轴角由盖子四元数推得，未与 articulation 关节读数交叉验证"
+    },
+    "steps": [
+     {
+      "ok": false,
+      "result": "measured",
+      "angle_deg": 2.0,
+      "expect_deg": -108.86,
+      "tol_deg": 25.0,
+      "lid": "/World/TaskArea/Stations/ThermalCycler/body/lid",
+      "terminal_hit": false,
+      "ever_seen": false,
+      "caveat": "绕轴角由盖子四元数推得，未与 articulation 关节读数交叉验证"
+     },
+     {
+      "ok": false,
+      "result": "measured",
+      "angle_deg": 17.54,
+      "expect_deg": -53.86,
+      "tol_deg": 15.0,
+      "lid": "/World/TaskArea/Stations/ThermalCycler/body/lid_lever",
+      "terminal_hit": false,
+      "ever_seen": false,
+      "caveat": "绕轴角由盖子四元数推得，未与 articulation 关节读数交叉验证"
+     },
+     {
+      "ok": true,
+      "result": "measured",
+      "angle_deg": 2.0,
+      "expect_deg": 0.0,
+      "tol_deg": 25.0,
+      "lid": "/World/TaskArea/Stations/ThermalCycler/body/lid",
+      "terminal_hit": true,
+      "ever_seen": false,
+      "caveat": "绕轴角由盖子四元数推得，未与 articulation 关节读数交叉验证"
+     }
+    ]
+   }
+  },
+  {
+   "id": "long_horizon_08",
+   "suite": "long_horizon",
+   "language": "把50 mL 离心管从A 号管架大管位的第 A04 位取出来，放进B 号管架大管位的第 B01 位。 → 打开5430 机盖。 → 把1.5 mL 微量离心管从60 位离心管架的第 R03_C03 位取出来，放进5430 转子孔位的第 06 位。 → 把5430 机盖关上。",
+   "verdict": "well-formed",
+   "detail": {
+    "ok": true,
+    "result": "last_step",
+    "first": {
+     "ok": false,
+     "result": "measured",
+     "pos": [
+      -1.6582,
+      -1.3942,
+      0.8823
+     ],
+     "dxy": [
+      0.2728,
+      0.3652
+     ],
+     "dz": -0.0,
+     "xy_tol": 0.012,
+     "z_tol": 0.024
+    },
+    "last": {
+     "ok": true,
+     "result": "measured",
+     "angle_deg": -0.0,
+     "expect_deg": 0.0,
+     "tol_deg": 20.0,
+     "lid": "/World/TaskArea/Equipment/Centrifuge/Lid",
+     "terminal_hit": true,
+     "ever_seen": false,
+     "caveat": "绕轴角由盖子四元数推得，未与 articulation 关节读数交叉验证"
+    },
+    "steps": [
+     {
+      "ok": false,
+      "result": "measured",
+      "pos": [
+       -1.6582,
+       -1.3942,
+       0.8823
+      ],
+      "dxy": [
+       0.2728,
+       0.3652
+      ],
+      "dz": -0.0,
+      "xy_tol": 0.012,
+      "z_tol": 0.024
+     },
+     {
+      "ok": false,
+      "result": "measured",
+      "angle_deg": -0.0,
+      "expect_deg": -98.72,
+      "tol_deg": 20.0,
+      "lid": "/World/TaskArea/Equipment/Centrifuge/Lid",
+      "terminal_hit": false,
+      "ever_seen": false,
+      "caveat": "绕轴角由盖子四元数推得，未与 articulation 关节读数交叉验证"
+     },
+     {
+      "ok": false,
+      "result": "measured",
+      "pos": [
+       -1.638,
+       -1.7279,
+       0.8719
+      ],
+      "dxy": [
+       0.0342,
+       0.7122
+      ],
+      "dz": -0.1537,
+      "xy_tol": 0.0062,
+      "z_tol": 0.03
+     },
+     {
+      "ok": true,
+      "result": "measured",
+      "angle_deg": -0.0,
+      "expect_deg": 0.0,
+      "tol_deg": 20.0,
+      "lid": "/World/TaskArea/Equipment/Centrifuge/Lid",
+      "terminal_hit": true,
+      "ever_seen": false,
+      "caveat": "绕轴角由盖子四元数推得，未与 articulation 关节读数交叉验证"
+     }
+    ]
+   }
+  },
+  {
+   "id": "long_horizon_09",
+   "suite": "long_horizon",
+   "language": "打开C1000 机盖。 → 压下C1000 压杆。 → 把C1000 机盖关上。",
+   "verdict": "well-formed",
+   "detail": {
+    "ok": true,
+    "result": "last_step",
+    "first": {
+     "ok": false,
+     "result": "measured",
+     "angle_deg": 2.0,
+     "expect_deg": -108.86,
+     "tol_deg": 25.0,
+     "lid": "/World/TaskArea/Stations/ThermalCycler/body/lid",
+     "terminal_hit": false,
+     "ever_seen": false,
+     "caveat": "绕轴角由盖子四元数推得，未与 articulation 关节读数交叉验证"
+    },
+    "last": {
+     "ok": true,
+     "result": "measured",
+     "angle_deg": 2.0,
+     "expect_deg": 0.0,
+     "tol_deg": 25.0,
+     "lid": "/World/TaskArea/Stations/ThermalCycler/body/lid",
+     "terminal_hit": true,
+     "ever_seen": false,
+     "caveat": "绕轴角由盖子四元数推得，未与 articulation 关节读数交叉验证"
+    },
+    "steps": [
+     {
+      "ok": false,
+      "result": "measured",
+      "angle_deg": 2.0,
+      "expect_deg": -108.86,
+      "tol_deg": 25.0,
+      "lid": "/World/TaskArea/Stations/ThermalCycler/body/lid",
+      "terminal_hit": false,
+      "ever_seen": false,
+      "caveat": "绕轴角由盖子四元数推得，未与 articulation 关节读数交叉验证"
+     },
+     {
+      "ok": false,
+      "result": "measured",
+      "angle_deg": 17.54,
+      "expect_deg": -53.86,
+      "tol_deg": 15.0,
+      "lid": "/World/TaskArea/Stations/ThermalCycler/body/lid_lever",
+      "terminal_hit": false,
+      "ever_seen": false,
+      "caveat": "绕轴角由盖子四元数推得，未与 articulation 关节读数交叉验证"
+     },
+     {
+      "ok": true,
+      "result": "measured",
+      "angle_deg": 2.0,
+      "expect_deg": 0.0,
+      "tol_deg": 25.0,
+      "lid": "/World/TaskArea/Stations/ThermalCycler/body/lid",
+      "terminal_hit": true,
+      "ever_seen": false,
+      "caveat": "绕轴角由盖子四元数推得，未与 articulation 关节读数交叉验证"
+     }
+    ]
+   }
+  }
+ ]
+}

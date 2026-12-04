@@ -1,0 +1,51 @@
+{
+ "asset_tube1p5": {
+  "mode": "physics",
+  "log": "log_closeup_asset_tube1p5.txt",
+  "slip": 0.0009,
+  "fj": 0.7742,
+  "dz": 0.0498
+ },
+ "asset_tube50": {
+  "mode": "physics",
+  "log": "log_closeup_asset_tube50.txt",
+  "slip": 0.0008,
+  "fj": 0.5925,
+  "dz": 0.0733
+ },
+ "asset_tip200": {
+  "mode": "physics",
+  "log": "log_closeup_asset_tip200.txt",
+  "slip": 0.0,
+  "fj": 0.79,
+  "dz": 0.0458
+ },
+ "asset_cryovial": {
+  "mode": "physics",
+  "log": "log_closeup_asset_cryovial.txt",
+  "slip": 0.0009,
+  "fj": 0.7742,
+  "dz": 0.0495
+ },
+ "asset_dish100": {
+  "mode": "push",
+  "log": "log_closeup_asset_dish100.txt",
+  "push_dist": 0.0014,
+  "push_touched": true,
+  "push_stall": false
+ },
+ "asset_wellplate96": {
+  "mode": "push",
+  "log": "log_closeup_asset_wellplate96.txt",
+  "push_dist": 0.017,
+  "push_touched": true,
+  "push_stall": false
+ },
+ "asset_reservoir": {
+  "mode": "push",
+  "log": "log_closeup_asset_reservoir.txt",
+  "push_dist": 0.0094,
+  "push_touched": true,
+  "push_stall": false
+ }
+}

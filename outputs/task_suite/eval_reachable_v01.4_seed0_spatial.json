@@ -1,0 +1,111 @@
+{
+ "mode": "reachable",
+ "scene": "biolab_main_v09.usda",
+ "n": 4,
+ "tally": {
+  "well-formed": 3,
+  "BROKEN": 1
+ },
+ "unreadable": [
+  "/World/TaskArea/Fixtures/TipRack200uL/SlotAnchors/Slot_B12",
+  "/World/TaskArea/Fixtures/TubeRack/SlotAnchorsLarge/Slot_B03",
+  "/World/TaskArea/Fixtures/TubeRack_B/SlotAnchorsLarge/Slot_A04",
+  "/World/TaskArea/Objects/Tips/RackPool/Tip_B12",
+  "/World/TaskArea/Objects/Tubes/RackPoolLarge/Tube_B03/TubeWithCap/Tube/Tube",
+  "/World/TaskArea/Stations/AClass/BiosafetyCabinet/SlotAnchors/WorkSlots_00",
+  "/World/TaskArea/Stations/AClass/Co2Incubator/SlotAnchors/ShelfLowerSlots_00",
+  "/World/TaskArea/Stations/AClass/CryoBox25/SlotAnchors/BoxSlots_00",
+  "/World/TaskArea/Stations/Cryovial_1",
+  "/World/TaskArea/Stations/Dish100_1"
+ ],
+ "rows": [
+  {
+   "id": "spatial_00",
+   "suite": "spatial",
+   "language": "把100 mm 培养皿从生物安全柜台面的第 WorkSlots_00 位取出来，放进CO2 培养箱下层搁板的第 ShelfLowerSlots_00 位。",
+   "verdict": "well-formed",
+   "detail": {
+    "ok": true,
+    "result": "measured",
+    "pos": [
+     -1.87,
+     -0.14,
+     1.0777
+    ],
+    "dxy": [
+     0.0,
+     0.0
+    ],
+    "dz": -0.01,
+    "xy_tol": 0.012,
+    "z_tol": 0.03
+   }
+  },
+  {
+   "id": "spatial_01",
+   "suite": "spatial",
+   "language": "把200 µL 枪头从96 位枪头架取出来，放到实验台面空着的地方。",
+   "verdict": "BROKEN",
+   "detail": {
+    "ok": false,
+    "result": "measured",
+    "pos": [
+     -5795.7207,
+     -4708.1968,
+     -1.8967
+    ],
+    "dxy": [
+     5794.3443,
+     4707.0825
+    ],
+    "dz": -2.8204,
+    "xy_tol": 0.03,
+    "z_tol": 0.005
+   }
+  },
+  {
+   "id": "spatial_02",
+   "suite": "spatial",
+   "language": "把50 mL 离心管从A 号管架大管位的第 B03 位取出来，放进B 号管架大管位的第 A04 位。",
+   "verdict": "well-formed",
+   "detail": {
+    "ok": true,
+    "result": "measured",
+    "pos": [
+     -1.4214,
+     -1.6514,
+     0.8823
+    ],
+    "dxy": [
+     0.0,
+     0.0
+    ],
+    "dz": 0.0,
+    "xy_tol": 0.012,
+    "z_tol": 0.024
+   }
+  },
+  {
+   "id": "spatial_03",
+   "suite": "spatial",
+   "language": "把冻存管从25 位冻存盒取出来，放到实验台面空着的地方。",
+   "verdict": "well-formed",
+   "detail": {
+    "ok": true,
+    "result": "measured",
+    "pos": [
+     -0.8939,
+     0.3082,
+     0.8717
+    ],
+    "dxy": [
+     0.0,
+     0.0
+    ],
+    "dz": -0.002,
+    "xy_tol": 0.03,
+    "z_tol": 0.005
+   }
+  }
+ ]
+}

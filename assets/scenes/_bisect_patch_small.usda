@@ -1,0 +1,2117 @@
+#usda 1.0
+
+over "World"
+{
+    over "TaskArea"
+    {
+        over "Objects"
+        {
+            over "CentrifugeTubes"
+            {
+                over "RackPool"
+                {
+                    over "Tube_R00_C00"
+                    {
+                        custom float3 physics:centerOfMass = (0, 0, 0.0223)
+                        custom bool physics:rigidBodyEnabled = 1
+
+                        over "Collision"
+                        {
+                            over "Body"
+                            {
+                                over "BottomRim"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+
+                                over "MainCylinder"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+                            }
+
+                            over "Cap"
+                            {
+                                over "OuterRim"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+
+                                over "MainCylinder"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+                            }
+                        }
+                    }
+
+                    over "Tube_R00_C01"
+                    {
+                        custom float3 physics:centerOfMass = (0, 0, 0.0223)
+                        custom bool physics:rigidBodyEnabled = 1
+
+                        over "Collision"
+                        {
+                            over "Body"
+                            {
+                                over "BottomRim"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+
+                                over "MainCylinder"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+                            }
+
+                            over "Cap"
+                            {
+                                over "OuterRim"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+
+                                over "MainCylinder"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+                            }
+                        }
+                    }
+
+                    over "Tube_R00_C02"
+                    {
+                        custom float3 physics:centerOfMass = (0, 0, 0.0223)
+                        custom bool physics:rigidBodyEnabled = 1
+
+                        over "Collision"
+                        {
+                            over "Body"
+                            {
+                                over "BottomRim"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+
+                                over "MainCylinder"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+                            }
+
+                            over "Cap"
+                            {
+                                over "OuterRim"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+
+                                over "MainCylinder"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+                            }
+                        }
+                    }
+
+                    over "Tube_R00_C03"
+                    {
+                        custom float3 physics:centerOfMass = (0, 0, 0.0223)
+                        custom bool physics:rigidBodyEnabled = 1
+
+                        over "Collision"
+                        {
+                            over "Body"
+                            {
+                                over "BottomRim"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+
+                                over "MainCylinder"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+                            }
+
+                            over "Cap"
+                            {
+                                over "OuterRim"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+
+                                over "MainCylinder"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+                            }
+                        }
+                    }
+
+                    over "Tube_R00_C04"
+                    {
+                        custom float3 physics:centerOfMass = (0, 0, 0.0223)
+                        custom bool physics:rigidBodyEnabled = 1
+
+                        over "Collision"
+                        {
+                            over "Body"
+                            {
+                                over "BottomRim"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+
+                                over "MainCylinder"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+                            }
+
+                            over "Cap"
+                            {
+                                over "OuterRim"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+
+                                over "MainCylinder"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+                            }
+                        }
+                    }
+
+                    over "Tube_R00_C05"
+                    {
+                        custom float3 physics:centerOfMass = (0, 0, 0.0223)
+                        custom bool physics:rigidBodyEnabled = 1
+
+                        over "Collision"
+                        {
+                            over "Body"
+                            {
+                                over "BottomRim"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+
+                                over "MainCylinder"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+                            }
+
+                            over "Cap"
+                            {
+                                over "OuterRim"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+
+                                over "MainCylinder"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+                            }
+                        }
+                    }
+
+                    over "Tube_R00_C06"
+                    {
+                        custom float3 physics:centerOfMass = (0, 0, 0.0223)
+                        custom bool physics:rigidBodyEnabled = 1
+
+                        over "Collision"
+                        {
+                            over "Body"
+                            {
+                                over "BottomRim"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+
+                                over "MainCylinder"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+                            }
+
+                            over "Cap"
+                            {
+                                over "OuterRim"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+
+                                over "MainCylinder"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+                            }
+                        }
+                    }
+
+                    over "Tube_R00_C07"
+                    {
+                        custom float3 physics:centerOfMass = (0, 0, 0.0223)
+                        custom bool physics:rigidBodyEnabled = 1
+
+                        over "Collision"
+                        {
+                            over "Body"
+                            {
+                                over "BottomRim"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+
+                                over "MainCylinder"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+                            }
+
+                            over "Cap"
+                            {
+                                over "OuterRim"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+
+                                over "MainCylinder"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+                            }
+                        }
+                    }
+
+                    over "Tube_R00_C08"
+                    {
+                        custom float3 physics:centerOfMass = (0, 0, 0.0223)
+                        custom bool physics:rigidBodyEnabled = 1
+
+                        over "Collision"
+                        {
+                            over "Body"
+                            {
+                                over "BottomRim"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+
+                                over "MainCylinder"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+                            }
+
+                            over "Cap"
+                            {
+                                over "OuterRim"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+
+                                over "MainCylinder"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+                            }
+                        }
+                    }
+
+                    over "Tube_R00_C09"
+                    {
+                        custom float3 physics:centerOfMass = (0, 0, 0.0223)
+                        custom bool physics:rigidBodyEnabled = 1
+
+                        over "Collision"
+                        {
+                            over "Body"
+                            {
+                                over "BottomRim"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+
+                                over "MainCylinder"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+                            }
+
+                            over "Cap"
+                            {
+                                over "OuterRim"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+
+                                over "MainCylinder"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+                            }
+                        }
+                    }
+
+                    over "Tube_R00_C10"
+                    {
+                        custom float3 physics:centerOfMass = (0, 0, 0.0223)
+                        custom bool physics:rigidBodyEnabled = 1
+
+                        over "Collision"
+                        {
+                            over "Body"
+                            {
+                                over "BottomRim"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+
+                                over "MainCylinder"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+                            }
+
+                            over "Cap"
+                            {
+                                over "OuterRim"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+
+                                over "MainCylinder"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+                            }
+                        }
+                    }
+
+                    over "Tube_R00_C11"
+                    {
+                        custom float3 physics:centerOfMass = (0, 0, 0.0223)
+                        custom bool physics:rigidBodyEnabled = 1
+
+                        over "Collision"
+                        {
+                            over "Body"
+                            {
+                                over "BottomRim"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+
+                                over "MainCylinder"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+                            }
+
+                            over "Cap"
+                            {
+                                over "OuterRim"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+
+                                over "MainCylinder"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+                            }
+                        }
+                    }
+
+                    over "Tube_R01_C00"
+                    {
+                        custom float3 physics:centerOfMass = (0, 0, 0.0223)
+                        custom bool physics:rigidBodyEnabled = 1
+
+                        over "Collision"
+                        {
+                            over "Body"
+                            {
+                                over "BottomRim"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+
+                                over "MainCylinder"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+                            }
+
+                            over "Cap"
+                            {
+                                over "OuterRim"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+
+                                over "MainCylinder"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+                            }
+                        }
+                    }
+
+                    over "Tube_R01_C01"
+                    {
+                        custom float3 physics:centerOfMass = (0, 0, 0.0223)
+                        custom bool physics:rigidBodyEnabled = 1
+
+                        over "Collision"
+                        {
+                            over "Body"
+                            {
+                                over "BottomRim"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+
+                                over "MainCylinder"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+                            }
+
+                            over "Cap"
+                            {
+                                over "OuterRim"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+
+                                over "MainCylinder"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+                            }
+                        }
+                    }
+
+                    over "Tube_R01_C02"
+                    {
+                        custom float3 physics:centerOfMass = (0, 0, 0.0223)
+                        custom bool physics:rigidBodyEnabled = 1
+
+                        over "Collision"
+                        {
+                            over "Body"
+                            {
+                                over "BottomRim"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+
+                                over "MainCylinder"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+                            }
+
+                            over "Cap"
+                            {
+                                over "OuterRim"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+
+                                over "MainCylinder"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+                            }
+                        }
+                    }
+
+                    over "Tube_R01_C03"
+                    {
+                        custom float3 physics:centerOfMass = (0, 0, 0.0223)
+                        custom bool physics:rigidBodyEnabled = 1
+
+                        over "Collision"
+                        {
+                            over "Body"
+                            {
+                                over "BottomRim"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+
+                                over "MainCylinder"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+                            }
+
+                            over "Cap"
+                            {
+                                over "OuterRim"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+
+                                over "MainCylinder"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+                            }
+                        }
+                    }
+
+                    over "Tube_R01_C04"
+                    {
+                        custom float3 physics:centerOfMass = (0, 0, 0.0223)
+                        custom bool physics:rigidBodyEnabled = 1
+
+                        over "Collision"
+                        {
+                            over "Body"
+                            {
+                                over "BottomRim"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+
+                                over "MainCylinder"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+                            }
+
+                            over "Cap"
+                            {
+                                over "OuterRim"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+
+                                over "MainCylinder"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+                            }
+                        }
+                    }
+
+                    over "Tube_R01_C05"
+                    {
+                        custom float3 physics:centerOfMass = (0, 0, 0.0223)
+                        custom bool physics:rigidBodyEnabled = 1
+
+                        over "Collision"
+                        {
+                            over "Body"
+                            {
+                                over "BottomRim"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+
+                                over "MainCylinder"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+                            }
+
+                            over "Cap"
+                            {
+                                over "OuterRim"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+
+                                over "MainCylinder"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+                            }
+                        }
+                    }
+
+                    over "Tube_R01_C06"
+                    {
+                        custom float3 physics:centerOfMass = (0, 0, 0.0223)
+                        custom bool physics:rigidBodyEnabled = 1
+
+                        over "Collision"
+                        {
+                            over "Body"
+                            {
+                                over "BottomRim"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+
+                                over "MainCylinder"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+                            }
+
+                            over "Cap"
+                            {
+                                over "OuterRim"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+
+                                over "MainCylinder"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+                            }
+                        }
+                    }
+
+                    over "Tube_R01_C07"
+                    {
+                        custom float3 physics:centerOfMass = (0, 0, 0.0223)
+                        custom bool physics:rigidBodyEnabled = 1
+
+                        over "Collision"
+                        {
+                            over "Body"
+                            {
+                                over "BottomRim"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+
+                                over "MainCylinder"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+                            }
+
+                            over "Cap"
+                            {
+                                over "OuterRim"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+
+                                over "MainCylinder"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+                            }
+                        }
+                    }
+
+                    over "Tube_R01_C08"
+                    {
+                        custom float3 physics:centerOfMass = (0, 0, 0.0223)
+                        custom bool physics:rigidBodyEnabled = 1
+
+                        over "Collision"
+                        {
+                            over "Body"
+                            {
+                                over "BottomRim"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+
+                                over "MainCylinder"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+                            }
+
+                            over "Cap"
+                            {
+                                over "OuterRim"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+
+                                over "MainCylinder"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+                            }
+                        }
+                    }
+
+                    over "Tube_R01_C09"
+                    {
+                        custom float3 physics:centerOfMass = (0, 0, 0.0223)
+                        custom bool physics:rigidBodyEnabled = 1
+
+                        over "Collision"
+                        {
+                            over "Body"
+                            {
+                                over "BottomRim"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+
+                                over "MainCylinder"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+                            }
+
+                            over "Cap"
+                            {
+                                over "OuterRim"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+
+                                over "MainCylinder"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+                            }
+                        }
+                    }
+
+                    over "Tube_R01_C10"
+                    {
+                        custom float3 physics:centerOfMass = (0, 0, 0.0223)
+                        custom bool physics:rigidBodyEnabled = 1
+
+                        over "Collision"
+                        {
+                            over "Body"
+                            {
+                                over "BottomRim"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+
+                                over "MainCylinder"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+                            }
+
+                            over "Cap"
+                            {
+                                over "OuterRim"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+
+                                over "MainCylinder"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+                            }
+                        }
+                    }
+
+                    over "Tube_R01_C11"
+                    {
+                        custom float3 physics:centerOfMass = (0, 0, 0.0223)
+                        custom bool physics:rigidBodyEnabled = 1
+
+                        over "Collision"
+                        {
+                            over "Body"
+                            {
+                                over "BottomRim"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+
+                                over "MainCylinder"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+                            }
+
+                            over "Cap"
+                            {
+                                over "OuterRim"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+
+                                over "MainCylinder"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+                            }
+                        }
+                    }
+
+                    over "Tube_R02_C00"
+                    {
+                        custom float3 physics:centerOfMass = (0, 0, 0.0223)
+                        custom bool physics:rigidBodyEnabled = 1
+
+                        over "Collision"
+                        {
+                            over "Body"
+                            {
+                                over "BottomRim"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+
+                                over "MainCylinder"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+                            }
+
+                            over "Cap"
+                            {
+                                over "OuterRim"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+
+                                over "MainCylinder"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+                            }
+                        }
+                    }
+
+                    over "Tube_R02_C01"
+                    {
+                        custom float3 physics:centerOfMass = (0, 0, 0.0223)
+                        custom bool physics:rigidBodyEnabled = 1
+
+                        over "Collision"
+                        {
+                            over "Body"
+                            {
+                                over "BottomRim"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+
+                                over "MainCylinder"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+                            }
+
+                            over "Cap"
+                            {
+                                over "OuterRim"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+
+                                over "MainCylinder"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+                            }
+                        }
+                    }
+
+                    over "Tube_R02_C02"
+                    {
+                        custom float3 physics:centerOfMass = (0, 0, 0.0223)
+                        custom bool physics:rigidBodyEnabled = 1
+
+                        over "Collision"
+                        {
+                            over "Body"
+                            {
+                                over "BottomRim"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+
+                                over "MainCylinder"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+                            }
+
+                            over "Cap"
+                            {
+                                over "OuterRim"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+
+                                over "MainCylinder"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+                            }
+                        }
+                    }
+
+                    over "Tube_R02_C03"
+                    {
+                        custom float3 physics:centerOfMass = (0, 0, 0.0223)
+                        custom bool physics:rigidBodyEnabled = 1
+
+                        over "Collision"
+                        {
+                            over "Body"
+                            {
+                                over "BottomRim"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+
+                                over "MainCylinder"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+                            }
+
+                            over "Cap"
+                            {
+                                over "OuterRim"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+
+                                over "MainCylinder"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+                            }
+                        }
+                    }
+
+                    over "Tube_R02_C04"
+                    {
+                        custom float3 physics:centerOfMass = (0, 0, 0.0223)
+                        custom bool physics:rigidBodyEnabled = 1
+
+                        over "Collision"
+                        {
+                            over "Body"
+                            {
+                                over "BottomRim"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+
+                                over "MainCylinder"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+                            }
+
+                            over "Cap"
+                            {
+                                over "OuterRim"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+
+                                over "MainCylinder"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+                            }
+                        }
+                    }
+
+                    over "Tube_R02_C05"
+                    {
+                        custom float3 physics:centerOfMass = (0, 0, 0.0223)
+                        custom bool physics:rigidBodyEnabled = 1
+
+                        over "Collision"
+                        {
+                            over "Body"
+                            {
+                                over "BottomRim"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+
+                                over "MainCylinder"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+                            }
+
+                            over "Cap"
+                            {
+                                over "OuterRim"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+
+                                over "MainCylinder"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+                            }
+                        }
+                    }
+
+                    over "Tube_R02_C06"
+                    {
+                        custom float3 physics:centerOfMass = (0, 0, 0.0223)
+                        custom bool physics:rigidBodyEnabled = 1
+
+                        over "Collision"
+                        {
+                            over "Body"
+                            {
+                                over "BottomRim"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+
+                                over "MainCylinder"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+                            }
+
+                            over "Cap"
+                            {
+                                over "OuterRim"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+
+                                over "MainCylinder"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+                            }
+                        }
+                    }
+
+                    over "Tube_R02_C07"
+                    {
+                        custom float3 physics:centerOfMass = (0, 0, 0.0223)
+                        custom bool physics:rigidBodyEnabled = 1
+
+                        over "Collision"
+                        {
+                            over "Body"
+                            {
+                                over "BottomRim"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+
+                                over "MainCylinder"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+                            }
+
+                            over "Cap"
+                            {
+                                over "OuterRim"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+
+                                over "MainCylinder"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+                            }
+                        }
+                    }
+
+                    over "Tube_R02_C08"
+                    {
+                        custom float3 physics:centerOfMass = (0, 0, 0.0223)
+                        custom bool physics:rigidBodyEnabled = 1
+
+                        over "Collision"
+                        {
+                            over "Body"
+                            {
+                                over "BottomRim"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+
+                                over "MainCylinder"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+                            }
+
+                            over "Cap"
+                            {
+                                over "OuterRim"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+
+                                over "MainCylinder"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+                            }
+                        }
+                    }
+
+                    over "Tube_R02_C09"
+                    {
+                        custom float3 physics:centerOfMass = (0, 0, 0.0223)
+                        custom bool physics:rigidBodyEnabled = 1
+
+                        over "Collision"
+                        {
+                            over "Body"
+                            {
+                                over "BottomRim"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+
+                                over "MainCylinder"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+                            }
+
+                            over "Cap"
+                            {
+                                over "OuterRim"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+
+                                over "MainCylinder"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+                            }
+                        }
+                    }
+
+                    over "Tube_R02_C10"
+                    {
+                        custom float3 physics:centerOfMass = (0, 0, 0.0223)
+                        custom bool physics:rigidBodyEnabled = 1
+
+                        over "Collision"
+                        {
+                            over "Body"
+                            {
+                                over "BottomRim"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+
+                                over "MainCylinder"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+                            }
+
+                            over "Cap"
+                            {
+                                over "OuterRim"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+
+                                over "MainCylinder"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+                            }
+                        }
+                    }
+
+                    over "Tube_R02_C11"
+                    {
+                        custom float3 physics:centerOfMass = (0, 0, 0.0223)
+                        custom bool physics:rigidBodyEnabled = 1
+
+                        over "Collision"
+                        {
+                            over "Body"
+                            {
+                                over "BottomRim"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+
+                                over "MainCylinder"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+                            }
+
+                            over "Cap"
+                            {
+                                over "OuterRim"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+
+                                over "MainCylinder"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+                            }
+                        }
+                    }
+
+                    over "Tube_R03_C00"
+                    {
+                        custom float3 physics:centerOfMass = (0, 0, 0.0223)
+                        custom bool physics:rigidBodyEnabled = 1
+
+                        over "Collision"
+                        {
+                            over "Body"
+                            {
+                                over "BottomRim"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+
+                                over "MainCylinder"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+                            }
+
+                            over "Cap"
+                            {
+                                over "OuterRim"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+
+                                over "MainCylinder"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+                            }
+                        }
+                    }
+
+                    over "Tube_R03_C01"
+                    {
+                        custom float3 physics:centerOfMass = (0, 0, 0.0223)
+                        custom bool physics:rigidBodyEnabled = 1
+
+                        over "Collision"
+                        {
+                            over "Body"
+                            {
+                                over "BottomRim"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+
+                                over "MainCylinder"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+                            }
+
+                            over "Cap"
+                            {
+                                over "OuterRim"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+
+                                over "MainCylinder"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+                            }
+                        }
+                    }
+
+                    over "Tube_R03_C02"
+                    {
+                        custom float3 physics:centerOfMass = (0, 0, 0.0223)
+                        custom bool physics:rigidBodyEnabled = 1
+
+                        over "Collision"
+                        {
+                            over "Body"
+                            {
+                                over "BottomRim"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+
+                                over "MainCylinder"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+                            }
+
+                            over "Cap"
+                            {
+                                over "OuterRim"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+
+                                over "MainCylinder"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+                            }
+                        }
+                    }
+
+                    over "Tube_R03_C03"
+                    {
+                        custom float3 physics:centerOfMass = (0, 0, 0.0223)
+                        custom bool physics:rigidBodyEnabled = 1
+
+                        over "Collision"
+                        {
+                            over "Body"
+                            {
+                                over "BottomRim"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+
+                                over "MainCylinder"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+                            }
+
+                            over "Cap"
+                            {
+                                over "OuterRim"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+
+                                over "MainCylinder"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+                            }
+                        }
+                    }
+
+                    over "Tube_R03_C04"
+                    {
+                        custom float3 physics:centerOfMass = (0, 0, 0.0223)
+                        custom bool physics:rigidBodyEnabled = 1
+
+                        over "Collision"
+                        {
+                            over "Body"
+                            {
+                                over "BottomRim"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+
+                                over "MainCylinder"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+                            }
+
+                            over "Cap"
+                            {
+                                over "OuterRim"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+
+                                over "MainCylinder"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+                            }
+                        }
+                    }
+
+                    over "Tube_R03_C05"
+                    {
+                        custom float3 physics:centerOfMass = (0, 0, 0.0223)
+                        custom bool physics:rigidBodyEnabled = 1
+
+                        over "Collision"
+                        {
+                            over "Body"
+                            {
+                                over "BottomRim"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+
+                                over "MainCylinder"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+                            }
+
+                            over "Cap"
+                            {
+                                over "OuterRim"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+
+                                over "MainCylinder"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+                            }
+                        }
+                    }
+
+                    over "Tube_R03_C06"
+                    {
+                        custom float3 physics:centerOfMass = (0, 0, 0.0223)
+                        custom bool physics:rigidBodyEnabled = 1
+
+                        over "Collision"
+                        {
+                            over "Body"
+                            {
+                                over "BottomRim"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+
+                                over "MainCylinder"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+                            }
+
+                            over "Cap"
+                            {
+                                over "OuterRim"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+
+                                over "MainCylinder"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+                            }
+                        }
+                    }
+
+                    over "Tube_R03_C07"
+                    {
+                        custom float3 physics:centerOfMass = (0, 0, 0.0223)
+                        custom bool physics:rigidBodyEnabled = 1
+
+                        over "Collision"
+                        {
+                            over "Body"
+                            {
+                                over "BottomRim"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+
+                                over "MainCylinder"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+                            }
+
+                            over "Cap"
+                            {
+                                over "OuterRim"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+
+                                over "MainCylinder"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+                            }
+                        }
+                    }
+
+                    over "Tube_R03_C08"
+                    {
+                        custom float3 physics:centerOfMass = (0, 0, 0.0223)
+                        custom bool physics:rigidBodyEnabled = 1
+
+                        over "Collision"
+                        {
+                            over "Body"
+                            {
+                                over "BottomRim"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+
+                                over "MainCylinder"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+                            }
+
+                            over "Cap"
+                            {
+                                over "OuterRim"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+
+                                over "MainCylinder"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+                            }
+                        }
+                    }
+
+                    over "Tube_R03_C09"
+                    {
+                        custom float3 physics:centerOfMass = (0, 0, 0.0223)
+                        custom bool physics:rigidBodyEnabled = 1
+
+                        over "Collision"
+                        {
+                            over "Body"
+                            {
+                                over "BottomRim"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+
+                                over "MainCylinder"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+                            }
+
+                            over "Cap"
+                            {
+                                over "OuterRim"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+
+                                over "MainCylinder"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+                            }
+                        }
+                    }
+
+                    over "Tube_R03_C10"
+                    {
+                        custom float3 physics:centerOfMass = (0, 0, 0.0223)
+                        custom bool physics:rigidBodyEnabled = 1
+
+                        over "Collision"
+                        {
+                            over "Body"
+                            {
+                                over "BottomRim"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+
+                                over "MainCylinder"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+                            }
+
+                            over "Cap"
+                            {
+                                over "OuterRim"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+
+                                over "MainCylinder"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+                            }
+                        }
+                    }
+
+                    over "Tube_R03_C11"
+                    {
+                        custom float3 physics:centerOfMass = (0, 0, 0.0223)
+                        custom bool physics:rigidBodyEnabled = 1
+
+                        over "Collision"
+                        {
+                            over "Body"
+                            {
+                                over "BottomRim"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+
+                                over "MainCylinder"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+                            }
+
+                            over "Cap"
+                            {
+                                over "OuterRim"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+
+                                over "MainCylinder"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+                            }
+                        }
+                    }
+
+                    over "Tube_R04_C00"
+                    {
+                        custom float3 physics:centerOfMass = (0, 0, 0.0223)
+                        custom bool physics:rigidBodyEnabled = 1
+
+                        over "Collision"
+                        {
+                            over "Body"
+                            {
+                                over "BottomRim"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+
+                                over "MainCylinder"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+                            }
+
+                            over "Cap"
+                            {
+                                over "OuterRim"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+
+                                over "MainCylinder"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+                            }
+                        }
+                    }
+
+                    over "Tube_R04_C01"
+                    {
+                        custom float3 physics:centerOfMass = (0, 0, 0.0223)
+                        custom bool physics:rigidBodyEnabled = 1
+
+                        over "Collision"
+                        {
+                            over "Body"
+                            {
+                                over "BottomRim"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+
+                                over "MainCylinder"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+                            }
+
+                            over "Cap"
+                            {
+                                over "OuterRim"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+
+                                over "MainCylinder"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+                            }
+                        }
+                    }
+
+                    over "Tube_R04_C02"
+                    {
+                        custom float3 physics:centerOfMass = (0, 0, 0.0223)
+                        custom bool physics:rigidBodyEnabled = 1
+
+                        over "Collision"
+                        {
+                            over "Body"
+                            {
+                                over "BottomRim"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+
+                                over "MainCylinder"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+                            }
+
+                            over "Cap"
+                            {
+                                over "OuterRim"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+
+                                over "MainCylinder"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+                            }
+                        }
+                    }
+
+                    over "Tube_R04_C03"
+                    {
+                        custom float3 physics:centerOfMass = (0, 0, 0.0223)
+                        custom bool physics:rigidBodyEnabled = 1
+
+                        over "Collision"
+                        {
+                            over "Body"
+                            {
+                                over "BottomRim"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+
+                                over "MainCylinder"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+                            }
+
+                            over "Cap"
+                            {
+                                over "OuterRim"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+
+                                over "MainCylinder"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+                            }
+                        }
+                    }
+
+                    over "Tube_R04_C04"
+                    {
+                        custom float3 physics:centerOfMass = (0, 0, 0.0223)
+                        custom bool physics:rigidBodyEnabled = 1
+
+                        over "Collision"
+                        {
+                            over "Body"
+                            {
+                                over "BottomRim"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+
+                                over "MainCylinder"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+                            }
+
+                            over "Cap"
+                            {
+                                over "OuterRim"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+
+                                over "MainCylinder"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+                            }
+                        }
+                    }
+
+                    over "Tube_R04_C05"
+                    {
+                        custom float3 physics:centerOfMass = (0, 0, 0.0223)
+                        custom bool physics:rigidBodyEnabled = 1
+
+                        over "Collision"
+                        {
+                            over "Body"
+                            {
+                                over "BottomRim"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+
+                                over "MainCylinder"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+                            }
+
+                            over "Cap"
+                            {
+                                over "OuterRim"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+
+                                over "MainCylinder"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+                            }
+                        }
+                    }
+
+                    over "Tube_R04_C06"
+                    {
+                        custom float3 physics:centerOfMass = (0, 0, 0.0223)
+                        custom bool physics:rigidBodyEnabled = 1
+
+                        over "Collision"
+                        {
+                            over "Body"
+                            {
+                                over "BottomRim"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+
+                                over "MainCylinder"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+                            }
+
+                            over "Cap"
+                            {
+                                over "OuterRim"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+
+                                over "MainCylinder"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+                            }
+                        }
+                    }
+
+                    over "Tube_R04_C07"
+                    {
+                        custom float3 physics:centerOfMass = (0, 0, 0.0223)
+                        custom bool physics:rigidBodyEnabled = 1
+
+                        over "Collision"
+                        {
+                            over "Body"
+                            {
+                                over "BottomRim"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+
+                                over "MainCylinder"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+                            }
+
+                            over "Cap"
+                            {
+                                over "OuterRim"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+
+                                over "MainCylinder"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+                            }
+                        }
+                    }
+
+                    over "Tube_R04_C08"
+                    {
+                        custom float3 physics:centerOfMass = (0, 0, 0.0223)
+                        custom bool physics:rigidBodyEnabled = 1
+
+                        over "Collision"
+                        {
+                            over "Body"
+                            {
+                                over "BottomRim"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+
+                                over "MainCylinder"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+                            }
+
+                            over "Cap"
+                            {
+                                over "OuterRim"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+
+                                over "MainCylinder"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+                            }
+                        }
+                    }
+
+                    over "Tube_R04_C09"
+                    {
+                        custom float3 physics:centerOfMass = (0, 0, 0.0223)
+                        custom bool physics:rigidBodyEnabled = 1
+
+                        over "Collision"
+                        {
+                            over "Body"
+                            {
+                                over "BottomRim"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+
+                                over "MainCylinder"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+                            }
+
+                            over "Cap"
+                            {
+                                over "OuterRim"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+
+                                over "MainCylinder"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+                            }
+                        }
+                    }
+
+                    over "Tube_R04_C10"
+                    {
+                        custom float3 physics:centerOfMass = (0, 0, 0.0223)
+                        custom bool physics:rigidBodyEnabled = 1
+
+                        over "Collision"
+                        {
+                            over "Body"
+                            {
+                                over "BottomRim"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+
+                                over "MainCylinder"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+                            }
+
+                            over "Cap"
+                            {
+                                over "OuterRim"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+
+                                over "MainCylinder"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+                            }
+                        }
+                    }
+
+                    over "Tube_R04_C11"
+                    {
+                        custom float3 physics:centerOfMass = (0, 0, 0.0223)
+                        custom bool physics:rigidBodyEnabled = 1
+
+                        over "Collision"
+                        {
+                            over "Body"
+                            {
+                                over "BottomRim"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+
+                                over "MainCylinder"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+                            }
+
+                            over "Cap"
+                            {
+                                over "OuterRim"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+
+                                over "MainCylinder"
+                                {
+                                    custom bool physics:collisionEnabled = 1
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+

@@ -1,0 +1,302 @@
+#usda 1.0
+(
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+def Xform "Co2Incubator"
+{
+    def Xform "shell_bottom" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+    )
+    {
+        bool physics:kinematicEnabled = 1
+        float physics:mass = 8
+        double3 xformOp:translate = (0, 0, 0.02)
+        uniform token[] xformOpOrder = ["xformOp:translate"]
+
+        def Cube "shell_bottom_geom" (
+            prepend apiSchemas = ["PhysicsCollisionAPI"]
+        )
+        {
+            color3f[] primvars:displayColor = [(0.42, 0.45, 0.48)] (
+                interpolation = "constant"
+            )
+            double size = 1
+            float3 xformOp:scale = (0.5, 0.55, 0.04)
+            double3 xformOp:translate = (0, 0, 0)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        }
+    }
+
+    def Cube "shell_back" (
+        prepend apiSchemas = ["PhysicsCollisionAPI"]
+    )
+    {
+        color3f[] primvars:displayColor = [(0.42, 0.45, 0.48)] (
+            interpolation = "constant"
+        )
+        double size = 1
+        float3 xformOp:scale = (0.5, 0.03, 0.62)
+        double3 xformOp:translate = (0, 0.26, 0.31)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+
+    def Cube "shell_left" (
+        prepend apiSchemas = ["PhysicsCollisionAPI"]
+    )
+    {
+        color3f[] primvars:displayColor = [(0.42, 0.45, 0.48)] (
+            interpolation = "constant"
+        )
+        double size = 1
+        float3 xformOp:scale = (0.03, 0.55, 0.62)
+        double3 xformOp:translate = (-0.235, 0, 0.31)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+
+    def Cube "shell_right" (
+        prepend apiSchemas = ["PhysicsCollisionAPI"]
+    )
+    {
+        color3f[] primvars:displayColor = [(0.42, 0.45, 0.48)] (
+            interpolation = "constant"
+        )
+        double size = 1
+        float3 xformOp:scale = (0.03, 0.55, 0.62)
+        double3 xformOp:translate = (0.235, 0, 0.31)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+
+    def Cube "shell_top" (
+        prepend apiSchemas = ["PhysicsCollisionAPI"]
+    )
+    {
+        color3f[] primvars:displayColor = [(0.42, 0.45, 0.48)] (
+            interpolation = "constant"
+        )
+        double size = 1
+        float3 xformOp:scale = (0.5, 0.55, 0.04)
+        double3 xformOp:translate = (0, 0, 0.6)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+
+    def Cube "shelf_lower" (
+        prepend apiSchemas = ["PhysicsCollisionAPI"]
+    )
+    {
+        color3f[] primvars:displayColor = [(0.42, 0.45, 0.48)] (
+            interpolation = "constant"
+        )
+        double size = 1
+        float3 xformOp:scale = (0.44, 0.46, 0.012)
+        double3 xformOp:translate = (0, 0.02, 0.2)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+
+    def Cube "shelf_upper" (
+        prepend apiSchemas = ["PhysicsCollisionAPI"]
+    )
+    {
+        color3f[] primvars:displayColor = [(0.42, 0.45, 0.48)] (
+            interpolation = "constant"
+        )
+        double size = 1
+        float3 xformOp:scale = (0.44, 0.46, 0.012)
+        double3 xformOp:translate = (0, 0.02, 0.4)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+
+    def Xform "door" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+    )
+    {
+        float physics:mass = 0.55
+        double3 xformOp:translate = (-0.255, -0.278, 0.05)
+        uniform token[] xformOpOrder = ["xformOp:translate"]
+
+        def Cube "panel" (
+            prepend apiSchemas = ["PhysicsCollisionAPI"]
+        )
+        {
+            color3f[] primvars:displayColor = [(0.62, 0.72, 0.86)] (
+                interpolation = "constant"
+            )
+            double size = 1
+            float3 xformOp:scale = (0.44, 0.02, 0.5)
+            double3 xformOp:translate = (0.2225, -0.01, 0.27)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        }
+
+        def Cube "handle" (
+            prepend apiSchemas = ["PhysicsCollisionAPI"]
+        )
+        {
+            color3f[] primvars:displayColor = [(0.3, 0.32, 0.35)] (
+                interpolation = "constant"
+            )
+            double size = 1
+            float3 xformOp:scale = (0.03, 0.04, 0.2)
+            double3 xformOp:translate = (0.19, -0.05, 0.3)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        }
+    }
+
+    def Xform "gas_knob" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+    )
+    {
+        float physics:mass = 0.03
+        double3 xformOp:translate = (0.2775, 0, 0.12)
+        uniform token[] xformOpOrder = ["xformOp:translate"]
+
+        def Cylinder "dial" (
+            prepend apiSchemas = ["PhysicsCollisionAPI"]
+        )
+        {
+            uniform token axis = "Z"
+            double height = 0.03
+            color3f[] primvars:displayColor = [(0.18, 0.19, 0.21)] (
+                interpolation = "constant"
+            )
+            double radius = 0.018
+            double3 xformOp:translate = (0.015, 0, 0)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+    }
+
+    def Scope "Joints"
+    {
+        def PhysicsRevoluteJoint "door" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular"]
+            customData = {
+                dictionary "ccl:joint" = {
+                    string axis = "Z"
+                    string body0 = "/Co2Incubator/shell_bottom"
+                    double hi = 0
+                    string kind = "revolute"
+                    double lo = -100
+                    string part = "/Co2Incubator/door"
+                }
+            }
+        )
+        {
+            float drive:angular:physics:damping = 2
+            float drive:angular:physics:maxForce = 4
+            float drive:angular:physics:stiffness = 8
+            float drive:angular:physics:targetPosition = 0
+            uniform token physics:axis = "Z"
+            rel physics:body0 = </Co2Incubator/shell_bottom>
+            rel physics:body1 = </Co2Incubator/door>
+            point3f physics:localPos0 = (-0.255, -0.278, 0.03)
+            float physics:lowerLimit = -100
+            float physics:upperLimit = 0
+            double3 xformOp:translate = (-0.255, -0.278, 0.05)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+
+        def PhysicsRevoluteJoint "gas_knob" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular"]
+            customData = {
+                dictionary "ccl:joint" = {
+                    string axis = "X"
+                    string body0 = "/Co2Incubator/shell_bottom"
+                    double hi = 90
+                    string kind = "revolute"
+                    double lo = 0
+                    string part = "/Co2Incubator/gas_knob"
+                }
+            }
+        )
+        {
+            float drive:angular:physics:damping = 1
+            float drive:angular:physics:maxForce = 1.5
+            float drive:angular:physics:stiffness = 4
+            float drive:angular:physics:targetPosition = 0
+            uniform token physics:axis = "X"
+            rel physics:body0 = </Co2Incubator/shell_bottom>
+            rel physics:body1 = </Co2Incubator/gas_knob>
+            point3f physics:localPos0 = (0.2775, 0, 0.1)
+            float physics:lowerLimit = 0
+            float physics:upperLimit = 90
+            double3 xformOp:translate = (0.2775, 0, 0.12)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+    }
+
+    def "SlotAnchors"
+    {
+        def Xform "ShelfLowerSlots_00"
+        {
+            double3 xformOp:translate = (-0.15, -0.16, 0.206)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+
+        def Xform "ShelfLowerSlots_01"
+        {
+            double3 xformOp:translate = (0, -0.16, 0.206)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+
+        def Xform "ShelfLowerSlots_02"
+        {
+            double3 xformOp:translate = (0.15, -0.16, 0.206)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+
+        def Xform "ShelfLowerSlots_10"
+        {
+            double3 xformOp:translate = (-0.15, 0, 0.206)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+
+        def Xform "ShelfLowerSlots_11"
+        {
+            double3 xformOp:translate = (0, 0, 0.206)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+
+        def Xform "ShelfLowerSlots_12"
+        {
+            double3 xformOp:translate = (0.15, 0, 0.206)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+
+        def Xform "ShelfUpperSlots_00"
+        {
+            double3 xformOp:translate = (-0.15, -0.16, 0.406)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+
+        def Xform "ShelfUpperSlots_01"
+        {
+            double3 xformOp:translate = (0, -0.16, 0.406)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+
+        def Xform "ShelfUpperSlots_02"
+        {
+            double3 xformOp:translate = (0.15, -0.16, 0.406)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+
+        def Xform "ShelfUpperSlots_10"
+        {
+            double3 xformOp:translate = (-0.15, 0, 0.406)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+
+        def Xform "ShelfUpperSlots_11"
+        {
+            double3 xformOp:translate = (0, 0, 0.406)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+
+        def Xform "ShelfUpperSlots_12"
+        {
+            double3 xformOp:translate = (0.15, 0, 0.406)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+    }
+}
+

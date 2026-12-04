@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>耗材单件展示视频库</title>
+<style>
+ body { font: 15px/1.6 "Microsoft YaHei","PingFang SC",sans-serif;
+        background:#f7f9fa; color:#1c2526; margin:0; }
+ .wrap { max-width:1200px; margin:0 auto; padding:28px 20px 60px; }
+ h1 { font-size:26px; margin:8px 0 4px; }
+ .sub { color:#60707a; font-size:14px; margin-bottom:18px; }
+ .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(340px,1fr));
+         gap:16px; }
+ .card { background:#fff; border:1px solid #dde5e8; border-radius:10px;
+         padding:8px; }
+ video { width:100%; border-radius:6px; background:#000; display:block; }
+ .cap { color:#37474f; font-size:13px; padding:6px 4px 2px; }
+ .ins { color:#60707a; font-size:12.5px; padding:0 4px 4px; }
+ .top { background:#fff; border:1px solid #dde5e8; border-radius:12px;
+        padding:14px; margin:12px 0 18px; }
+ .note { background:#eef4fb; border-left:4px solid #1565c0; padding:10px 14px;
+         border-radius:0 8px 8px 0; color:#2c3e50; font-size:13.5px; margin-bottom:20px; }
+</style></head><body><div class="wrap">
+<h1>耗材单件展示视频库</h1>
+<div class="sub">7 件资产各 1 条取放演示 · 成功 7/7 · 2026-12-03</div>
+<div class="top">
+ <video controls preload="metadata" src="all_assets.mp4"></video>
+ <div class="cap">合集：7 件资产逐件演示，每段结尾盖数据实测徽章</div>
+</div>
+<div class="note"><b>判据口径</b>：全部片段 = 终点物体 PhysX 刚体位姿落在任务目标容差内（台面放置 dxy≤30 mm、|Δz|≤5 mm；50 mL 入槽 12/24 mm；枪头 35 mm/20 mm），
+且录制样本 well-formed（不弹飞、位姿列全程可读）。<br>
+<b>演示方式（逐件标注）</b>：4/7 件为<b>真摩擦抓取</b>——官方 Robotiq CAD 指片 + 橡胶垫（μ=1.5），
+指垫接触物体、以物理判据验证（夹持受阻 fj_block>close 指令、提升 Δz≥0.045 m、搬运滑移 ≤5 mm）；
+3 件宽件（皿 Ø89、96 孔板 80×120 mm，超钳口最大开口 73.65 mm）为<b>推挡演示</b>——垫面当推板从对侧推到目标；
+200 µL 枪头为<b>躺倒展示</b>（台面躺倒→夹领口→放空位）。
+画面为特写跟拍机位（首帧对光轴、逐帧跟目标件、按半幅反算焦距，960×720 渲染）。
+失败件如实标红，判读见 outputs/round_verdict.py 数字表。</div>
+<div class="grid"><div class="card"><video controls preload="metadata" src="asset_tube1p5.mp4"></video><div class="cap"><b>1.5 mL 微量离心管</b>（asset_tube1p5）｜<span style='color:#2e7d32;font-weight:600'>成功 √</span>｜<span style='color:#1565c0'>真摩擦抓取 √ fj=0.7742 rad · 提升 49.8 mm · 滑移 0.9 mm</span>｜落点 dxy=5.7 mm · dz=-2.0 mm</div><div class="ins">把1.5 mL 微量离心管从台面上拿起来，放到旁边的空位上。</div></div><div class="card"><video controls preload="metadata" src="asset_tube50.mp4"></video><div class="cap"><b>50 mL 离心管</b>（asset_tube50）｜<span style='color:#2e7d32;font-weight:600'>成功 √</span>｜<span style='color:#1565c0'>真摩擦抓取 √ fj=0.5925 rad · 提升 73.3 mm · 滑移 0.8 mm</span>｜落点 dxy=1.1 mm · dz=-0.2 mm</div><div class="ins">把50 mL 离心管从A 号管架取出来，放进B 号管架的B05 位。</div></div><div class="card"><video controls preload="metadata" src="asset_tip200.mp4"></video><div class="cap"><b>200 µL 枪头</b>（asset_tip200）｜<span style='color:#2e7d32;font-weight:600'>成功 √</span>｜<span style='color:#1565c0'>真摩擦抓取 √ fj=0.7900 rad · 提升 45.8 mm · 滑移 0.0 mm</span>｜落点 dxy=1.3 mm · dz=-0.3 mm</div><div class="ins">把台面上躺倒的200 µL 枪头捡起来，放到旁边的空位上。</div></div><div class="card"><video controls preload="metadata" src="asset_cryovial.mp4"></video><div class="cap"><b>冻存管</b>（asset_cryovial）｜<span style='color:#2e7d32;font-weight:600'>成功 √</span>｜<span style='color:#1565c0'>真摩擦抓取 √ fj=0.7742 rad · 提升 49.5 mm · 滑移 0.9 mm</span>｜落点 dxy=5.3 mm · dz=-2.0 mm</div><div class="ins">把冻存管从台面上拿起来，放到旁边的空位上。</div></div><div class="card"><video controls preload="metadata" src="asset_dish100.mp4"></video><div class="cap"><b>100 mm 细胞培养皿</b>（asset_dish100）｜<span style='color:#2e7d32;font-weight:600'>成功 √</span>｜<span style='color:#1565c0'>推挡 √（宽件超钳口）终点差 1.4 mm</span>｜落点 dxy=1.3 mm · dz=-2.0 mm</div><div class="ins">把100 mm 细胞培养皿沿台面推到旁边的空位上。</div></div><div class="card"><video controls preload="metadata" src="asset_wellplate96.mp4"></video><div class="cap"><b>96 孔板</b>（asset_wellplate96）｜<span style='color:#2e7d32;font-weight:600'>成功 √</span>｜<span style='color:#1565c0'>推挡 √（宽件超钳口）终点差 17.0 mm</span>｜落点 dxy=21.8 mm · dz=-2.0 mm</div><div class="ins">把96 孔板沿台面推到旁边的空位上。</div></div><div class="card"><video controls preload="metadata" src="asset_reservoir.mp4"></video><div class="cap"><b>试剂槽</b>（asset_reservoir）｜<span style='color:#2e7d32;font-weight:600'>成功 √</span>｜<span style='color:#1565c0'>推挡 √（宽件超钳口）终点差 9.4 mm</span>｜落点 dxy=21.7 mm · dz=-2.0 mm</div><div class="ins">把试剂槽从台面上拿起来，放到旁边的空位上。</div></div></div>
+</div></body></html>

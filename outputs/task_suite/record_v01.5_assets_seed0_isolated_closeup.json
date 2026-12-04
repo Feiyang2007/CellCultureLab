@@ -1,0 +1,70 @@
+{
+ "mode": "record",
+ "suite": "v01.5_assets",
+ "seed": 0,
+ "isolated": true,
+ "closeup": {
+  "asset_tube1p5": 0.17,
+  "asset_tube50": 0.18,
+  "asset_tip200": 0.16,
+  "asset_cryovial": 0.16,
+  "asset_dish100": 0.18,
+  "asset_wellplate96": 0.22,
+  "asset_reservoir": 0.17
+ },
+ "dir": "outputs/demo_assets_closeup_hd",
+ "rows": [
+  {
+   "id": "asset_tube1p5",
+   "verdict": "well-formed",
+   "frames": 1225,
+   "images": 490,
+   "secs": 81.6
+  },
+  {
+   "id": "asset_tube50",
+   "verdict": "well-formed",
+   "frames": 1433,
+   "images": 572,
+   "secs": 107.2
+  },
+  {
+   "id": "asset_tip200",
+   "verdict": "well-formed",
+   "frames": 1232,
+   "images": 492,
+   "secs": 85.4
+  },
+  {
+   "id": "asset_cryovial",
+   "verdict": "well-formed",
+   "frames": 1220,
+   "images": 488,
+   "secs": 82.2
+  },
+  {
+   "id": "asset_dish100",
+   "verdict": "well-formed",
+   "frames": 1528,
+   "images": 610,
+   "secs": 96.2
+  },
+  {
+   "id": "asset_wellplate96",
+   "verdict": "well-formed",
+   "frames": 1030,
+   "images": 412,
+   "secs": 69.7
+  },
+  {
+   "id": "asset_reservoir",
+   "verdict": "well-formed",
+   "frames": 2112,
+   "images": 844,
+   "secs": 129.8
+  }
+ ],
+ "tally": {
+  "well-formed": 7
+ }
+}

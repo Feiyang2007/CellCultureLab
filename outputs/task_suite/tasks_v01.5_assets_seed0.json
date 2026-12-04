@@ -1,0 +1,375 @@
+{
+ "version": "v01.5_assets",
+ "seed": 0,
+ "base_scene": "assets/scenes/biolab_main_v09.usda",
+ "worktop_z": 0.873,
+ "n_tasks": 7,
+ "by_suite": {
+  "assets": 7
+ },
+ "tasks": [
+  {
+   "id": "asset_tube1p5",
+   "suite": "assets",
+   "template": 0,
+   "cn": "单件展示",
+   "language": "把1.5 mL 微量离心管从台面上拿起来，放到旁边的空位上。",
+   "init": [
+    {
+     "object": "tube_1p5ml",
+     "object_cn": "1.5 mL 微量离心管",
+     "prim": "/World/TaskArea/Objects/CentrifugeTubes/RackPool/Tube_R03_C11",
+     "label": "Tube_R03_C11",
+     "slot": "/World/TaskArea/Fixtures/CentrifugeTubeRack/CentrifugeTubeRack60/Frames/TubeSlots/Slot_R03_C11",
+     "authored_pos": [
+      -1.6,
+      -1.5,
+      0.8737
+     ],
+     "grasp_z_offset": 0.02,
+     "size": [
+      0.0124,
+      0.0124,
+      0.0446
+     ]
+    }
+   ],
+   "goal": {
+    "type": "in_volume",
+    "object": "/World/TaskArea/Objects/CentrifugeTubes/RackPool/Tube_R03_C11",
+    "volume": "/World/Environment/Lab_021/TableTopCollision_Physics",
+    "on_surface": true,
+    "target_xyz": [
+     -1.36,
+     -1.46,
+     0.8737
+    ],
+    "xy_tol_m": 0.03,
+    "z_expect": 0.8737,
+    "z_tol_m": 0.005,
+    "footprint_mm": [
+     12.4,
+     12.4
+    ],
+    "z_off_src": "computed:台面顶+2mm+盒底到原点",
+    "oracle_pose_xyz": [
+     -1.36,
+     -1.46,
+     0.8737
+    ]
+   },
+   "scene": "outputs/scenes/asset_tube_1p5ml.usda"
+  },
+  {
+   "id": "asset_tube50",
+   "suite": "assets",
+   "template": 0,
+   "cn": "单件展示",
+   "language": "把50 mL 离心管从A 号管架取出来，放进B 号管架的B05 位。",
+   "init": [
+    {
+     "object": "tube_50ml",
+     "object_cn": "50 mL 离心管",
+     "prim": "/World/TaskArea/Objects/Tubes/RackPoolLarge/Tube_A03/TubeWithCap/Tube/Tube",
+     "label": "TubeWithCap",
+     "slot": "/World/TaskArea/Fixtures/TubeRack/SlotAnchorsLarge/Slot_A03",
+     "authored_pos": [
+      -1.6582,
+      -1.4302,
+      0.8823
+     ],
+     "grasp_z_offset": 0.045,
+     "size": [
+      0.0291,
+      0.0291,
+      0.1146
+     ]
+    }
+   ],
+   "goal": {
+    "type": "in_slot",
+    "object": "/World/TaskArea/Objects/Tubes/RackPoolLarge/Tube_A03/TubeWithCap/Tube/Tube",
+    "slot": "/World/TaskArea/Fixtures/TubeRack_B/SlotAnchorsLarge/Slot_B05",
+    "target_xyz": [
+     -1.3854,
+     -1.6154,
+     0.8823
+    ],
+    "xy_tol_m": 0.012,
+    "z_off_m": -0.0496,
+    "z_expect": 0.8823,
+    "z_tol_m": 0.024,
+    "oracle_pose_xyz": [
+     -1.3854,
+     -1.6154,
+     0.8823
+    ],
+    "release_z_m": 0.012,
+    "z_off_src": "等高组实测"
+   },
+   "scene": "outputs/scenes/asset_tube_50ml.usda"
+  },
+  {
+   "id": "asset_tip200",
+   "suite": "assets",
+   "template": 0,
+   "cn": "单件展示",
+   "language": "把台面上躺倒的200 µL 枪头捡起来，放到旁边的空位上。",
+   "init": [
+    {
+     "object": "tip_200ul",
+     "object_cn": "200 µL 枪头",
+     "prim": "/World/TaskArea/Objects/Tips/RackPool/Tip_B04",
+     "label": "Tip_B04",
+     "slot": "/World/TaskArea/Fixtures/TipRack200uL/SlotAnchors/Slot_B04",
+     "authored_pos": [
+      -1.4765,
+      -1.1759,
+      0.9254
+     ],
+     "grasp_z_offset": 0.03,
+     "size": [
+      0.0058,
+      0.0057,
+      0.05
+     ]
+    }
+   ],
+   "goal": {
+    "type": "in_volume",
+    "object": "/World/TaskArea/Objects/Tips/RackPool/Tip_B04",
+    "volume": "/World/Environment/Lab_021/TableTopCollision_Physics",
+    "on_surface": true,
+    "target_xyz": [
+     -1.55,
+     -1.3,
+     0.8761
+    ],
+    "xy_tol_m": 0.035,
+    "z_expect": 0.8761,
+    "z_tol_m": 0.02,
+    "footprint_mm": [
+     5.8,
+     5.7
+    ],
+    "z_off_src": "computed:台面顶+躺倒原点高（锥形件终态=躺倒）",
+    "oracle_pose_xyz": [
+     -1.5,
+     -1.3,
+     0.9237
+    ]
+   },
+   "scene": "outputs/scenes/asset_tip_200ul.usda"
+  },
+  {
+   "id": "asset_cryovial",
+   "suite": "assets",
+   "template": 0,
+   "cn": "单件展示",
+   "language": "把冻存管从台面上拿起来，放到旁边的空位上。",
+   "init": [
+    {
+     "object": "cryovial",
+     "object_cn": "冻存管",
+     "prim": "/World/TaskArea/Stations/Cryovial_3",
+     "label": "Cryovial_3",
+     "slot": "/World/TaskArea/Stations/AClass/CryoBox25/SlotAnchors/BoxSlots_02",
+     "authored_pos": [
+      -1.6,
+      -1.5,
+      0.8737
+     ],
+     "grasp_z_offset": 0.015,
+     "size": [
+      0.0108,
+      0.0108,
+      0.0349
+     ]
+    }
+   ],
+   "goal": {
+    "type": "in_volume",
+    "object": "/World/TaskArea/Stations/Cryovial_3",
+    "volume": "/World/Environment/Lab_021/TableTopCollision_Physics",
+    "on_surface": true,
+    "target_xyz": [
+     -1.36,
+     -1.46,
+     0.8737
+    ],
+    "xy_tol_m": 0.03,
+    "z_expect": 0.8737,
+    "z_tol_m": 0.005,
+    "footprint_mm": [
+     10.8,
+     10.8
+    ],
+    "z_off_src": "computed:台面顶+2mm+盒底到原点",
+    "oracle_pose_xyz": [
+     -1.36,
+     -1.46,
+     0.8737
+    ]
+   },
+   "scene": "outputs/scenes/asset_cryovial.usda"
+  },
+  {
+   "id": "asset_dish100",
+   "suite": "assets",
+   "template": 0,
+   "cn": "单件展示",
+   "language": "把100 mm 细胞培养皿沿台面推到旁边的空位上。",
+   "init": [
+    {
+     "object": "dish_100mm",
+     "object_cn": "100 mm 细胞培养皿",
+     "prim": "/World/TaskArea/Stations/Dish100",
+     "label": "Dish100",
+     "slot": "",
+     "authored_pos": [
+      -1.6,
+      -1.5,
+      0.8737
+     ],
+     "grasp_z_offset": 0.004,
+     "size": [
+      0.089,
+      0.0889,
+      0.02
+     ]
+    }
+   ],
+   "goal": {
+    "type": "in_volume",
+    "object": "/World/TaskArea/Stations/Dish100",
+    "volume": "/World/Environment/Lab_021/TableTopCollision_Physics",
+    "on_surface": true,
+    "target_xyz": [
+     -1.36,
+     -1.46,
+     0.8737
+    ],
+    "xy_tol_m": 0.03,
+    "z_expect": 0.8737,
+    "z_tol_m": 0.005,
+    "footprint_mm": [
+     89.0,
+     88.9
+    ],
+    "z_off_src": "computed:台面顶+2mm+盒底到原点",
+    "oracle_pose_xyz": [
+     -1.36,
+     -1.46,
+     0.8737
+    ]
+   },
+   "scene": "outputs/scenes/asset_dish_100mm.usda"
+  },
+  {
+   "id": "asset_wellplate96",
+   "suite": "assets",
+   "template": 0,
+   "cn": "单件展示",
+   "language": "把96 孔板沿台面推到旁边的空位上。",
+   "init": [
+    {
+     "object": "wellplate_96",
+     "object_cn": "96 孔板",
+     "prim": "/World/TaskArea/Stations/WellPlate96",
+     "label": "WellPlate96",
+     "slot": "",
+     "authored_pos": [
+      -1.6,
+      -1.5,
+      0.8838
+     ],
+     "grasp_z_offset": 0.006,
+     "size": [
+      0.12,
+      0.08,
+      0.0202
+     ]
+    }
+   ],
+   "goal": {
+    "type": "in_volume",
+    "object": "/World/TaskArea/Stations/WellPlate96",
+    "volume": "/World/Environment/Lab_021/TableTopCollision_Physics",
+    "on_surface": true,
+    "target_xyz": [
+     -1.36,
+     -1.46,
+     0.8838
+    ],
+    "xy_tol_m": 0.03,
+    "z_expect": 0.8838,
+    "z_tol_m": 0.005,
+    "footprint_mm": [
+     120.0,
+     80.0
+    ],
+    "z_off_src": "computed:台面顶+2mm+盒底到原点",
+    "oracle_pose_xyz": [
+     -1.36,
+     -1.46,
+     0.8838
+    ]
+   },
+   "scene": "outputs/scenes/asset_wellplate_96.usda"
+  },
+  {
+   "id": "asset_reservoir",
+   "suite": "assets",
+   "template": 0,
+   "cn": "单件展示",
+   "language": "把试剂槽从台面上拿起来，放到旁边的空位上。",
+   "init": [
+    {
+     "object": "media_reservoir",
+     "object_cn": "试剂槽",
+     "prim": "/World/TaskArea/CultureMedia/Reservoir",
+     "label": "Reservoir",
+     "slot": "",
+     "authored_pos": [
+      -1.6,
+      -1.5,
+      0.8737
+     ],
+     "grasp_z_offset": 0.01,
+     "size": [
+      0.06,
+      0.04,
+      0.023
+     ]
+    }
+   ],
+   "goal": {
+    "type": "in_volume",
+    "object": "/World/TaskArea/CultureMedia/Reservoir",
+    "volume": "/World/Environment/Lab_021/TableTopCollision_Physics",
+    "on_surface": true,
+    "target_xyz": [
+     -1.36,
+     -1.46,
+     0.8737
+    ],
+    "xy_tol_m": 0.03,
+    "z_expect": 0.8737,
+    "z_tol_m": 0.005,
+    "footprint_mm": [
+     60.0,
+     40.0
+    ],
+    "z_off_src": "computed:台面顶+2mm+盒底到原点",
+    "oracle_pose_xyz": [
+     -1.36,
+     -1.46,
+     0.8737
+    ]
+   },
+   "scene": "outputs/scenes/asset_reservoir.usda"
+  }
+ ],
+ "blocked_capabilities": [],
+ "difficulty": {}
+}

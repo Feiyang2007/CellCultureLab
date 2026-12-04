@@ -1,0 +1,138 @@
+#usda 1.0
+(
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+def Xform "LN2Dewar"
+{
+    def Xform "dewar_body" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+    )
+    {
+        bool physics:kinematicEnabled = 1
+        float physics:mass = 6
+        double3 xformOp:translate = (0, 0, 0.17)
+        uniform token[] xformOpOrder = ["xformOp:translate"]
+
+        def Cylinder "dewar_body_geom" (
+            prepend apiSchemas = ["PhysicsCollisionAPI"]
+        )
+        {
+            uniform token axis = "Z"
+            double height = 0.34
+            color3f[] primvars:displayColor = [(0.3, 0.32, 0.35)] (
+                interpolation = "constant"
+            )
+            double radius = 0.12
+            double3 xformOp:translate = (0, 0, 0)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+    }
+
+    def Cylinder "dewar_neck"
+    {
+        uniform token axis = "Z"
+        double height = 0.04
+        color3f[] primvars:displayColor = [(0.3, 0.32, 0.35)] (
+            interpolation = "constant"
+        )
+        double radius = 0.075
+        double3 xformOp:translate = (0, 0, 0.35)
+        uniform token[] xformOpOrder = ["xformOp:translate"]
+    }
+
+    def Xform "dewar_lid" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+    )
+    {
+        float physics:mass = 0.05
+        double3 xformOp:translate = (0, 0.13, 0.385)
+        uniform token[] xformOpOrder = ["xformOp:translate"]
+
+        def Cylinder "lid_disc" (
+            prepend apiSchemas = ["PhysicsCollisionAPI"]
+        )
+        {
+            uniform token axis = "Z"
+            double height = 0.025
+            color3f[] primvars:displayColor = [(0.18, 0.19, 0.21)] (
+                interpolation = "constant"
+            )
+            double radius = 0.082
+            double3 xformOp:translate = (0, -0.07, -0.0025)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+    }
+
+    def Scope "Joints"
+    {
+        def PhysicsRevoluteJoint "dewar_lid" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular"]
+            customData = {
+                dictionary "ccl:joint" = {
+                    string axis = "Z"
+                    string body0 = "/LN2Dewar/dewar_body"
+                    double hi = 120
+                    string kind = "revolute"
+                    double lo = 0
+                    string part = "/LN2Dewar/dewar_lid"
+                }
+            }
+        )
+        {
+            float drive:angular:physics:damping = 0.6
+            float drive:angular:physics:maxForce = 1
+            float drive:angular:physics:stiffness = 2.5
+            float drive:angular:physics:targetPosition = 0
+            uniform token physics:axis = "Z"
+            rel physics:body0 = </LN2Dewar/dewar_body>
+            rel physics:body1 = </LN2Dewar/dewar_lid>
+            point3f physics:localPos0 = (0, 0.13, 0.215)
+            float physics:lowerLimit = 0
+            float physics:upperLimit = 120
+            double3 xformOp:translate = (0, 0.13, 0.385)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+    }
+
+    def "SlotAnchors"
+    {
+        def Xform "Canister_00"
+        {
+            double3 xformOp:translate = (0.055, 0, 0.342)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+
+        def Xform "Canister_01"
+        {
+            double3 xformOp:translate = (0.0275, 0.0476, 0.342)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+
+        def Xform "Canister_02"
+        {
+            double3 xformOp:translate = (-0.0275, 0.0476, 0.342)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+
+        def Xform "Canister_03"
+        {
+            double3 xformOp:translate = (-0.055, 0, 0.342)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+
+        def Xform "Canister_04"
+        {
+            double3 xformOp:translate = (-0.0275, -0.0476, 0.342)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+
+        def Xform "Canister_05"
+        {
+            double3 xformOp:translate = (0.0275, -0.0476, 0.342)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+    }
+}
+

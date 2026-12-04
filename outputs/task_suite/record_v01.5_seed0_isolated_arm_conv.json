@@ -1,0 +1,19 @@
+{
+ "mode": "record",
+ "suite": "v01.5",
+ "seed": 0,
+ "isolated": true,
+ "dir": "outputs/demo_arm_v015",
+ "rows": [
+  {
+   "id": "object_02",
+   "verdict": "BROKEN",
+   "frames": 271,
+   "images": 108,
+   "secs": 39.8
+  }
+ ],
+ "tally": {
+  "BROKEN": 1
+ }
+}

@@ -1,0 +1,157 @@
+{
+ "mode": "reachable",
+ "scene": "biolab_main_v07.usda",
+ "n": 4,
+ "tally": {
+  "well-formed": 1,
+  "BROKEN": 3
+ },
+ "unreadable": [],
+ "rows": [
+  {
+   "id": "object_02",
+   "suite": "object",
+   "language": "把96 孔板拿起来，放到实验台面空着的地方。",
+   "verdict": "well-formed",
+   "detail": {
+    "ok": true,
+    "result": "measured",
+    "pos": [
+     -1.5793,
+     -0.6772,
+     0.8818
+    ],
+    "dxy": [
+     0.0,
+     0.0
+    ],
+    "dz": -0.002,
+    "xy_tol": 0.03,
+    "z_tol": 0.005
+   }
+  },
+  {
+   "id": "goal_04",
+   "suite": "goal",
+   "language": "把200 µL 枪头从96 位枪头架取出来，放进96 孔板内。",
+   "verdict": "BROKEN",
+   "detail": {
+    "ok": false,
+    "result": "measured",
+    "pos": [
+     -1.9247,
+     -1.2874,
+     0.8761
+    ],
+    "dxy": [
+     0.3457,
+     0.4974
+    ],
+    "dz": -0.0491,
+    "xy_tol": 0.0371,
+    "z_tol": 0.005
+   }
+  },
+  {
+   "id": "goal_07",
+   "suite": "goal",
+   "language": "把200 µL 枪头从96 位枪头架取出来，放进96 孔板内。",
+   "verdict": "BROKEN",
+   "detail": {
+    "ok": false,
+    "result": "measured",
+    "pos": [
+     -1.9426,
+     -1.2942,
+     0.8746
+    ],
+    "dxy": [
+     0.3636,
+     0.5042
+    ],
+    "dz": -0.0506,
+    "xy_tol": 0.0371,
+    "z_tol": 0.005
+   }
+  },
+  {
+   "id": "long_horizon_06",
+   "suite": "long_horizon",
+   "language": "把200 µL 枪头从96 位枪头架取出来，放进枪头盒内。 → 把200 µL 枪头从96 位枪头架取出来，放进96 孔板内。",
+   "verdict": "BROKEN",
+   "detail": {
+    "ok": false,
+    "result": "last_step",
+    "n_steps": 2,
+    "all_steps_ok": false,
+    "first": {
+     "ok": false,
+     "result": "measured",
+     "pos": [
+      -2.2014,
+      -1.1795,
+      -2.1486
+     ],
+     "dxy": [
+      0.7124,
+      0.7195
+     ],
+     "dz": -3.0738,
+     "xy_tol": 0.0151,
+     "z_tol": 0.005
+    },
+    "last": {
+     "ok": false,
+     "result": "measured",
+     "pos": [
+      -1.8347,
+      -1.2334,
+      0.8761
+     ],
+     "dxy": [
+      0.2557,
+      0.4434
+     ],
+     "dz": -0.0491,
+     "xy_tol": 0.0371,
+     "z_tol": 0.005
+    },
+    "steps": [
+     {
+      "ok": false,
+      "result": "measured",
+      "pos": [
+       -2.2014,
+       -1.1795,
+       -2.1486
+      ],
+      "dxy": [
+       0.7124,
+       0.7195
+      ],
+      "dz": -3.0738,
+      "xy_tol": 0.0151,
+      "z_tol": 0.005
+     },
+     {
+      "ok": false,
+      "result": "measured",
+      "pos": [
+       -1.8347,
+       -1.2334,
+       0.8761
+      ],
+      "dxy": [
+       0.2557,
+       0.4434
+      ],
+      "dz": -0.0491,
+      "xy_tol": 0.0371,
+      "z_tol": 0.005
+     }
+    ],
+    "n_unmeasured": 0
+   }
+  }
+ ]
+}

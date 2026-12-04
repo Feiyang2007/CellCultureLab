@@ -1,0 +1,11 @@
+#usda 1.0
+(
+    # 官方 2F-85 换装场景：gripper_official_v01 停用旧 Gripper1/2Temp 并在
+    # 同一腕部焊上 vendor/isaacsim_assets 官方夹爪（无 PadBox/CAD 指片烘焙）。
+    metersPerUnit = 1
+    subLayers = [
+        @../../assets/scenes/gripper_official_v01.usda@,
+        @./asset_reservoir.usda@
+    ]
+    upAxis = "Z"
+)

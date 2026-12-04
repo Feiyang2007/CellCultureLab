@@ -1,0 +1,155 @@
+{
+ "mode": "reachable",
+ "scene": "biolab_main_v09.usda",
+ "n": 3,
+ "tally": {
+  "ejected": 1,
+  "BROKEN": 2
+ },
+ "unreadable": [],
+ "rows": [
+  {
+   "id": "spatial_00",
+   "suite": "spatial",
+   "language": "打开生物安全柜前窗。 打开CO2 培养箱箱门。 把100 mm 培养皿从生物安全柜台面的第 WorkSlots_00 位取出来，放进CO2 培养箱下层搁板的第 ShelfLowerSlots_00 位。",
+   "verdict": "ejected",
+   "ejected": "/World/TaskArea/Stations/Dish100_1",
+   "detail": {
+    "ok": false,
+    "result": "last_step",
+    "n_steps": 3,
+    "all_steps_ok": false,
+    "first": {
+     "ok": false,
+     "result": "measured",
+     "travel_m": 0.0,
+     "expect_m": 0.16,
+     "tol_m": 0.03,
+     "body": "/World/TaskArea/Stations/AClass/BiosafetyCabinet/sash",
+     "axis_world": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "terminal": false,
+     "terminal_hit": false,
+     "ever_seen": false
+    },
+    "last": {
+     "ok": false,
+     "result": "measured",
+     "pos": [
+      7606.2139,
+      12745.9746,
+      15420.7979
+     ],
+     "dxy": [
+      7608.0839,
+      12746.1146
+     ],
+     "dz": 15419.7202,
+     "xy_tol": 0.012,
+     "z_tol": 0.03
+    },
+    "steps": [
+     {
+      "ok": false,
+      "result": "measured",
+      "travel_m": 0.0,
+      "expect_m": 0.16,
+      "tol_m": 0.03,
+      "body": "/World/TaskArea/Stations/AClass/BiosafetyCabinet/sash",
+      "axis_world": [
+       0.0,
+       0.0,
+       1.0
+      ],
+      "terminal": false,
+      "terminal_hit": false,
+      "ever_seen": false
+     },
+     {
+      "ok": false,
+      "result": "measured",
+      "angle_deg": 0.0,
+      "expect_deg": -100.0,
+      "tol_deg": 20.0,
+      "lid": "/World/TaskArea/Stations/AClass/Co2Incubator/door",
+      "axis_world": [
+       0.0,
+       0.0,
+       1.0
+      ],
+      "terminal": false,
+      "terminal_hit": false,
+      "ever_seen": false,
+      "caveat": "绕轴角由件四元数相对 body0 推得（v01.5 起，链式关节不再叠加母件转角）；按大小判，符号见 angle_deg"
+     },
+     {
+      "ok": false,
+      "result": "measured",
+      "pos": [
+       7606.2139,
+       12745.9746,
+       15420.7979
+      ],
+      "dxy": [
+       7608.0839,
+       12746.1146
+      ],
+      "dz": 15419.7202,
+      "xy_tol": 0.012,
+      "z_tol": 0.03
+     }
+    ],
+    "n_unmeasured": 0
+   }
+  },
+  {
+   "id": "spatial_01",
+   "suite": "spatial",
+   "language": "把200 µL 枪头从96 位枪头架取出来，放到实验台面空着的地方。",
+   "verdict": "BROKEN",
+   "ejected": null,
+   "detail": {
+    "ok": false,
+    "result": "measured",
+    "pos": [
+     -1.3782,
+     0.8717,
+     -1.0905
+    ],
+    "dxy": [
+     0.0018,
+     1.986
+    ],
+    "dz": -2.0142,
+    "xy_tol": 0.03,
+    "z_tol": 0.005
+   }
+  },
+  {
+   "id": "spatial_02",
+   "suite": "spatial",
+   "language": "把50 mL 离心管从A 号管架大管位的第 B03 位取出来，放进B 号管架大管位的第 A04 位。",
+   "verdict": "BROKEN",
+   "ejected": null,
+   "detail": {
+    "ok": false,
+    "result": "measured",
+    "pos": [
+     -1.4165,
+     0.8818,
+     -1.647
+    ],
+    "dxy": [
+     0.0049,
+     2.5332
+    ],
+    "dz": -2.5293,
+    "xy_tol": 0.012,
+    "z_tol": 0.024
+   }
+  }
+ ]
+}

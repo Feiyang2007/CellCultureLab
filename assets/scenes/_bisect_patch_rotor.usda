@@ -1,0 +1,25 @@
+#usda 1.0
+
+over "World"
+{
+    over "TaskArea"
+    {
+        over "Equipment"
+        {
+            over "Centrifuge"
+            {
+                over "Rotor"
+                {
+                    over "Visual"
+                    {
+                        over "rotor_visual_0"
+                        {
+                            custom bool physics:collisionEnabled = 1
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+

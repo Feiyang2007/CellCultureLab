@@ -1,0 +1,26 @@
+{
+ "mode": "record",
+ "suite": "v01.5",
+ "seed": 0,
+ "isolated": true,
+ "dir": "outputs/demo_data_v015_diag05_t36",
+ "rows": [
+  {
+   "id": "spatial_05",
+   "verdict": "BROKEN",
+   "frames": 83,
+   "images": 32,
+   "secs": 26.3
+  },
+  {
+   "id": "spatial_09",
+   "verdict": "BROKEN",
+   "frames": 83,
+   "images": 32,
+   "secs": 28.5
+  }
+ ],
+ "tally": {
+  "BROKEN": 2
+ }
+}

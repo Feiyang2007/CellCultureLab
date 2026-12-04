@@ -1,0 +1,26 @@
+{
+ "mode": "record",
+ "suite": "v01.5",
+ "seed": 0,
+ "isolated": true,
+ "dir": "outputs/demo_data_v015_smoke2",
+ "rows": [
+  {
+   "id": "spatial_00",
+   "verdict": "well-formed",
+   "frames": 104,
+   "images": 40,
+   "secs": 29.7
+  },
+  {
+   "id": "long_horizon_04",
+   "verdict": "well-formed",
+   "frames": 108,
+   "images": 42,
+   "secs": 28.0
+  }
+ ],
+ "tally": {
+  "well-formed": 2
+ }
+}

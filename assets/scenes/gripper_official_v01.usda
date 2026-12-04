@@ -1,0 +1,180 @@
+#usda 1.0
+(
+    doc = """官方 Robotiq 2F-85 换装补丁（robotiq/isaacsim_assets, BSD-3, Isaac Sim 6）。
+
+替换 biolab_main_v03 里的 defeatured 旧夹爪（Gripper1/2Temp：五连杆 loop 变体，
+合爪时垫底随杆系下摆 143mm、视觉指片与物理连杆反相）。挂载范式照抄上游
+demo/rl/assets/ur5e_2F-85.usda：
+- 主资产 Robotiq_2F_85.usda，默认变体 Physics=Physx_parallel_grip、Fingertip=Standard
+  （指垫由 mimic 保持平行，官方凸包碰撞 + GripMaterial μ=1.0 max 合，自碰撞关闭）
+- 删 PhysicsArticulationRootAPI/PhysxArticulationAPI，root_joint 置 inactive
+- PhysicsFixedJoint 焊到 wrist_3_link，局部系与旧 AssemblerFixedJoint 相同
+  （旧：localRot0 = Rz90°, pos≈0；base_link 侧恒等）
+- 驱动按 GRIPPER_SIMULATION_GUIDE §2 调参：stiffness 3→50, damping 0.0002→3.0,
+  maxForce 26→10（防掉件/防振动）
+
+用法：作为最强子层叠在 biolab_main_v09 之上（见 make_official_scenes.py）。"""
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+over "World"
+{
+    over "Robot"
+    {
+        over "Gripper1Temp" (
+            active = false
+        )
+        {
+        }
+
+        over "Gripper2Temp" (
+            active = false
+        )
+        {
+        }
+
+        def Xform "Gripper1Official"
+        {
+            quatd xformOp:orient = (1, 0, 0, 0)
+            double3 xformOp:scale = (1, 1, 1)
+            double3 xformOp:translate = (0, 0, 0)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+            def "Robotiq_2F_85_edit" (
+                prepend payload = @../../vendor/isaacsim_assets/grippers/Robotiq_2F_85/Robotiq_2F_85.usda@
+            )
+            {
+                over "Robotiq_2F_85" (
+                    delete apiSchemas = ["PhysicsArticulationRootAPI", "PhysxArticulationAPI"]
+                )
+                {
+                    # 与世界位姿无关：拼装位姿由下面 AssemblerFixedJoint 的关节系决定，
+                    # 这里只是 play 前的视觉落位（与旧 wrapper 同位）。
+                    quatd xformOp:orient = (-0.4999999781443103, 0.49999997814430297, 0.5000000218556961, 0.5000000218556886)
+                    double3 xformOp:scale = (1, 1, 1)
+                    double3 xformOp:translate = (-1.0877299949455261, -0.9072099616384506, 0.9345000050783158)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+                    over "root_joint" (
+                        active = false
+                    )
+                    {
+                    }
+
+                    over "base_link"
+                    {
+                        def PhysicsFixedJoint "AssemblerFixedJoint"
+                        {
+                            rel physics:body0 = </World/Robot/Robot1Mount/ur5e/wrist_3_link>
+                            rel physics:body1 = </World/Robot/Gripper1Official/Robotiq_2F_85_edit/Robotiq_2F_85/base_link>
+                            point3f physics:localPos0 = (-6.661338e-16, 7.771561e-16, -8.881784e-16)
+                            point3f physics:localPos1 = (1.3322676e-15, -1.110223e-15, -1.8873791e-15)
+                            quatf physics:localRot0 = (0.70710677, 6.7479234e-16, 1.4979271e-16, 0.70710677)
+                            quatf physics:localRot1 = (1, -8.458241e-17, 2.0541452e-16, 1.4901161e-8)
+                        }
+
+                        def Xform "TCP"
+                        {
+                            quatd xformOp:orient = (1, 0, 0, 0)
+                            double3 xformOp:scale = (1, 1, 1)
+                            double3 xformOp:translate = (0, 0, 0.174)
+                            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                        }
+                    }
+
+                    over "Joints"
+                    {
+                        over "finger_joint"
+                        {
+                            float drive:angular:physics:damping = 3
+                            float drive:angular:physics:maxForce = 10
+                            float drive:angular:physics:stiffness = 50
+                        }
+
+
+
+
+
+                    }
+                }
+            }
+        }
+
+        def Xform "Gripper2Official"
+        {
+            quatd xformOp:orient = (1, 0, 0, 0)
+            double3 xformOp:scale = (1, 1, 1)
+            double3 xformOp:translate = (0, 0, 0)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+            def "Robotiq_2F_85_edit" (
+                prepend payload = @../../vendor/isaacsim_assets/grippers/Robotiq_2F_85/Robotiq_2F_85.usda@
+            )
+            {
+                over "Robotiq_2F_85" (
+                    delete apiSchemas = ["PhysicsArticulationRootAPI", "PhysxArticulationAPI"]
+                )
+                {
+                    quatd xformOp:orient = (-0.49999997814430996, 0.49999997814430275, 0.5000000218556964, 0.5000000218556891)
+                    double3 xformOp:scale = (1, 1, 1)
+                    double3 xformOp:translate = (-1.0877299949455261, -1.7965899616384506, 0.9345000050783158)
+                    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+                    over "root_joint" (
+                        active = false
+                    )
+                    {
+                    }
+
+                    over "base_link"
+                    {
+                        def PhysicsFixedJoint "AssemblerFixedJoint"
+                        {
+                            rel physics:body0 = </World/Robot/Robot2Mount/ur5e/wrist_3_link>
+                            rel physics:body1 = </World/Robot/Gripper2Official/Robotiq_2F_85_edit/Robotiq_2F_85/base_link>
+                            point3f physics:localPos0 = (-6.661338e-16, 7.771561e-16, -8.881784e-16)
+                            point3f physics:localPos1 = (1.3322676e-15, -1.110223e-15, -1.8873791e-15)
+                            quatf physics:localRot0 = (0.70710677, 6.7479234e-16, 1.4979271e-16, 0.70710677)
+                            quatf physics:localRot1 = (1, -8.458241e-17, 2.0541452e-16, 1.4901161e-8)
+                        }
+
+                        def Xform "TCP"
+                        {
+                            quatd xformOp:orient = (1, 0, 0, 0)
+                            double3 xformOp:scale = (1, 1, 1)
+                            double3 xformOp:translate = (0, 0, 0.174)
+                            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+                        }
+                    }
+
+                    over "Joints"
+                    {
+                        over "finger_joint"
+                        {
+                            float drive:angular:physics:damping = 3
+                            float drive:angular:physics:maxForce = 10
+                            float drive:angular:physics:stiffness = 50
+                        }
+
+
+
+
+
+                    }
+                }
+            }
+        }
+    }
+}
+
+# 求解器迭代：官方爪的 5 个硬 mimic 约束 + 12 维臂在默认 4 次迭代下，
+# 指垫一旦受力（管顶/台面接触）mimic 关系脱轨（probe34b：犁台面时
+# q7..11 偏离 ±q、fj 打出 −0.24），随后闭爪在锁态间跳变。加倍迭代。
+def PhysicsScene "physicsScene" (
+    prepend apiSchemas = ["PhysxSceneAPI"]
+)
+{
+    uint physxScene:positionIterationCount = 16
+    uint physxScene:velocityIterationCount = 4
+}

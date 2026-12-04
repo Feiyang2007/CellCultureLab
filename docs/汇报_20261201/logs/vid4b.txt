@@ -1,0 +1,624 @@
+Starting kit application with the following args:  ['D:\\IsaacSim5\\env\\Lib\\site-packages\\isaacsim\\exts\\isaacsim.simulation_app\\isaacsim\\simulation_app\\simulation_app.py', 'D:\\IsaacSim5\\env\\Lib\\site-packages\\isaacsim\\apps/isaacsim.exp.base.python.kit', '--/app/tokens/exe-path=D:\\IsaacSim5\\env\\Lib\\site-packages\\isaacsim\\kit', '--/persistent/app/viewport/displayOptions=3094', '--/rtx/materialDb/syncLoads=True', '--/rtx/hydra/materialSyncLoads=True', '--/omni.kit.plugin/syncUsdLoads=True', '--/app/renderer/resolution/width=1200', '--/app/renderer/resolution/height=800', '--/app/window/width=1440', '--/app/window/height=900', '--/renderer/multiGpu/enabled=True', '--/app/fastShutdown=True', '--/app/installSignalHandlers=0', '--ext-folder', 'D:\\IsaacSim5\\env\\Lib\\site-packages\\isaacsim/exts', '--ext-folder', 'D:\\IsaacSim5\\env\\Lib\\site-packages\\isaacsim/apps', '--/physics/cudaDevice=0', '--/plugins/carb.tasking.plugin/threadCount=20', '--/plugins/omni.tbb.globalcontrol/maxThreadCount=20', '--portable', '--no-window', '--/app/window/hideUi=1']
+Passing the following args to the base kit application:  ['--mode', 'reachable', '--suite', 'v01.4', '--seed', '0', '--ids', 'long_horizon_00', '--video', 'docs/汇报_20261201/videos_hd', '--rec-size', '800x1200', '--rec-stride', '1', '--transport', '70', '--lift', '0.08', '--cam', 'auto', '--cam-aim', 'cnt_lid', '--cam-closeup', '0.30']
+[Info] [carb] Logging to file: d:/isaacsim5/env/lib/site-packages/isaacsim/kit/logs/Kit/Isaac-Sim Python/5.1/kit_20261201_124637.log
+2026-12-01T04:46:37Z [25ms] [Warning] [carb.crashreporter-breakpad.plugin] [previous crash] preventing upload of minidump due to user opt-out: 'd:/isaacsim5/env/lib/site-packages/isaacsim/kit/data/Kit/Isaac-Sim Python/5.1\d5164451-2658-4b76-9fe0-379688538a40.dmp'
+2026-12-01T04:46:37Z [25ms] [Warning] [carb.crashreporter-breakpad.plugin] [previous crash] preventing upload of minidump due to user opt-out: 'd:/isaacsim5/env/lib/site-packages/isaacsim/kit/data/Kit/Isaac-Sim Python/5.1\a5383319-4678-4461-bd4b-e710b18dd75d.dmp'
+2026-12-01T04:46:37Z [26ms] [Warning] [carb.crashreporter-breakpad.plugin] [previous crash] preventing upload of minidump due to user opt-out: 'd:/isaacsim5/env/lib/site-packages/isaacsim/kit/data/Kit/Isaac-Sim Python/5.1\79f211b3-5e65-453e-bd8f-105351698ae0.dmp'
+2026-12-01T04:46:37Z [27ms] [Warning] [carb.crashreporter-breakpad.plugin] [previous crash] preventing upload of minidump due to user opt-out: 'd:/isaacsim5/env/lib/site-packages/isaacsim/kit/data/Kit/Isaac-Sim Python/5.1\539ec57d-2786-498a-9fe8-03ba4c90532c.dmp'
+2026-12-01T04:46:37Z [28ms] [Warning] [carb.crashreporter-breakpad.plugin] [previous crash] preventing upload of minidump due to user opt-out: 'd:/isaacsim5/env/lib/site-packages/isaacsim/kit/data/Kit/Isaac-Sim Python/5.1\b47ae82b-6c67-4326-b967-1975544fe62f.dmp'
+2026-12-01T04:46:37Z [30ms] [Warning] [carb.crashreporter-breakpad.plugin] [previous crash] preventing upload of minidump due to user opt-out: 'd:/isaacsim5/env/lib/site-packages/isaacsim/kit/data/Kit/Isaac-Sim Python/5.1\08173574-17cd-4643-82f9-59a955904e57.dmp'
+2026-12-01T04:46:37Z [31ms] [Warning] [carb.crashreporter-breakpad.plugin] [previous crash] preventing upload of minidump due to user opt-out: 'd:/isaacsim5/env/lib/site-packages/isaacsim/kit/data/Kit/Isaac-Sim Python/5.1\c2a76baf-afff-42b8-80ff-bfbb3b96500d.dmp'
+2026-12-01T04:46:37Z [32ms] [Warning] [carb.crashreporter-breakpad.plugin] [previous crash] preventing upload of minidump due to user opt-out: 'd:/isaacsim5/env/lib/site-packages/isaacsim/kit/data/Kit/Isaac-Sim Python/5.1\a865da73-52f9-4ef5-a115-db4d9a229ec3.dmp'
+2026-12-01T04:46:37Z [32ms] [Warning] [carb.crashreporter-breakpad.plugin] [previous crash] preventing upload of minidump due to user opt-out: 'd:/isaacsim5/env/lib/site-packages/isaacsim/kit/data/Kit/Isaac-Sim Python/5.1\efdfa37b-801d-4460-af0a-50166bdbd70f.dmp'
+2026-12-01T04:46:37Z [33ms] [Warning] [carb.crashreporter-breakpad.plugin] [previous crash] preventing upload of minidump due to user opt-out: 'd:/isaacsim5/env/lib/site-packages/isaacsim/kit/data/Kit/Isaac-Sim Python/5.1\706ca514-54ea-4ee4-9d80-c7565b62c2ed.dmp'
+2026-12-01T04:46:37Z [34ms] [Warning] [carb.crashreporter-breakpad.plugin] Failed to parse toml file 'd:/isaacsim5/env/lib/site-packages/isaacsim/kit/data/Kit/Isaac-Sim Python/5.1/b950e913-f0b5-49a2-a6dd-96604c7e05b0.dmp.toml': d:/isaacsim5/env/lib/site-packages/isaacsim/kit/data/Kit/Isaac-Sim Python/5.1/b950e913-f0b5-49a2-a6dd-96604c7e05b0.dmp.toml could not be opened for parsing
+2026-12-01T04:46:37Z [34ms] [Warning] [carb.crashreporter-breakpad.plugin] [previous crash] preventing upload of minidump due to user opt-out: 'd:/isaacsim5/env/lib/site-packages/isaacsim/kit/data/Kit/Isaac-Sim Python/5.1/b950e913-f0b5-49a2-a6dd-96604c7e05b0.dmp'
+2026-12-01T04:46:37Z [34ms] [Warning] [carb.crashreporter-breakpad.plugin] [previous crash] preventing upload of minidump due to user opt-out: 'd:/isaacsim5/env/lib/site-packages/isaacsim/kit/data/Kit/Isaac-Sim Python/5.1\e5dafa04-2bbf-404b-93d0-c714b35fc34d.dmp'
+[0.179s] [ext: omni.kit.async_engine-0.0.3] startup
+[0.399s] [ext: omni.metrics.core-0.0.3] startup
+[0.400s] [ext: omni.client.lib-1.1.0] startup
+[0.423s] [ext: omni.blobkey-1.1.2] startup
+[0.425s] [ext: omni.stats-1.0.1] startup
+[0.428s] [ext: omni.datastore-0.0.0] startup
+[0.430s] [ext: omni.client-1.3.0] startup
+[0.441s] [ext: omni.ujitso.default-1.0.0] startup
+[0.445s] [ext: omni.hsscclient-1.1.2] startup
+[0.502s] [ext: omni.gpu_foundation.shadercache.d3d12-1.0.0] startup
+[0.509s] [ext: omni.assets.plugins-0.0.0] startup
+[0.514s] [ext: omni.gpu_foundation-0.0.0] startup
+[0.547s] [ext: carb.windowing.plugins-1.0.0] startup
+[0.793s] [ext: omni.kit.renderer.init-0.0.0] startup
+[0.795s] [ext: omni.materialx.libs-1.0.7] startup
+[0.808s] [ext: omni.usd.config-1.0.6] startup
+[0.846s] [ext: omni.gpucompute.plugins-0.0.0] startup
+[0.849s] [ext: omni.usd.libs-1.0.1] startup
+[0.985s] [ext: omni.mdl-56.0.3] startup
+[1.085s] [ext: omni.iray.libs-0.0.0] startup
+[1.119s] [ext: omni.mdl.neuraylib-0.2.12] startup
+[1.134s] [ext: omni.kit.usd.mdl-1.1.5] startup
+[1.483s] [ext: omni.kit.pipapi-0.0.0] startup
+[1.486s] [ext: omni.kit.loop-isaac-1.3.7] startup
+[1.490s] [ext: omni.kit.test-2.0.1] startup
+[1.629s] [ext: omni.kit.telemetry-0.5.2] startup
+[1.649s] [ext: omni.appwindow-1.1.10] startup
+[1.655s] [ext: omni.kit.renderer.core-1.1.0] startup
+
+|---------------------------------------------------------------------------------------------|
+| Driver Version: 621.40        | Graphics API: D3D12
+|=============================================================================================|
+| GPU | Name                             | Active | LDA | GPU Memory | Vendor-ID | LUID       |
+|     |                                  |        |     |            | Device-ID | UUID       |
+|     |                                  |        |     |            | Bus-ID    |            |
+|---------------------------------------------------------------------------------------------|
+| 0   | NVIDIA GeForce RTX 4060 Laptop.. | Yes: 0 |     | 7956    MB | 10de      | 20540100.. |
+|     |                                  |        |     |            | 28e0      | 0          |
+|     |                                  |        |     |            | 1         |            |
+|=============================================================================================|
+| OS: Windows 11 Pro, Version: 10.0 (26H2), Build: 26300, Kernel: 10.0.26100.10068
+| Processor: 13th Gen Intel(R) Core(TM) i9-13900H
+| Cores: 14 | Logical Cores: 20
+|---------------------------------------------------------------------------------------------|
+| Total Memory (MB): 32560 | Free Memory: 16273
+| Total Page/Swap (MB): 37424 | Free Page/Swap: 10584
+|---------------------------------------------------------------------------------------------|
+[1.670s] [ext: omni.kit.renderer.capture-0.0.0] startup
+[1.679s] [ext: omni.kit.renderer.imgui-2.0.5] startup
+[1.699s] [ext: omni.ui-2.27.1] startup
+[1.716s] [ext: omni.kit.mainwindow-1.0.3] startup
+[1.721s] [ext: carb.audio-0.1.0] startup
+[1.724s] [ext: omni.uiaudio-1.0.0] startup
+[1.728s] [ext: omni.kit.uiapp-0.0.0] startup
+[1.728s] [ext: omni.usd.schema.metrics.assembler-107.3.1] startup
+[1.756s] [ext: omni.anim.navigation.schema-107.3.3] startup
+[1.785s] [ext: omni.usd.schema.anim-0.0.0] startup
+[1.861s] [ext: omni.usd.schema.audio-0.0.0] startup
+[1.878s] [ext: omni.usd.schema.omniscripting-1.0.0] startup
+[1.899s] [ext: omni.usd.schema.physx-107.3.26] startup
+[1.947s] [ext: omni.usd_resolver-1.0.0] startup
+[1.957s] [ext: omni.usd.core-1.5.3] startup
+[1.958s] [ext: omni.usd.schema.omni_sensors-0.0.0] startup
+[2.010s] [ext: omni.usd.schema.omnigraph-1.0.0] startup
+[2.030s] [ext: omni.usd.schema.semantics-0.0.0] startup
+[2.046s] [ext: omni.usd.schema.geospatial-0.0.0] startup
+[2.062s] [ext: omni.kit.window.popup_dialog-2.0.24] startup
+[2.071s] [ext: omni.activity.core-1.0.3] startup
+[2.075s] [ext: omni.kit.widget.nucleus_connector-2.0.1] startup
+[2.081s] [ext: omni.kit.usd_undo-0.1.8] startup
+[2.083s] [ext: omni.graph.exec-0.9.6] startup
+[2.085s] [ext: omni.kit.actions.core-1.0.0] startup
+[2.092s] [ext: usdrt.scenegraph-7.6.1] startup
+[2.155s] [ext: omni.resourcemonitor-107.0.1] startup
+[2.161s] [ext: omni.kit.exec.core-0.13.4] startup
+[2.167s] [ext: omni.timeline-1.0.14] startup
+[2.172s] [ext: omni.kit.commands-1.4.10] startup
+[2.186s] [ext: omni.kit.audiodeviceenum-1.0.2] startup
+[2.191s] [ext: omni.hydra.usdrt_delegate-7.5.1] startup
+[2.204s] [ext: omni.hydra.scene_delegate-0.3.4] startup
+[2.208s] [ext: omni.usd-1.13.10] startup
+[2.286s] [ext: omni.inspect-1.0.2] startup
+[2.290s] [ext: omni.kit.notification_manager-1.0.10] startup
+[2.296s] [ext: omni.graph.core-2.184.5] startup
+[2.299s] [ext: isaacsim.core.deprecation_manager-0.2.7] startup
+[2.301s] [ext: omni.anim.graph.schema-107.3.3] startup
+[2.321s] [ext: omni.usd.schema.flow-107.1.1] startup
+[2.323s] [ext: omni.usd.schema.isaac-3.0.5] startup
+[2.324s] [ext: omni.usd.schema.omni_lens_distortion-0.0.0] startup
+[2.325s] [ext: isaacsim.robot.schema-3.6.0] startup
+[2.361s] [ext: omni.kit.asset_converter-5.0.17] startup
+[2.372s] [ext: omni.usd.schema.render_settings.rtx-0.0.0] startup
+[2.375s] [ext: omni.kit.helper.file_utils-0.1.9] startup
+[2.378s] [ext: omni.kit.menu.core-1.1.2] startup
+[2.380s] [ext: omni.kit.widget.path_field-2.0.11] startup
+[2.383s] [ext: omni.kit.widget.filebrowser-2.12.3] startup
+[2.402s] [ext: omni.kit.widget.context_menu-1.2.5] startup
+[2.405s] [ext: omni.kit.widget.browser_bar-2.0.10] startup
+[2.408s] [ext: omni.kit.clipboard-1.0.5] startup
+[2.411s] [ext: omni.kit.widget.options_menu-1.1.6] startup
+[2.421s] [ext: omni.ui.scene-1.11.5] startup
+[2.427s] [ext: omni.kit.widget.options_button-1.0.3] startup
+[2.430s] [ext: omni.kit.usd.layers-2.2.11] startup
+[2.446s] [ext: omni.kit.window.filepicker-2.13.4] startup
+[2.492s] [ext: omni.kit.widget.filter-1.1.4] startup
+[2.495s] [ext: omni.kit.hotkeys.core-1.3.10] startup
+[2.504s] [ext: omni.kit.context_menu-1.8.6] startup
+[2.510s] [ext: omni.kit.property.adapter.core-1.0.2] startup
+[2.520s] [ext: omni.kit.window.file_exporter-1.0.33] startup
+[2.527s] [ext: omni.kit.widget.searchfield-1.1.8] startup
+[2.532s] [ext: omni.kit.numpy.common-0.1.3] startup
+[2.534s] [ext: omni.kit.widget.stage-3.1.4] startup
+[2.578s] [ext: omni.kit.property.adapter.usd-1.0.2] startup
+[2.582s] [ext: omni.kit.property.adapter.fabric-1.0.3] startup
+[2.587s] [ext: isaacsim.core.version-2.0.6] startup
+[2.589s] [ext: omni.kit.window.file_importer-1.1.18] startup
+[2.592s] [ext: omni.kit.stage_template.core-1.1.22] startup
+[2.594s] [ext: omni.kit.menu.utils-2.0.5] startup
+[2.603s] [ext: omni.kit.window.file-2.0.5] startup
+[2.610s] [ext: omni.kit.window.drop_support-1.0.5] startup
+[2.612s] [ext: omni.kit.widget.highlight_label-1.0.3] startup
+[2.615s] [ext: omni.kit.window.content_browser_registry-0.0.6] startup
+[2.617s] [ext: omni.kit.widget.graph-2.0.0] startup
+[2.632s] [ext: omni.kit.window.property-1.12.1] startup
+[2.824s] [ext: omni.kit.window.content_browser-3.1.3] startup
+[2.849s] [ext: omni.kit.graph.delegate.default-1.2.3] startup
+[2.852s] [ext: omni.kit.property.usd-4.5.12] startup
+[2.877s] [ext: omni.convexdecomposition-107.3.26] startup
+[2.885s] [ext: omni.kit.graph.editor.core-1.5.3] startup
+[2.893s] [ext: omni.kit.material.library-2.0.7] startup
+[2.905s] [ext: omni.kvdb-107.3.26] startup
+[2.912s] [ext: omni.usdphysics-107.3.26] startup
+[2.917s] [ext: omni.physx.foundation-107.3.26] startup
+[2.932s] [ext: omni.localcache-107.3.26] startup
+[2.938s] [ext: omni.kit.graph.usd.commands-1.3.1] startup
+[2.941s] [ext: omni.physx.cooking-107.3.26] startup
+[2.947s] [ext: omni.physics-107.3.26] startup
+[2.954s] [ext: omni.physx-107.3.26] startup
+[2.973s] [ext: omni.physics.stageupdate-107.3.26] startup
+[2.981s] [ext: omni.physics.physx-107.3.26] startup
+2026-12-01T04:46:40Z [2,907ms] [Warning] [carb] Acquiring non optional plugin interface which is not listed as dependency: [omni::physx::IPhysxBenchmarks v1.0] (plugin: <default plugin>), by client: omni.physics.physx.plugin. Add it to CARB_PLUGIN_IMPL_DEPS() macro of a client.
+[2.984s] [ext: omni.index.libs-380600.8087.0] startup
+[2.984s] [ext: omni.index-1.0.1] startup
+[2.986s] [ext: omni.volume-0.5.2] startup
+[2.993s] [ext: omni.ujitso.client-0.0.0] startup
+[2.995s] [ext: omni.hydra.rtx.shadercache.d3d12-1.0.0] startup
+[3.000s] [ext: omni.kit.widget.searchable_combobox-1.0.6] startup
+[3.003s] [ext: omni.hydra.rtx-1.0.0] startup
+[3.052s] [ext: omni.kit.widget.settings-1.2.6] startup
+[3.057s] [ext: omni.kit.hydra_texture-1.4.6] startup
+[3.062s] [ext: omni.graph.tools-1.79.2] startup
+[3.133s] [ext: omni.kit.window.preferences-1.8.0] startup
+[3.151s] [ext: omni.kit.widget.material_preview-1.0.16] startup
+[3.156s] [ext: omni.graph-1.141.2] startup
+[3.233s] [ext: omni.kit.window.material_graph-1.9.1] startup
+[3.256s] [ext: omni.isaac.dynamic_control-2.0.7] startup
+2026-12-01T04:46:40Z [3,189ms] [Warning] [omni.isaac.dynamic_control] omni.isaac.dynamic_control is deprecated as of Isaac Sim 4.5. No action is needed from end-users.
+[3.266s] [ext: isaacsim.storage.native-1.5.1] startup
+[3.272s] [ext: omni.graph.scriptnode-1.50.0] startup
+[3.276s] [ext: omni.hydra.engine.stats-1.0.3] startup
+[3.283s] [ext: omni.kit.viewport.legacy_gizmos-1.0.19] startup
+[3.287s] [ext: omni.kit.raycast.query-1.1.0] startup
+[3.294s] [ext: omni.graph.action_core-1.1.7] startup
+[3.301s] [ext: omni.kit.viewport.scene_camera_model-1.0.6] startup
+[3.310s] [ext: omni.graph.image.core-0.6.1] startup
+[3.313s] [ext: omni.kit.widget.viewport-107.1.3] startup
+[3.334s] [ext: omni.kit.viewport.registry-104.0.6] startup
+[3.337s] [ext: omni.usd.metrics.assembler-107.3.1] startup
+[3.345s] [ext: omni.kit.viewport.window-107.2.0] startup
+[3.376s] [ext: omni.kit.viewport.menubar.core-107.2.1] startup
+[3.419s] [ext: omni.graph.image.nodes-1.3.1] startup
+[3.422s] [ext: omni.usd.metrics.assembler.physics-107.3.26] startup
+[3.427s] [ext: omni.warp.core-1.8.2] startup
+[3.613s] [ext: omni.kit.viewport.utility-1.1.2] startup
+[3.615s] [ext: omni.physics.tensors-107.3.26] startup
+[3.628s] [ext: omni.syntheticdata-0.6.13] startup
+[3.666s] [ext: isaacsim.test.docstring-1.1.0] startup
+[3.680s] [ext: isaacsim.core.utils-3.5.1] startup
+[3.690s] [ext: omni.physx.tensors-107.3.26] startup
+[3.694s] [ext: omni.graph.nodes-1.170.10] startup
+[3.708s] [ext: omni.graph.action_nodes-1.50.4] startup
+[3.715s] [ext: omni.kit.primitive.mesh-1.0.17] startup
+[3.730s] [ext: isaacsim.core.simulation_manager-1.4.4] startup
+[6.352s] [ext: omni.graph.ui_nodes-1.50.5] startup
+[6.359s] [ext: omni.graph.action-1.130.0] startup
+[6.361s] [ext: omni.kit.stage_templates-2.0.0] startup
+[6.370s] [ext: isaacsim.core.prims-0.6.1] startup
+[6.412s] [ext: omni.warp-1.8.2] startup
+[6.425s] [ext: omni.videoencoding-0.1.2] startup
+[6.433s] [ext: isaacsim.core.api-4.8.0] startup
+[6.492s] [ext: isaacsim.core.experimental.utils-0.3.0] startup
+[6.503s] [ext: omni.replicator.core-1.12.27] startup
+2026-12-01T04:46:44Z [6,452ms] [Warning] [pxr.Semantics] pxr.Semantics is deprecated - please use Semantics instead
+Warp 1.8.2 initialized:
+   CUDA Toolkit 12.8, Driver 13.5
+   Devices:
+     "cpu"      : "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel"
+     "cuda:0"   : "NVIDIA GeForce RTX 4060 Laptop GPU" (8 GiB, sm_89, mempool enabled)
+   Kernel cache:
+     C:\Users\17690\AppData\Local\NVIDIA\warp\Cache\1.8.2
+2026-12-01T04:46:44Z [6,602ms] [Warning] [omni.graph.core.plugin] Found duplicate of category 'Replicator' - was 'Annotators', adding 'Fabric Reader'
+2026-12-01T04:46:44Z [6,602ms] [Warning] [omni.graph.core.plugin] Category 'Replicator' not accepted on node type 'omni.replicator.core.FabricReader' in extension 'omni.replicator.core'
+2026-12-01T04:46:44Z [6,603ms] [Warning] [omni.replicator.core.scripts.extension] No material configuration file, adding configuration to material settings directly.
+[6.684s] [ext: isaacsim.core.experimental.prims-0.8.1] startup
+[6.746s] [ext: omni.kit.window.extensions-1.4.27] startup
+[6.766s] [ext: isaacsim.core.experimental.objects-0.4.0] startup
+[6.782s] [ext: omni.ui_query-1.1.8] startup
+[6.787s] [ext: omni.kit.manipulator.viewport-107.0.1] startup
+[6.790s] [ext: isaacsim.robot.surface_gripper-3.3.1] startup
+[6.802s] [ext: omni.kit.ui_test-1.3.7] startup
+[6.809s] [ext: omni.graph.visualization.nodes-2.1.3] startup
+[6.829s] [ext: isaacsim.robot_motion.lula-4.0.8] startup
+[6.846s] [ext: isaacsim.core.nodes-3.4.3] startup
+[6.865s] [ext: isaacsim.gui.components-1.2.1] startup
+[6.887s] [ext: isaacsim.robot_motion.motion_generation-8.0.26] startup
+[6.930s] [ext: isaacsim.robot.manipulators-3.3.6] startup
+[6.948s] [ext: isaacsim.core.experimental.materials-0.4.0] startup
+[6.979s] [ext: isaacsim.robot.manipulators.examples-1.1.2] startup
+[6.984s] [ext: isaacsim.cortex.framework-1.0.12] startup
+[6.997s] [ext: isaacsim.cortex.behaviors-2.0.14] startup
+[7.001s] [ext: omni.isaac.cortex.sample_behaviors-2.0.5] startup
+2026-12-01T04:46:44Z [6,931ms] [Warning] [omni.isaac.cortex] omni.isaac.cortex has been deprecated in favor of isaacsim.cortex.framework. Please update your code accordingly.
+2026-12-01T04:46:44Z [6,936ms] [Warning] [omni.isaac.cortex.sample_behaviors] omni.isaac.cortex.sample_behaviors has been deprecated in favor of isaacsim.cortex.behaviors. Please update your code accordingly.
+[7.016s] [ext: omni.kit.widget.zoombar-1.0.6] startup
+[7.031s] [ext: isaacsim.gui.content_browser-0.1.11] startup
+[7.046s] [ext: omni.kit.browser.core-2.3.13] startup
+[7.070s] [ext: omni.kit.widget.stage_icons-1.0.8] startup
+[7.075s] [ext: omni.kit.widget.prompt-1.0.7] startup
+[7.082s] [ext: omni.kit.usd.collect-2.4.5] startup
+[7.091s] [ext: omni.kit.browser.folder.core-1.10.9] startup
+[7.127s] [ext: omni.kit.window.stage-2.6.1] startup
+[7.141s] [ext: omni.kit.usdz_export-1.0.9] startup
+[7.148s] [ext: omni.kit.tool.collect-2.2.18] startup
+[7.161s] [ext: omni.kit.menu.stage-1.2.7] startup
+[7.165s] [ext: omni.kit.tool.asset_importer-4.3.2] startup
+[7.181s] [ext: isaacsim.robot.wheeled_robots-4.0.24] startup
+[7.210s] [ext: isaacsim.examples.browser-0.2.1] startup
+[7.238s] [ext: isaacsim.asset.importer.urdf-2.4.30] startup
+Warp DeprecationWarning: The `warp.sim` module is deprecated and will be removed in v1.10. Please transition to using the forthcoming Newton library instead.
+[7.893s] [ext: omni.isaac.wheeled_robots-3.0.7] startup
+2026-12-01T04:46:45Z [7,820ms] [Warning] [omni.isaac.wheeled_robots] omni.isaac.wheeled_robots has been deprecated in favor of isaacsim.robot.wheeled_robots. Please update your code accordingly.
+2026-12-01T04:46:45Z [7,820ms] [Warning] [omni.isaac.wheeled_robots.controllers] omni.isaac.wheeled_robots has been deprecated in favor of isaacsim.robot.wheeled_robots. Please update your code accordingly.
+2026-12-01T04:46:45Z [7,821ms] [Warning] [omni.isaac.wheeled_robots.controllers.ackermann_controller] omni.isaac.wheeled_robots has been deprecated in favor of isaacsim.robot.wheeled_robots. Please update your code accordingly.
+2026-12-01T04:46:45Z [7,824ms] [Warning] [omni.isaac.wheeled_robots.controllers.differential_controller] omni.isaac.wheeled_robots has been deprecated in favor of isaacsim.robot.wheeled_robots. Please update your code accordingly.
+2026-12-01T04:46:45Z [7,827ms] [Warning] [omni.isaac.wheeled_robots.controllers.holonomic_controller] omni.isaac.wheeled_robots has been deprecated in favor of isaacsim.robot.wheeled_robots. Please update your code accordingly.
+2026-12-01T04:46:45Z [7,829ms] [Warning] [omni.isaac.wheeled_robots.controllers.quintic_path_planner] omni.isaac.wheeled_robots has been deprecated in favor of isaacsim.robot.wheeled_robots. Please update your code accordingly.
+2026-12-01T04:46:45Z [7,830ms] [Warning] [omni.isaac.wheeled_robots.controllers.stanley_control] omni.isaac.wheeled_robots has been deprecated in favor of isaacsim.robot.wheeled_robots. Please update your code accordingly.
+2026-12-01T04:46:45Z [7,831ms] [Warning] [omni.isaac.wheeled_robots.controllers.wheel_base_pose_controller] omni.isaac.wheeled_robots has been deprecated in favor of isaacsim.robot.wheeled_robots. Please update your code accordingly.
+2026-12-01T04:46:45Z [7,831ms] [Warning] [omni.isaac.wheeled_robots.impl] omni.isaac.wheeled_robots has been deprecated in favor of isaacsim.robot.wheeled_robots. Please update your code accordingly.
+2026-12-01T04:46:45Z [7,832ms] [Warning] [omni.isaac.wheeled_robots.robots] omni.isaac.wheeled_robots has been deprecated in favor of isaacsim.robot.wheeled_robots. Please update your code accordingly.
+2026-12-01T04:46:45Z [7,833ms] [Warning] [omni.isaac.wheeled_robots.robots.holonomic_robot_usd_setup] omni.isaac.wheeled_robots has been deprecated in favor of isaacsim.robot.wheeled_robots. Please update your code accordingly.
+2026-12-01T04:46:45Z [7,833ms] [Warning] [omni.isaac.wheeled_robots.robots.wheeled_robot] omni.isaac.wheeled_robots has been deprecated in favor of isaacsim.robot.wheeled_robots. Please update your code accordingly.
+[7.910s] [ext: isaacsim.simulation_app-2.12.2] startup
+[7.913s] [ext: omni.isaac.franka-1.0.7] startup
+2026-12-01T04:46:45Z [7,838ms] [Warning] [omni.isaac.franka] omni.isaac.franka has been deprecated in favor of isaacsim.robot.manipulators.examples.franka. Please update your code accordingly.
+2026-12-01T04:46:45Z [7,839ms] [Warning] [omni.isaac.franka.franka] omni.isaac.franka has been deprecated in favor of isaacsim.robot.manipulators.examples.franka. Please update your code accordingly.
+2026-12-01T04:46:45Z [7,863ms] [Warning] [omni.isaac.franka.kinematics_solver] omni.isaac.franka has been deprecated in favor of isaacsim.robot.manipulators.examples.franka. Please update your code accordingly.
+[7.939s] [ext: omni.isaac.kit-2.0.6] startup
+2026-12-01T04:46:45Z [7,867ms] [Warning] [omni.isaac.kit] omni.isaac.kit has been deprecated in favor of isaacsim.simulation_app. Please update your code accordingly.
+[7.943s] [ext: omni.kit.selection-0.1.6] startup
+[7.947s] [ext: omni.isaac.lula-4.0.6] startup
+2026-12-01T04:46:45Z [7,872ms] [Warning] [omni.isaac.lula] omni.isaac.lula has been deprecated in favor of isaacsim.robot_motion.lula. Please update your code accordingly.
+[7.949s] [ext: isaacsim.robot_motion.lula_test_widget-1.0.12] startup
+[7.954s] [ext: isaacsim.asset.browser-1.3.23] startup
+[8.815s] [ext: omni.kit.viewport.actions-107.0.2] startup
+[8.824s] [ext: isaacsim.gui.menu-2.4.4] startup
+[8.841s] [ext: omni.isaac.manipulators-3.0.7] startup
+2026-12-01T04:46:46Z [8,767ms] [Warning] [omni.isaac.manipulators] omni.isaac.manipulators has been deprecated in favor of isaacsim.robot.manipulators. Please update your code accordingly.
+2026-12-01T04:46:46Z [8,768ms] [Warning] [omni.isaac.manipulators.controllers] omni.isaac.manipulators has been deprecated in favor of isaacsim.robot.manipulators. Please update your code accordingly.
+2026-12-01T04:46:46Z [8,770ms] [Warning] [omni.isaac.manipulators.controllers.pick_place_controller] omni.isaac.manipulators has been deprecated in favor of isaacsim.robot.manipulators. Please update your code accordingly.
+2026-12-01T04:46:46Z [8,773ms] [Warning] [omni.isaac.manipulators.controllers.stacking_controller] omni.isaac.manipulators has been deprecated in favor of isaacsim.robot.manipulators. Please update your code accordingly.
+2026-12-01T04:46:46Z [8,773ms] [Warning] [omni.isaac.manipulators.grippers] omni.isaac.manipulators has been deprecated in favor of isaacsim.robot.manipulators. Please update your code accordingly.
+2026-12-01T04:46:46Z [8,774ms] [Warning] [omni.isaac.manipulators.grippers.gripper] omni.isaac.manipulators has been deprecated in favor of isaacsim.robot.manipulators. Please update your code accordingly.
+2026-12-01T04:46:46Z [8,775ms] [Warning] [omni.isaac.manipulators.grippers.parallel_gripper] omni.isaac.manipulators has been deprecated in favor of isaacsim.robot.manipulators. Please update your code accordingly.
+2026-12-01T04:46:46Z [8,775ms] [Warning] [omni.isaac.manipulators.grippers.surface_gripper] omni.isaac.manipulators has been deprecated in favor of isaacsim.robot.manipulators. Please update your code accordingly.
+2026-12-01T04:46:46Z [8,776ms] [Warning] [omni.isaac.manipulators.manipulators] omni.isaac.manipulators has been deprecated in favor of isaacsim.robot.manipulators. Please update your code accordingly.
+2026-12-01T04:46:46Z [8,777ms] [Warning] [omni.isaac.manipulators.manipulators.single_manipulator] omni.isaac.manipulators has been deprecated in favor of isaacsim.robot.manipulators. Please update your code accordingly.
+[8.854s] [ext: omni.isaac.lula_test_widget-1.0.6] startup
+2026-12-01T04:46:46Z [8,780ms] [Warning] [omni.isaac.lula_test_widget] omni.isaac.lula_test_widget has been deprecated in favor of isaacsim.robot_motion.lula_test_widget. Please update your code accordingly.
+[8.856s] [ext: omni.isaac.asset_browser-1.0.6] startup
+2026-12-01T04:46:46Z [8,783ms] [Warning] [omni.isaac.asset_browser] omni.isaac.asset_browser has been deprecated in favor of isaacsim.asset.browser. Please update your code accordingly.
+[8.861s] [ext: omni.kit.viewport.menubar.display-107.0.3] startup
+[8.867s] [ext: omni.isaac.menu-1.0.6] startup
+2026-12-01T04:46:46Z [8,792ms] [Warning] [omni.isaac.menu] omni.isaac.menu has been deprecated in favor of isaacsim.gui.menu. Please update your code accordingly.
+[8.870s] [ext: omni.isaac.motion_generation-8.0.7] startup
+2026-12-01T04:46:46Z [8,795ms] [Warning] [omni.isaac.motion_generation] omni.isaac.motion_generation has been deprecated in favor of isaacsim.robot_motion.motion_generation. Please update your code accordingly.
+2026-12-01T04:46:46Z [8,797ms] [Warning] [omni.isaac.motion_generation.articulation_kinematics_solver] omni.isaac.motion_generation has been deprecated in favor of isaacsim.robot_motion.motion_generation. Please update your code accordingly.
+2026-12-01T04:46:46Z [8,798ms] [Warning] [omni.isaac.motion_generation.articulation_motion_policy] omni.isaac.motion_generation has been deprecated in favor of isaacsim.robot_motion.motion_generation. Please update your code accordingly.
+2026-12-01T04:46:46Z [8,799ms] [Warning] [omni.isaac.motion_generation.articulation_trajectory] omni.isaac.motion_generation has been deprecated in favor of isaacsim.robot_motion.motion_generation. Please update your code accordingly.
+2026-12-01T04:46:46Z [8,800ms] [Warning] [omni.isaac.motion_generation.kinematics_interface] omni.isaac.motion_generation has been deprecated in favor of isaacsim.robot_motion.motion_generation. Please update your code accordingly.
+2026-12-01T04:46:46Z [8,800ms] [Warning] [omni.isaac.motion_generation.lula] omni.isaac.motion_generation has been deprecated in favor of isaacsim.robot_motion.motion_generation. Please update your code accordingly.
+2026-12-01T04:46:46Z [8,801ms] [Warning] [omni.isaac.motion_generation.lula.kinematics] omni.isaac.motion_generation has been deprecated in favor of isaacsim.robot_motion.motion_generation. Please update your code accordingly.
+2026-12-01T04:46:46Z [8,802ms] [Warning] [omni.isaac.motion_generation.lula.motion_policies] omni.isaac.motion_generation has been deprecated in favor of isaacsim.robot_motion.motion_generation. Please update your code accordingly.
+2026-12-01T04:46:46Z [8,802ms] [Warning] [omni.isaac.motion_generation.lula.path_planners] omni.isaac.motion_generation has been deprecated in favor of isaacsim.robot_motion.motion_generation. Please update your code accordingly.
+2026-12-01T04:46:46Z [8,803ms] [Warning] [omni.isaac.motion_generation.lula.trajectory_generator] omni.isaac.motion_generation has been deprecated in favor of isaacsim.robot_motion.motion_generation. Please update your code accordingly.
+2026-12-01T04:46:46Z [8,803ms] [Warning] [omni.isaac.motion_generation.motion_policy_controller] omni.isaac.motion_generation has been deprecated in favor of isaacsim.robot_motion.motion_generation. Please update your code accordingly.
+2026-12-01T04:46:46Z [8,804ms] [Warning] [omni.isaac.motion_generation.motion_policy_interface] omni.isaac.motion_generation has been deprecated in favor of isaacsim.robot_motion.motion_generation. Please update your code accordingly.
+2026-12-01T04:46:46Z [8,805ms] [Warning] [omni.isaac.motion_generation.path_planner_visualizer] omni.isaac.motion_generation has been deprecated in favor of isaacsim.robot_motion.motion_generation. Please update your code accordingly.
+2026-12-01T04:46:46Z [8,806ms] [Warning] [omni.isaac.motion_generation.path_planning_interface] omni.isaac.motion_generation has been deprecated in favor of isaacsim.robot_motion.motion_generation. Please update your code accordingly.
+2026-12-01T04:46:46Z [8,806ms] [Warning] [omni.isaac.motion_generation.trajectory] omni.isaac.motion_generation has been deprecated in favor of isaacsim.robot_motion.motion_generation. Please update your code accordingly.
+2026-12-01T04:46:46Z [8,807ms] [Warning] [omni.isaac.motion_generation.world_interface] omni.isaac.motion_generation has been deprecated in favor of isaacsim.robot_motion.motion_generation. Please update your code accordingly.
+[8.884s] [ext: omni.isaac.assets_check-0.3.13] startup
+2026-12-01T04:46:46Z [8,810ms] [Warning] [omni.isaac.assets_check] omni.isaac.assets_check has been deprecated in favor of isaacsim.asset.browser. Please update your code accordingly.
+[8.886s] [ext: isaacsim.gui.sensors.icon-2.0.3] startup
+[8.938s] [ext: isaacsim.asset.importer.mjcf-2.5.13] startup
+[8.950s] [ext: omni.sensors.nv.common-3.0.0] startup
+[8.972s] [ext: isaacsim.sensors.physics-0.4.3] startup
+[8.994s] [ext: omni.sensors.net-1.0.0] startup
+[9.014s] [ext: omni.isaac.nucleus-1.0.6] startup
+2026-12-01T04:46:46Z [8,939ms] [Warning] [omni.isaac.nucleus] omni.isaac.nucleus has been deprecated in favor of isaacsim.storage.native. Please update your code accordingly.
+2026-12-01T04:46:46Z [8,940ms] [Warning] [omni.isaac.nucleus.nucleus] omni.isaac.nucleus.nucleus has been deprecated in favor of isaacsim.storage.native. Please update your code accordingly.
+2026-12-01T04:46:46Z [8,940ms] [Warning] [omni.ext._impl._internal] Found class `Extension` derived from `omni.ext.IExt` in module: 'omni.isaac.nucleus', but it was imported from other extension: 'd:/isaacsim5/env/lib/site-packages/isaacsim/exts/isaacsim.storage.native/isaacsim/storage/native/impl/extension.py', which is not a subpath to: 'd:\isaacsim5\env\lib\site-packages\isaacsim\extsdeprecated\omni.isaac.nucleus'. Do not import `IExt` derived class from other extension in your public namespace.
+[9.017s] [ext: omni.sensors.nv.materials-2.0.0] startup
+[9.039s] [ext: isaacsim.robot.policy.examples-4.1.11] startup
+[9.043s] [ext: omni.sensors.nv.wpm-3.0.0] startup
+[9.050s] [ext: omni.sensors.nv.lidar-3.0.0] startup
+[9.064s] [ext: isaacsim.util.debug_draw-3.1.0] startup
+[9.072s] [ext: omni.sensors.nv.radar-3.0.0] startup
+[9.093s] [ext: omni.sensors.nv.ids-2.0.0] startup
+[9.099s] [ext: isaacsim.core.cloner-1.4.10] startup
+[9.104s] [ext: isaacsim.sensors.physx-2.3.2] startup
+[9.113s] [ext: isaacsim.sensors.rtx-15.8.4] startup
+[9.130s] [ext: isaacsim.sensors.camera-1.3.6] startup
+[9.145s] [ext: omni.isaac.quadruped-3.0.7] startup
+2026-12-01T04:46:46Z [9,071ms] [Warning] [omni.isaac.quadruped] omni.isaac.quadruped has been deprecated in favor of isaacsim.robot.policy.examples. Please update your code accordingly.
+[9.148s] [ext: omni.isaac.cloner-1.0.7] startup
+2026-12-01T04:46:46Z [9,075ms] [Warning] [omni.isaac.cloner] omni.isaac.cloner has been deprecated in favor of isaacsim.core.cloner. Please update your code accordingly.
+[9.155s] [ext: omni.isaac.range_sensor-4.0.6] startup
+2026-12-01T04:46:46Z [9,082ms] [Warning] [omni.isaac.range_sensor] omni.isaac.range_sensor has been deprecated in favor of isaacsim.sensors.physx. Please update your code accordingly.
+2026-12-01T04:46:46Z [9,082ms] [Warning] [omni.isaac.range_sensor.commands] omni.isaac.range_sensor.commands has been deprecated in favor of isaacsim.sensors.physx.commands. Please update your code accordingly.
+[9.159s] [ext: omni.isaac.sensor-13.0.7] startup
+2026-12-01T04:46:46Z [9,086ms] [Warning] [omni.isaac.sensor] omni.isaac.sensor has been deprecated in favor of isaacsim.sensors.camera, isaacsim.sensors.physics, isaacsim.sensors.physx, and isaacsim.sensors.rtx. Please update your code accordingly.
+2026-12-01T04:46:46Z [9,087ms] [Warning] [omni.isaac.sensor.camera] omni.isaac.sensor.camera has been deprecated in favor of isaacsim.sensors.camera.camera. Please update your code accordingly.
+2026-12-01T04:46:46Z [9,088ms] [Warning] [omni.isaac.sensor.camera_view] omni.isaac.sensor.camera_view has been deprecated in favor of isaacsim.sensors.camera.camera_view. Please update your code accordingly.
+2026-12-01T04:46:46Z [9,089ms] [Warning] [omni.isaac.sensor.commands] omni.isaac.sensor.commands has been deprecated in favor of isaacsim.sensors.physics.commands, isaacsim.sensors.physx.commands, and isaacsim.sensors.rtx.commands. Please update your code accordingly.
+2026-12-01T04:46:46Z [9,089ms] [Warning] [omni.isaac.sensor.contact_sensor] omni.isaac.sensor.contact_sensor has been deprecated in favor of isaacsim.sensors.physics.contact_sensor. Please update your code accordingly.
+2026-12-01T04:46:46Z [9,090ms] [Warning] [omni.isaac.sensor.imu_sensor] omni.isaac.sensor.imu_sensor has been deprecated in favor of isaacsim.sensors.physics.imu_sensor. Please update your code accordingly.
+2026-12-01T04:46:46Z [9,091ms] [Warning] [omni.isaac.sensor.lidar_rtx] omni.isaac.sensor.lidar_rtx has been deprecated in favor of isaacsim.sensors.rtx.lidar_rtx. Please update your code accordingly.
+2026-12-01T04:46:46Z [9,091ms] [Warning] [omni.isaac.sensor.rotating_lidar_physX] omni.isaac.sensor.imu_sensor has been deprecated in favor of isaacsim.sensors.physix.rotating_lidar_physX. Please update your code accordingly.
+2026-12-01T04:46:46Z [9,094ms] [Warning] [omni.isaac.sensor.scripts.samples.contact_sensor] omni.isaac.sensor.scripts.samples.contact_sensor has been deprecated in favor of isaacsim.sensors.physics.scripts.samples.contact_sensor. Please update your code accordingly.
+2026-12-01T04:46:46Z [9,095ms] [Warning] [omni.isaac.sensor.scripts.samples.imu_sensor] omni.isaac.sensor.scripts.samples.imu_sensor has been deprecated in favor of isaacsim.sensors.physics.scripts.samples.imu_sensor. Please update your code accordingly.
+2026-12-01T04:46:46Z [9,095ms] [Warning] [omni.isaac.sensor.scripts.samples.lightbeam_sensor] omni.isaac.sensor.scripts.samples.lightbeam_sensor has been deprecated in favor of isaacsim.sensors.physx.scripts.samples.lightbeam_sensor. Please update your code accordingly.
+[9.172s] [ext: omni.kit.menu.create-2.0.1] startup
+[9.181s] [ext: omni.kit.widget.toolbar-2.0.1] startup
+[9.206s] [ext: omni.kit.manipulator.transform-107.0.0] startup
+[9.218s] [ext: omni.isaac.core-4.0.7] startup
+2026-12-01T04:46:46Z [9,144ms] [Warning] [omni.isaac.core.physics_context.physics_context] omni.isaac.core.physics_context.physics_context has been deprecated in favor of isaacsim.core.api.physics_context.physics_context. Please update your code accordingly.
+2026-12-01T04:46:46Z [9,146ms] [Warning] [omni.isaac.core.simulation_context.simulation_context] omni.isaac.core.simulation_context.simulation_context has been deprecated in favor of isaacsim.core.api.simulation_context.simulation_context. Please update your code accordingly.
+2026-12-01T04:46:46Z [9,147ms] [Warning] [omni.isaac.core.world.world] omni.isaac.core.world.world has been deprecated in favor of isaacsim.core.api.world.world. Please update your code accordingly.
+2026-12-01T04:46:46Z [9,147ms] [Warning] [omni.isaac.core] omni.isaac.core has been deprecated in favor of isaacsim.core.api. Please update your code accordingly.
+[9.224s] [ext: omni.kit.scripting-107.3.2] startup
+[9.238s] [ext: omni.kit.manipulator.tool.snap-1.5.13] startup
+[9.252s] [ext: omni.kit.manipulator.selector-1.1.3] startup
+[9.257s] [ext: isaacsim.app.about-2.0.11] startup
+[9.265s] [ext: isaacsim.replicator.behavior-1.1.16] startup
+[9.268s] [ext: omni.kit.viewport.manipulator.transform-107.0.4] startup
+[9.273s] [ext: omni.isaac.window.about-2.0.7] startup
+2026-12-01T04:46:46Z [9,206ms] [Warning] [omni.isaac.window.about] omni.isaac.window.about has been deprecated in favor of isaacsim.app.about. Please update your code accordingly.
+2026-12-01T04:46:46Z [9,206ms] [Warning] [omni.isaac.window.about.about] omni.isaac.window.about.about has been deprecated in favor of isaacsim.app.about.about. Please update your code accordingly.
+[9.284s] [ext: omni.fabric.commands-1.1.6] startup
+[9.291s] [ext: omni.kit.manipulator.prim.core-107.0.8] startup
+[9.308s] [ext: omni.kit.property.audio-1.0.16] startup
+[9.313s] [ext: omni.kit.property.camera-1.0.10] startup
+[9.316s] [ext: omni.kit.property.geometry-2.0.4] startup
+[9.323s] [ext: omni.hydra.scene_api-0.1.2] startup
+[9.327s] [ext: omni.kit.property.light-1.0.12] startup
+[9.343s] [ext: omni.kit.manipulator.prim.fabric-107.0.4] startup
+[9.348s] [ext: omni.kit.manipulator.prim.usd-107.0.3] startup
+[9.352s] [ext: omni.kit.property.material-1.11.9] startup
+[9.375s] [ext: omni.kit.property.render-1.2.1] startup
+[9.378s] [ext: omni.kit.property.transform-1.5.13] startup
+[9.388s] [ext: isaacsim.gui.property-1.1.3] startup
+[9.394s] [ext: omni.kit.manipulator.camera-106.0.4] startup
+[9.406s] [ext: omni.kit.manipulator.prim-107.0.0] startup
+[9.407s] [ext: omni.isaac.surface_gripper-2.0.6] startup
+2026-12-01T04:46:47Z [9,332ms] [Warning] [omni.isaac.surface_gripper] omni.isaac.surface_gripper has been deprecated in favor of isaacsim.robot.surface_gripper. Please update your code accordingly.
+2026-12-01T04:46:47Z [9,333ms] [Warning] [omni.ext._impl._internal] Found class `Extension` derived from `omni.ext.IExt` in module: 'omni.isaac.surface_gripper', but it was imported from other extension: 'd:/isaacsim5/env/lib/site-packages/isaacsim/exts/isaacsim.robot.surface_gripper/isaacsim/robot/surface_gripper/impl/extension.py', which is not a subpath to: 'd:\isaacsim5\env\lib\site-packages\isaacsim\extsdeprecated\omni.isaac.surface_gripper'. Do not import `IExt` derived class from other extension in your public namespace.
+[9.410s] [ext: omni.kit.manipulator.selection-106.0.1] startup
+[9.419s] [ext: omni.kit.property.bundle-1.4.1] startup
+[9.423s] [ext: omni.kit.property.isaac-1.0.6] startup
+2026-12-01T04:46:47Z [9,350ms] [Warning] [omni.kit.property.isaac] omni.kit.property.isaac has been deprecated in favor of isaacsim.gui.property. Please update your code accordingly.
+2026-12-01T04:46:47Z [9,351ms] [Warning] [omni.kit.property.isaac.widgets] omni.kit.property.isaac.widgets has been deprecated in favor of isaacsim.gui.property.widgets. Please update your code accordingly.
+[9.427s] [ext: omni.isaac.universal_robots-1.0.6] startup
+2026-12-01T04:46:47Z [9,354ms] [Warning] [omni.isaac.universal_robots] omni.isaac.universal_robots has been deprecated in favor of isaacsim.robot.manipulators.examples.universal_robots. Please update your code accordingly.
+2026-12-01T04:46:47Z [9,355ms] [Warning] [omni.isaac.universal_robots.kinematics_solver] omni.isaac.franka has been deprecated in favor of isaacsim.robot.manipulators.examples.universal_robots. Please update your code accordingly.
+2026-12-01T04:46:47Z [9,359ms] [Warning] [omni.isaac.universal_robots.ur10] omni.isaac.franka has been deprecated in favor of isaacsim.robot.manipulators.examples.universal_robots. Please update your code accordingly.
+[9.436s] [ext: omni.isaac.core_nodes-2.0.6] startup
+2026-12-01T04:46:47Z [9,365ms] [Warning] [omni.isaac.core_nodes] omni.isaac.core_nodes has been deprecated in favor of isaacsim.core.nodes. Please update your code accordingly.
+[9.442s] [ext: omni.kit.viewport.menubar.camera-107.0.6] startup
+[9.460s] [ext: omni.kit.viewport.menubar.lighting-107.3.1] startup
+[9.468s] [ext: isaacsim.replicator.writers-1.0.17] startup
+[9.509s] [ext: omni.kit.viewport.menubar.render-107.0.10] startup
+[9.520s] [ext: omni.kit.viewport.menubar.settings-107.0.3] startup
+[9.534s] [ext: omni.kit.window.console-1.1.4] startup
+[9.548s] [ext: isaacsim.replicator.domain_randomization-1.0.16] startup
+[9.560s] [ext: isaacsim.replicator.examples-1.3.6] startup
+[9.566s] [ext: omni.ocio-0.1.1] startup
+[9.573s] [ext: omni.rtx.window.settings-0.6.19] startup
+[9.594s] [ext: omni.kit.window.status_bar-0.1.9] startup
+[9.605s] [ext: omni.kit.window.toolbar-2.0.0] startup
+[9.613s] [ext: omni.replicator.isaac-2.0.8] startup
+2026-12-01T04:46:47Z [9,540ms] [Warning] [omni.replicator.isaac] omni.replicator.isaac has been deprecated in favor of isaacsim.replicator.domain_randomization, isaacsim.replicator.examples, isaacsim.replicator.writers. Please update your code accordingly.
+[9.619s] [ext: omni.replicator.replicator_yaml-2.0.11] startup
+[9.672s] [ext: omni.rtx.settings.core-0.6.5] startup
+[9.689s] [ext: omni.usd.metrics.assembler.ui-107.3.1] startup
+[9.709s] [ext: omni.isaac.utils-2.0.6] startup
+[9.719s] [ext: semantics.schema.editor-2.0.2] startup
+[9.734s] [ext: omni.kit.ui.actions-1.0.5] startup
+[9.739s] [ext: semantics.schema.property-2.0.1] startup
+[9.746s] [ext: omni.isaac.version-2.0.7] startup
+2026-12-01T04:46:47Z [9,672ms] [Warning] [omni.isaac.version] omni.isaac.version has been deprecated in favor of isaacsim.core.version. Please update your code accordingly.
+[9.750s] [ext: omni.isaac.cortex-1.0.5] startup
+[9.750s] [ext: omni.anim.curve.core-1.3.1] startup
+[9.773s] [ext: isaacsim.core.throttling-2.2.2] startup
+[9.779s] [ext: omni.kit.menu.common-2.0.1] startup
+[9.785s] [ext: isaacsim.exp.base-5.1.0] startup
+[9.786s] [ext: isaacsim.exp.base.python-5.1.0] startup
+[9.792s] Simulation App Starting
+2026-12-01T04:46:47Z [10,222ms] [Warning] [omni.fabric.plugin] Warning: attribute overrideClipRange not found for bucket id 9
+
+[10.321s] app ready
+[12.463s] Simulation App Startup Complete
+任务文件=tasks_v01.4_seed0.json  suite=v01.4  seed=0  →  场景=assets/scenes/biolab_main_v09.usda
+2026-12-01T04:46:52Z [14,550ms] [Warning] [omni.usd] Warning: in _ReportErrors at line 3172 of C:\g\201060795\USD\pxr\usd\usd\stage.cpp -- In </World/TaskArea/Stations/CentriMini/body/body/visuals/body_visual_0.material:binding>: The relationship target </Instrument/Looks/material_body_0> from </visuals/body/body_visual_0.material:binding> in layer @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/instruments/configuration/centrifuge_tiangen_tgear_mini_base.usd@ refers to a path outside the scope of the reference from </World/TaskArea/Stations/CentriMini/body/body/visuals>.  Ignoring. (getting targets for relationship </World/TaskArea/Stations/CentriMini/body/body/visuals/body_visual_0.material:binding> on stage @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/scenes/biolab_main_v09.usda@ <000001D99F42E240>)
+
+2026-12-01T04:46:52Z [14,551ms] [Warning] [omni.usd] Warning: in _ReportErrors at line 3172 of C:\g\201060795\USD\pxr\usd\usd\stage.cpp -- In </World/TaskArea/Stations/CentriMini/body/body/visuals/body_visual_1.material:binding>: The relationship target </Instrument/Looks/material_body_1> from </visuals/body/body_visual_1.material:binding> in layer @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/instruments/configuration/centrifuge_tiangen_tgear_mini_base.usd@ refers to a path outside the scope of the reference from </World/TaskArea/Stations/CentriMini/body/body/visuals>.  Ignoring. (getting targets for relationship </World/TaskArea/Stations/CentriMini/body/body/visuals/body_visual_1.material:binding> on stage @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/scenes/biolab_main_v09.usda@ <000001D99F42E240>)
+
+2026-12-01T04:46:52Z [14,552ms] [Warning] [omni.usd] Warning: in _ReportErrors at line 3172 of C:\g\201060795\USD\pxr\usd\usd\stage.cpp -- In </World/TaskArea/Stations/CentriMini/body/body/visuals/body_visual_2.material:binding>: The relationship target </Instrument/Looks/material_body_2> from </visuals/body/body_visual_2.material:binding> in layer @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/instruments/configuration/centrifuge_tiangen_tgear_mini_base.usd@ refers to a path outside the scope of the reference from </World/TaskArea/Stations/CentriMini/body/body/visuals>.  Ignoring. (getting targets for relationship </World/TaskArea/Stations/CentriMini/body/body/visuals/body_visual_2.material:binding> on stage @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/scenes/biolab_main_v09.usda@ <000001D99F42E240>)
+
+2026-12-01T04:46:52Z [14,552ms] [Warning] [omni.usd] Warning: in _ReportErrors at line 3172 of C:\g\201060795\USD\pxr\usd\usd\stage.cpp -- In </World/TaskArea/Stations/CentriMini/body/body/visuals/body_visual_3.material:binding>: The relationship target </Instrument/Looks/material_body_3> from </visuals/body/body_visual_3.material:binding> in layer @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/instruments/configuration/centrifuge_tiangen_tgear_mini_base.usd@ refers to a path outside the scope of the reference from </World/TaskArea/Stations/CentriMini/body/body/visuals>.  Ignoring. (getting targets for relationship </World/TaskArea/Stations/CentriMini/body/body/visuals/body_visual_3.material:binding> on stage @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/scenes/biolab_main_v09.usda@ <000001D99F42E240>)
+
+2026-12-01T04:46:52Z [14,553ms] [Warning] [omni.usd] Warning: in _ReportErrors at line 3172 of C:\g\201060795\USD\pxr\usd\usd\stage.cpp -- In </World/TaskArea/Stations/CentriMini/body/body/visuals/body_visual_4.material:binding>: The relationship target </Instrument/Looks/material_body_4> from </visuals/body/body_visual_4.material:binding> in layer @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/instruments/configuration/centrifuge_tiangen_tgear_mini_base.usd@ refers to a path outside the scope of the reference from </World/TaskArea/Stations/CentriMini/body/body/visuals>.  Ignoring. (getting targets for relationship </World/TaskArea/Stations/CentriMini/body/body/visuals/body_visual_4.material:binding> on stage @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/scenes/biolab_main_v09.usda@ <000001D99F42E240>)
+
+2026-12-01T04:46:52Z [14,554ms] [Warning] [omni.usd] Warning: in _ReportErrors at line 3172 of C:\g\201060795\USD\pxr\usd\usd\stage.cpp -- In </World/TaskArea/Stations/CentriMini/body/body/visuals/body_inertia.material:binding>: The relationship target </Instrument/Looks/material_rgba> from </visuals/body/body_inertia.material:binding> in layer @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/instruments/configuration/centrifuge_tiangen_tgear_mini_base.usd@ refers to a path outside the scope of the reference from </World/TaskArea/Stations/CentriMini/body/body/visuals>.  Ignoring. (getting targets for relationship </World/TaskArea/Stations/CentriMini/body/body/visuals/body_inertia.material:binding> on stage @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/scenes/biolab_main_v09.usda@ <000001D99F42E240>)
+
+2026-12-01T04:46:52Z [14,556ms] [Warning] [omni.usd] Warning: in _ReportErrors at line 3172 of C:\g\201060795\USD\pxr\usd\usd\stage.cpp -- In </World/TaskArea/Stations/CentriMini/body/lid/visuals/lid_visual_0.material:binding>: The relationship target </Instrument/Looks/material_lid_0> from </visuals/lid/lid_visual_0.material:binding> in layer @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/instruments/configuration/centrifuge_tiangen_tgear_mini_base.usd@ refers to a path outside the scope of the reference from </World/TaskArea/Stations/CentriMini/body/lid/visuals>.  Ignoring. (getting targets for relationship </World/TaskArea/Stations/CentriMini/body/lid/visuals/lid_visual_0.material:binding> on stage @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/scenes/biolab_main_v09.usda@ <000001D99F42E240>)
+
+2026-12-01T04:46:52Z [14,557ms] [Warning] [omni.usd] Warning: in _ReportErrors at line 3172 of C:\g\201060795\USD\pxr\usd\usd\stage.cpp -- In </World/TaskArea/Stations/CentriMini/body/lid/visuals/lid_inertia.material:binding>: The relationship target </Instrument/Looks/material_rgba> from </visuals/lid/lid_inertia.material:binding> in layer @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/instruments/configuration/centrifuge_tiangen_tgear_mini_base.usd@ refers to a path outside the scope of the reference from </World/TaskArea/Stations/CentriMini/body/lid/visuals>.  Ignoring. (getting targets for relationship </World/TaskArea/Stations/CentriMini/body/lid/visuals/lid_inertia.material:binding> on stage @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/scenes/biolab_main_v09.usda@ <000001D99F42E240>)
+
+2026-12-01T04:46:52Z [14,559ms] [Warning] [omni.usd] Warning: in _ReportErrors at line 3172 of C:\g\201060795\USD\pxr\usd\usd\stage.cpp -- In </World/TaskArea/Stations/CentriMini/body/rotor/visuals/rotor_visual_0.material:binding>: The relationship target </Instrument/Looks/material_body_4> from </visuals/rotor/rotor_visual_0.material:binding> in layer @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/instruments/configuration/centrifuge_tiangen_tgear_mini_base.usd@ refers to a path outside the scope of the reference from </World/TaskArea/Stations/CentriMini/body/rotor/visuals>.  Ignoring. (getting targets for relationship </World/TaskArea/Stations/CentriMini/body/rotor/visuals/rotor_visual_0.material:binding> on stage @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/scenes/biolab_main_v09.usda@ <000001D99F42E240>)
+
+2026-12-01T04:46:52Z [14,560ms] [Warning] [omni.usd] Warning: in _ReportErrors at line 3172 of C:\g\201060795\USD\pxr\usd\usd\stage.cpp -- In </World/TaskArea/Stations/CentriMini/body/rotor/visuals/rotor_inertia.material:binding>: The relationship target </Instrument/Looks/material_rgba> from </visuals/rotor/rotor_inertia.material:binding> in layer @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/instruments/configuration/centrifuge_tiangen_tgear_mini_base.usd@ refers to a path outside the scope of the reference from </World/TaskArea/Stations/CentriMini/body/rotor/visuals>.  Ignoring. (getting targets for relationship </World/TaskArea/Stations/CentriMini/body/rotor/visuals/rotor_inertia.material:binding> on stage @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/scenes/biolab_main_v09.usda@ <000001D99F42E240>)
+
+2026-12-01T04:46:52Z [14,562ms] [Warning] [omni.usd] Warning: in _ReportErrors at line 3172 of C:\g\201060795\USD\pxr\usd\usd\stage.cpp -- In </World/TaskArea/Stations/ThermalCycler/body/body/visuals/body_visual_0.material:binding>: The relationship target </Instrument/Looks/material_body_0> from </visuals/body/body_visual_0.material:binding> in layer @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/instruments/configuration/thermal_cycler_biorad_c1000_base.usd@ refers to a path outside the scope of the reference from </World/TaskArea/Stations/ThermalCycler/body/body/visuals>.  Ignoring. (getting targets for relationship </World/TaskArea/Stations/ThermalCycler/body/body/visuals/body_visual_0.material:binding> on stage @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/scenes/biolab_main_v09.usda@ <000001D99F42E240>)
+
+2026-12-01T04:46:52Z [14,562ms] [Warning] [omni.usd] Warning: in _ReportErrors at line 3172 of C:\g\201060795\USD\pxr\usd\usd\stage.cpp -- In </World/TaskArea/Stations/ThermalCycler/body/body/visuals/body_visual_1.material:binding>: The relationship target </Instrument/Looks/material_body_1> from </visuals/body/body_visual_1.material:binding> in layer @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/instruments/configuration/thermal_cycler_biorad_c1000_base.usd@ refers to a path outside the scope of the reference from </World/TaskArea/Stations/ThermalCycler/body/body/visuals>.  Ignoring. (getting targets for relationship </World/TaskArea/Stations/ThermalCycler/body/body/visuals/body_visual_1.material:binding> on stage @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/scenes/biolab_main_v09.usda@ <000001D99F42E240>)
+
+2026-12-01T04:46:52Z [14,563ms] [Warning] [omni.usd] Warning: in _ReportErrors at line 3172 of C:\g\201060795\USD\pxr\usd\usd\stage.cpp -- In </World/TaskArea/Stations/ThermalCycler/body/body/visuals/body_visual_2.material:binding>: The relationship target </Instrument/Looks/material_body_2> from </visuals/body/body_visual_2.material:binding> in layer @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/instruments/configuration/thermal_cycler_biorad_c1000_base.usd@ refers to a path outside the scope of the reference from </World/TaskArea/Stations/ThermalCycler/body/body/visuals>.  Ignoring. (getting targets for relationship </World/TaskArea/Stations/ThermalCycler/body/body/visuals/body_visual_2.material:binding> on stage @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/scenes/biolab_main_v09.usda@ <000001D99F42E240>)
+
+2026-12-01T04:46:52Z [14,563ms] [Warning] [omni.usd] Warning: in _ReportErrors at line 3172 of C:\g\201060795\USD\pxr\usd\usd\stage.cpp -- In </World/TaskArea/Stations/ThermalCycler/body/body/visuals/body_visual_3.material:binding>: The relationship target </Instrument/Looks/material_body_3> from </visuals/body/body_visual_3.material:binding> in layer @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/instruments/configuration/thermal_cycler_biorad_c1000_base.usd@ refers to a path outside the scope of the reference from </World/TaskArea/Stations/ThermalCycler/body/body/visuals>.  Ignoring. (getting targets for relationship </World/TaskArea/Stations/ThermalCycler/body/body/visuals/body_visual_3.material:binding> on stage @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/scenes/biolab_main_v09.usda@ <000001D99F42E240>)
+
+2026-12-01T04:46:52Z [14,564ms] [Warning] [omni.usd] Warning: in _ReportErrors at line 3172 of C:\g\201060795\USD\pxr\usd\usd\stage.cpp -- In </World/TaskArea/Stations/ThermalCycler/body/body/visuals/body_inertia.material:binding>: The relationship target </Instrument/Looks/material_rgba> from </visuals/body/body_inertia.material:binding> in layer @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/instruments/configuration/thermal_cycler_biorad_c1000_base.usd@ refers to a path outside the scope of the reference from </World/TaskArea/Stations/ThermalCycler/body/body/visuals>.  Ignoring. (getting targets for relationship </World/TaskArea/Stations/ThermalCycler/body/body/visuals/body_inertia.material:binding> on stage @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/scenes/biolab_main_v09.usda@ <000001D99F42E240>)
+
+2026-12-01T04:46:52Z [14,566ms] [Warning] [omni.usd] Warning: in _ReportErrors at line 3172 of C:\g\201060795\USD\pxr\usd\usd\stage.cpp -- In </World/TaskArea/Stations/ThermalCycler/body/lid/visuals/lid_visual_0.material:binding>: The relationship target </Instrument/Looks/material_body_2> from </visuals/lid/lid_visual_0.material:binding> in layer @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/instruments/configuration/thermal_cycler_biorad_c1000_base.usd@ refers to a path outside the scope of the reference from </World/TaskArea/Stations/ThermalCycler/body/lid/visuals>.  Ignoring. (getting targets for relationship </World/TaskArea/Stations/ThermalCycler/body/lid/visuals/lid_visual_0.material:binding> on stage @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/scenes/biolab_main_v09.usda@ <000001D99F42E240>)
+
+2026-12-01T04:46:52Z [14,567ms] [Warning] [omni.usd] Warning: in _ReportErrors at line 3172 of C:\g\201060795\USD\pxr\usd\usd\stage.cpp -- In </World/TaskArea/Stations/ThermalCycler/body/lid/visuals/lid_visual_1.material:binding>: The relationship target </Instrument/Looks/material_body_0> from </visuals/lid/lid_visual_1.material:binding> in layer @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/instruments/configuration/thermal_cycler_biorad_c1000_base.usd@ refers to a path outside the scope of the reference from </World/TaskArea/Stations/ThermalCycler/body/lid/visuals>.  Ignoring. (getting targets for relationship </World/TaskArea/Stations/ThermalCycler/body/lid/visuals/lid_visual_1.material:binding> on stage @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/scenes/biolab_main_v09.usda@ <000001D99F42E240>)
+
+2026-12-01T04:46:52Z [14,568ms] [Warning] [omni.usd] Warning: in _ReportErrors at line 3172 of C:\g\201060795\USD\pxr\usd\usd\stage.cpp -- In </World/TaskArea/Stations/ThermalCycler/body/lid/visuals/lid_inertia.material:binding>: The relationship target </Instrument/Looks/material_rgba> from </visuals/lid/lid_inertia.material:binding> in layer @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/instruments/configuration/thermal_cycler_biorad_c1000_base.usd@ refers to a path outside the scope of the reference from </World/TaskArea/Stations/ThermalCycler/body/lid/visuals>.  Ignoring. (getting targets for relationship </World/TaskArea/Stations/ThermalCycler/body/lid/visuals/lid_inertia.material:binding> on stage @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/scenes/biolab_main_v09.usda@ <000001D99F42E240>)
+
+2026-12-01T04:46:52Z [14,569ms] [Warning] [omni.usd] Warning: in _ReportErrors at line 3172 of C:\g\201060795\USD\pxr\usd\usd\stage.cpp -- In </World/TaskArea/Stations/ThermalCycler/body/lid_lever/visuals/lid_lever_visual_0.material:binding>: The relationship target </Instrument/Looks/material_body_1> from </visuals/lid_lever/lid_lever_visual_0.material:binding> in layer @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/instruments/configuration/thermal_cycler_biorad_c1000_base.usd@ refers to a path outside the scope of the reference from </World/TaskArea/Stations/ThermalCycler/body/lid_lever/visuals>.  Ignoring. (getting targets for relationship </World/TaskArea/Stations/ThermalCycler/body/lid_lever/visuals/lid_lever_visual_0.material:binding> on stage @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/scenes/biolab_main_v09.usda@ <000001D99F42E240>)
+
+2026-12-01T04:46:52Z [14,569ms] [Warning] [omni.usd] Warning: in _ReportErrors at line 3172 of C:\g\201060795\USD\pxr\usd\usd\stage.cpp -- In </World/TaskArea/Stations/ThermalCycler/body/lid_lever/visuals/lid_lever_visual_1.material:binding>: The relationship target </Instrument/Looks/material_body_2> from </visuals/lid_lever/lid_lever_visual_1.material:binding> in layer @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/instruments/configuration/thermal_cycler_biorad_c1000_base.usd@ refers to a path outside the scope of the reference from </World/TaskArea/Stations/ThermalCycler/body/lid_lever/visuals>.  Ignoring. (getting targets for relationship </World/TaskArea/Stations/ThermalCycler/body/lid_lever/visuals/lid_lever_visual_1.material:binding> on stage @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/scenes/biolab_main_v09.usda@ <000001D99F42E240>)
+
+2026-12-01T04:46:52Z [14,570ms] [Warning] [omni.usd] Warning: in _ReportErrors at line 3172 of C:\g\201060795\USD\pxr\usd\usd\stage.cpp -- In </World/TaskArea/Stations/ThermalCycler/body/lid_lever/visuals/lid_lever_inertia.material:binding>: The relationship target </Instrument/Looks/material_rgba> from </visuals/lid_lever/lid_lever_inertia.material:binding> in layer @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/instruments/configuration/thermal_cycler_biorad_c1000_base.usd@ refers to a path outside the scope of the reference from </World/TaskArea/Stations/ThermalCycler/body/lid_lever/visuals>.  Ignoring. (getting targets for relationship </World/TaskArea/Stations/ThermalCycler/body/lid_lever/visuals/lid_lever_inertia.material:binding> on stage @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/scenes/biolab_main_v09.usda@ <000001D99F42E240>)
+
+2026-12-01T04:46:52Z [14,572ms] [Warning] [omni.usd] Warning: in _ReportErrors at line 3172 of C:\g\201060795\USD\pxr\usd\usd\stage.cpp -- In </World/TaskArea/Stations/ThermalCycler/body/lid_force_knob/visuals/lid_force_knob_visual_0.material:binding>: The relationship target </Instrument/Looks/material_body_2> from </visuals/lid_force_knob/lid_force_knob_visual_0.material:binding> in layer @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/instruments/configuration/thermal_cycler_biorad_c1000_base.usd@ refers to a path outside the scope of the reference from </World/TaskArea/Stations/ThermalCycler/body/lid_force_knob/visuals>.  Ignoring. (getting targets for relationship </World/TaskArea/Stations/ThermalCycler/body/lid_force_knob/visuals/lid_force_knob_visual_0.material:binding> on stage @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/scenes/biolab_main_v09.usda@ <000001D99F42E240>)
+
+2026-12-01T04:46:52Z [14,572ms] [Warning] [omni.usd] Warning: in _ReportErrors at line 3172 of C:\g\201060795\USD\pxr\usd\usd\stage.cpp -- In </World/TaskArea/Stations/ThermalCycler/body/lid_force_knob/visuals/lid_force_knob_inertia.material:binding>: The relationship target </Instrument/Looks/material_rgba> from </visuals/lid_force_knob/lid_force_knob_inertia.material:binding> in layer @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/instruments/configuration/thermal_cycler_biorad_c1000_base.usd@ refers to a path outside the scope of the reference from </World/TaskArea/Stations/ThermalCycler/body/lid_force_knob/visuals>.  Ignoring. (getting targets for relationship </World/TaskArea/Stations/ThermalCycler/body/lid_force_knob/visuals/lid_force_knob_inertia.material:binding> on stage @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/scenes/biolab_main_v09.usda@ <000001D99F42E240>)
+
+2026-12-01T04:46:52Z [14,574ms] [Warning] [omni.usd] Warning: in _ReportErrors at line 3172 of C:\g\201060795\USD\pxr\usd\usd\stage.cpp -- In </World/TaskArea/Stations/ThermalCycler/body/reaction_block/visuals/reaction_block_visual_0.material:binding>: The relationship target </Instrument/Looks/material_body_0> from </visuals/reaction_block/reaction_block_visual_0.material:binding> in layer @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/instruments/configuration/thermal_cycler_biorad_c1000_base.usd@ refers to a path outside the scope of the reference from </World/TaskArea/Stations/ThermalCycler/body/reaction_block/visuals>.  Ignoring. (getting targets for relationship </World/TaskArea/Stations/ThermalCycler/body/reaction_block/visuals/reaction_block_visual_0.material:binding> on stage @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/scenes/biolab_main_v09.usda@ <000001D99F42E240>)
+
+2026-12-01T04:46:52Z [14,574ms] [Warning] [omni.usd] Warning: in _ReportErrors at line 3172 of C:\g\201060795\USD\pxr\usd\usd\stage.cpp -- In </World/TaskArea/Stations/ThermalCycler/body/reaction_block/visuals/reaction_block_inertia.material:binding>: The relationship target </Instrument/Looks/material_rgba> from </visuals/reaction_block/reaction_block_inertia.material:binding> in layer @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/instruments/configuration/thermal_cycler_biorad_c1000_base.usd@ refers to a path outside the scope of the reference from </World/TaskArea/Stations/ThermalCycler/body/reaction_block/visuals>.  Ignoring. (getting targets for relationship </World/TaskArea/Stations/ThermalCycler/body/reaction_block/visuals/reaction_block_inertia.material:binding> on stage @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/scenes/biolab_main_v09.usda@ <000001D99F42E240>)
+
+2026-12-01T04:46:52Z [14,576ms] [Warning] [omni.usd] Warning: in _ReportErrors at line 3172 of C:\g\201060795\USD\pxr\usd\usd\stage.cpp -- In </World/TaskArea/Stations/VortexGenie2/body/body/visuals/body_visual_0.material:binding>: The relationship target </Instrument/Looks/material_body_0> from </visuals/body/body_visual_0.material:binding> in layer @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/instruments/configuration/vortex_mixer_genie_2_base.usd@ refers to a path outside the scope of the reference from </World/TaskArea/Stations/VortexGenie2/body/body/visuals>.  Ignoring. (getting targets for relationship </World/TaskArea/Stations/VortexGenie2/body/body/visuals/body_visual_0.material:binding> on stage @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/scenes/biolab_main_v09.usda@ <000001D99F42E240>)
+
+2026-12-01T04:46:52Z [14,577ms] [Warning] [omni.usd] Warning: in _ReportErrors at line 3172 of C:\g\201060795\USD\pxr\usd\usd\stage.cpp -- In </World/TaskArea/Stations/VortexGenie2/body/body/visuals/body_visual_1.material:binding>: The relationship target </Instrument/Looks/material_body_1> from </visuals/body/body_visual_1.material:binding> in layer @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/instruments/configuration/vortex_mixer_genie_2_base.usd@ refers to a path outside the scope of the reference from </World/TaskArea/Stations/VortexGenie2/body/body/visuals>.  Ignoring. (getting targets for relationship </World/TaskArea/Stations/VortexGenie2/body/body/visuals/body_visual_1.material:binding> on stage @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/scenes/biolab_main_v09.usda@ <000001D99F42E240>)
+
+2026-12-01T04:46:52Z [14,594ms] [Warning] [omni.usd] Warning: in _ReportErrors at line 3172 of C:\g\201060795\USD\pxr\usd\usd\stage.cpp -- In </World/TaskArea/Stations/VortexGenie2/body/body/visuals/body_visual_2.material:binding>: The relationship target </Instrument/Looks/material_body_2> from </visuals/body/body_visual_2.material:binding> in layer @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/instruments/configuration/vortex_mixer_genie_2_base.usd@ refers to a path outside the scope of the reference from </World/TaskArea/Stations/VortexGenie2/body/body/visuals>.  Ignoring. (getting targets for relationship </World/TaskArea/Stations/VortexGenie2/body/body/visuals/body_visual_2.material:binding> on stage @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/scenes/biolab_main_v09.usda@ <000001D99F42E240>)
+
+2026-12-01T04:46:52Z [14,594ms] [Warning] [omni.usd] Warning: in _ReportErrors at line 3172 of C:\g\201060795\USD\pxr\usd\usd\stage.cpp -- In </World/TaskArea/Stations/VortexGenie2/body/body/visuals/body_inertia.material:binding>: The relationship target </Instrument/Looks/material_rgba> from </visuals/body/body_inertia.material:binding> in layer @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/instruments/configuration/vortex_mixer_genie_2_base.usd@ refers to a path outside the scope of the reference from </World/TaskArea/Stations/VortexGenie2/body/body/visuals>.  Ignoring. (getting targets for relationship </World/TaskArea/Stations/VortexGenie2/body/body/visuals/body_inertia.material:binding> on stage @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/scenes/biolab_main_v09.usda@ <000001D99F42E240>)
+
+2026-12-01T04:46:52Z [14,596ms] [Warning] [omni.usd] Warning: in _ReportErrors at line 3172 of C:\g\201060795\USD\pxr\usd\usd\stage.cpp -- In </World/TaskArea/Stations/VortexGenie2/body/switch/visuals/switch_visual_0.material:binding>: The relationship target </Instrument/Looks/material_switch_0> from </visuals/switch/switch_visual_0.material:binding> in layer @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/instruments/configuration/vortex_mixer_genie_2_base.usd@ refers to a path outside the scope of the reference from </World/TaskArea/Stations/VortexGenie2/body/switch/visuals>.  Ignoring. (getting targets for relationship </World/TaskArea/Stations/VortexGenie2/body/switch/visuals/switch_visual_0.material:binding> on stage @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/scenes/biolab_main_v09.usda@ <000001D99F42E240>)
+
+2026-12-01T04:46:52Z [14,596ms] [Warning] [omni.usd] Warning: in _ReportErrors at line 3172 of C:\g\201060795\USD\pxr\usd\usd\stage.cpp -- In </World/TaskArea/Stations/VortexGenie2/body/switch/visuals/switch_inertia.material:binding>: The relationship target </Instrument/Looks/material_rgba> from </visuals/switch/switch_inertia.material:binding> in layer @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/instruments/configuration/vortex_mixer_genie_2_base.usd@ refers to a path outside the scope of the reference from </World/TaskArea/Stations/VortexGenie2/body/switch/visuals>.  Ignoring. (getting targets for relationship </World/TaskArea/Stations/VortexGenie2/body/switch/visuals/switch_inertia.material:binding> on stage @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/scenes/biolab_main_v09.usda@ <000001D99F42E240>)
+
+2026-12-01T04:46:52Z [14,598ms] [Warning] [omni.usd] Warning: in _ReportErrors at line 3172 of C:\g\201060795\USD\pxr\usd\usd\stage.cpp -- In </World/TaskArea/Stations/VortexGenie2/body/knob/visuals/knob_visual_0.material:binding>: The relationship target </Instrument/Looks/material_knob_0> from </visuals/knob/knob_visual_0.material:binding> in layer @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/instruments/configuration/vortex_mixer_genie_2_base.usd@ refers to a path outside the scope of the reference from </World/TaskArea/Stations/VortexGenie2/body/knob/visuals>.  Ignoring. (getting targets for relationship </World/TaskArea/Stations/VortexGenie2/body/knob/visuals/knob_visual_0.material:binding> on stage @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/scenes/biolab_main_v09.usda@ <000001D99F42E240>)
+
+2026-12-01T04:46:52Z [14,599ms] [Warning] [omni.usd] Warning: in _ReportErrors at line 3172 of C:\g\201060795\USD\pxr\usd\usd\stage.cpp -- In </World/TaskArea/Stations/VortexGenie2/body/knob/visuals/knob_inertia.material:binding>: The relationship target </Instrument/Looks/material_rgba> from </visuals/knob/knob_inertia.material:binding> in layer @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/instruments/configuration/vortex_mixer_genie_2_base.usd@ refers to a path outside the scope of the reference from </World/TaskArea/Stations/VortexGenie2/body/knob/visuals>.  Ignoring. (getting targets for relationship </World/TaskArea/Stations/VortexGenie2/body/knob/visuals/knob_inertia.material:binding> on stage @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/scenes/biolab_main_v09.usda@ <000001D99F42E240>)
+
+--ids 选中 1/40 题：long_horizon_00
+2026-12-01T04:46:53Z [15,716ms] [Warning] [omni.usd] Warning: in _ReportErrors at line 3172 of C:\g\201060795\USD\pxr\usd\usd\stage.cpp -- In </World/TaskArea/Stations/CentriMini/body/rotor/visuals/rotor_visual_0.material:binding>: The relationship target </Instrument/Looks/material_body_4> from </visuals/rotor/rotor_visual_0.material:binding> in layer @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/instruments/configuration/centrifuge_tiangen_tgear_mini_base.usd@ refers to a path outside the scope of the reference from </World/TaskArea/Stations/CentriMini/body/rotor/visuals>.  Ignoring. (getting targets for relationship </World/TaskArea/Stations/CentriMini/body/rotor/visuals/rotor_visual_0.material:binding> on stage @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/scenes/biolab_main_v09.usda@ <000001D99F42E240>)
+
+2026-12-01T04:46:53Z [15,718ms] [Warning] [omni.usd] Warning: in _ReportErrors at line 3172 of C:\g\201060795\USD\pxr\usd\usd\stage.cpp -- In </World/TaskArea/Stations/ThermalCycler/body/lid/visuals/lid_visual_0.material:binding>: The relationship target </Instrument/Looks/material_body_2> from </visuals/lid/lid_visual_0.material:binding> in layer @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/instruments/configuration/thermal_cycler_biorad_c1000_base.usd@ refers to a path outside the scope of the reference from </World/TaskArea/Stations/ThermalCycler/body/lid/visuals>.  Ignoring. (getting targets for relationship </World/TaskArea/Stations/ThermalCycler/body/lid/visuals/lid_visual_0.material:binding> on stage @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/scenes/biolab_main_v09.usda@ <000001D99F42E240>)
+
+2026-12-01T04:46:53Z [15,722ms] [Warning] [omni.usd] Warning: in _ReportErrors at line 3172 of C:\g\201060795\USD\pxr\usd\usd\stage.cpp -- In </World/TaskArea/Stations/ThermalCycler/body/lid/visuals/lid_visual_1.material:binding>: The relationship target </Instrument/Looks/material_body_0> from </visuals/lid/lid_visual_1.material:binding> in layer @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/instruments/configuration/thermal_cycler_biorad_c1000_base.usd@ refers to a path outside the scope of the reference from </World/TaskArea/Stations/ThermalCycler/body/lid/visuals>.  Ignoring. (getting targets for relationship </World/TaskArea/Stations/ThermalCycler/body/lid/visuals/lid_visual_1.material:binding> on stage @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/scenes/biolab_main_v09.usda@ <000001D99F42E240>)
+
+2026-12-01T04:46:53Z [15,723ms] [Warning] [omni.usd] Warning: in _ReportErrors at line 3172 of C:\g\201060795\USD\pxr\usd\usd\stage.cpp -- In </World/TaskArea/Stations/ThermalCycler/body/lid_lever/visuals/lid_lever_visual_0.material:binding>: The relationship target </Instrument/Looks/material_body_1> from </visuals/lid_lever/lid_lever_visual_0.material:binding> in layer @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/instruments/configuration/thermal_cycler_biorad_c1000_base.usd@ refers to a path outside the scope of the reference from </World/TaskArea/Stations/ThermalCycler/body/lid_lever/visuals>.  Ignoring. (getting targets for relationship </World/TaskArea/Stations/ThermalCycler/body/lid_lever/visuals/lid_lever_visual_0.material:binding> on stage @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/scenes/biolab_main_v09.usda@ <000001D99F42E240>)
+
+2026-12-01T04:46:53Z [15,724ms] [Warning] [omni.usd] Warning: in _ReportErrors at line 3172 of C:\g\201060795\USD\pxr\usd\usd\stage.cpp -- In </World/TaskArea/Stations/ThermalCycler/body/lid_lever/visuals/lid_lever_visual_1.material:binding>: The relationship target </Instrument/Looks/material_body_2> from </visuals/lid_lever/lid_lever_visual_1.material:binding> in layer @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/instruments/configuration/thermal_cycler_biorad_c1000_base.usd@ refers to a path outside the scope of the reference from </World/TaskArea/Stations/ThermalCycler/body/lid_lever/visuals>.  Ignoring. (getting targets for relationship </World/TaskArea/Stations/ThermalCycler/body/lid_lever/visuals/lid_lever_visual_1.material:binding> on stage @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/scenes/biolab_main_v09.usda@ <000001D99F42E240>)
+
+2026-12-01T04:46:53Z [15,725ms] [Warning] [omni.usd] Warning: in _ReportErrors at line 3172 of C:\g\201060795\USD\pxr\usd\usd\stage.cpp -- In </World/TaskArea/Stations/ThermalCycler/body/lid_force_knob/visuals/lid_force_knob_visual_0.material:binding>: The relationship target </Instrument/Looks/material_body_2> from </visuals/lid_force_knob/lid_force_knob_visual_0.material:binding> in layer @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/instruments/configuration/thermal_cycler_biorad_c1000_base.usd@ refers to a path outside the scope of the reference from </World/TaskArea/Stations/ThermalCycler/body/lid_force_knob/visuals>.  Ignoring. (getting targets for relationship </World/TaskArea/Stations/ThermalCycler/body/lid_force_knob/visuals/lid_force_knob_visual_0.material:binding> on stage @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/scenes/biolab_main_v09.usda@ <000001D99F42E240>)
+
+2026-12-01T04:46:53Z [15,727ms] [Warning] [omni.usd] Warning: in _ReportErrors at line 3172 of C:\g\201060795\USD\pxr\usd\usd\stage.cpp -- In </World/TaskArea/Stations/ThermalCycler/body/reaction_block/visuals/reaction_block_visual_0.material:binding>: The relationship target </Instrument/Looks/material_body_0> from </visuals/reaction_block/reaction_block_visual_0.material:binding> in layer @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/instruments/configuration/thermal_cycler_biorad_c1000_base.usd@ refers to a path outside the scope of the reference from </World/TaskArea/Stations/ThermalCycler/body/reaction_block/visuals>.  Ignoring. (getting targets for relationship </World/TaskArea/Stations/ThermalCycler/body/reaction_block/visuals/reaction_block_visual_0.material:binding> on stage @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/scenes/biolab_main_v09.usda@ <000001D99F42E240>)
+
+2026-12-01T04:46:53Z [15,729ms] [Warning] [omni.usd] Warning: in _ReportErrors at line 3172 of C:\g\201060795\USD\pxr\usd\usd\stage.cpp -- In </World/TaskArea/Stations/VortexGenie2/body/switch/visuals/switch_visual_0.material:binding>: The relationship target </Instrument/Looks/material_switch_0> from </visuals/switch/switch_visual_0.material:binding> in layer @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/instruments/configuration/vortex_mixer_genie_2_base.usd@ refers to a path outside the scope of the reference from </World/TaskArea/Stations/VortexGenie2/body/switch/visuals>.  Ignoring. (getting targets for relationship </World/TaskArea/Stations/VortexGenie2/body/switch/visuals/switch_visual_0.material:binding> on stage @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/scenes/biolab_main_v09.usda@ <000001D99F42E240>)
+
+2026-12-01T04:46:53Z [16,246ms] [Warning] [omni.usd] Warning: in _ReportErrors at line 3172 of C:\g\201060795\USD\pxr\usd\usd\stage.cpp -- In </World/TaskArea/Fixtures/PipetteRack/PipetteRack/collision_045.material:binding:physics>: The relationship target </Materials/Contact> from </Root/PipetteRack/collision_045.material:binding:physics> in layer @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/precision_tasks/pipette_tip_200ul/PipetteRack.usd@ refers to a path outside the scope of the reference from </World/TaskArea/Fixtures/PipetteRack>.  Ignoring. (getting targets for relationship </World/TaskArea/Fixtures/PipetteRack/PipetteRack/collision_045.material:binding:physics> on stage @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/scenes/biolab_main_v09.usda@ <000001D99F42E240>)
+
+2026-12-01T04:46:53Z [16,247ms] [Warning] [omni.usd] Warning: in _ReportErrors at line 3172 of C:\g\201060795\USD\pxr\usd\usd\stage.cpp -- In </World/TaskArea/Fixtures/PipetteRack/PipetteRack/collision_046.material:binding:physics>: The relationship target </Materials/Contact> from </Root/PipetteRack/collision_046.material:binding:physics> in layer @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/precision_tasks/pipette_tip_200ul/PipetteRack.usd@ refers to a path outside the scope of the reference from </World/TaskArea/Fixtures/PipetteRack>.  Ignoring. (getting targets for relationship </World/TaskArea/Fixtures/PipetteRack/PipetteRack/collision_046.material:binding:physics> on stage @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/scenes/biolab_main_v09.usda@ <000001D99F42E240>)
+
+2026-12-01T04:46:53Z [16,247ms] [Warning] [omni.usd] Warning: in _ReportErrors at line 3172 of C:\g\201060795\USD\pxr\usd\usd\stage.cpp -- In </World/TaskArea/Fixtures/PipetteRack/PipetteRack/collision_047.material:binding:physics>: The relationship target </Materials/Contact> from </Root/PipetteRack/collision_047.material:binding:physics> in layer @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/precision_tasks/pipette_tip_200ul/PipetteRack.usd@ refers to a path outside the scope of the reference from </World/TaskArea/Fixtures/PipetteRack>.  Ignoring. (getting targets for relationship </World/TaskArea/Fixtures/PipetteRack/PipetteRack/collision_047.material:binding:physics> on stage @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/scenes/biolab_main_v09.usda@ <000001D99F42E240>)
+
+2026-12-01T04:46:54Z [17,153ms] [Warning] [omni.physx.plugin] Detected a rigid at /World/TaskArea/Objects/Tubes/RackPoolLarge/Tube_A01/TubeWithCap/Cap/Cap with more than 4 velocity iterations being added to a TGS scene.The related behavior changed recently, please consult the changelog. This warning will only print once.
+2026-12-01T04:46:54Z [17,176ms] [Warning] [omni.physx.plugin] PhysicsUSD: CreateJoint - found a joint with disjointed body transforms, the simulation will most likely snap objects together: /World/Robot/Robot1Mount/ur5e/joints/robot_gripper_joint
+2026-12-01T04:46:54Z [17,176ms] [Warning] [omni.physx.plugin] PhysicsUSD: CreateJoint - found a joint with disjointed body transforms, the simulation will most likely snap objects together: /World/Robot/Robot2Mount/ur5e/joints/robot_gripper_joint
+2026-12-01T04:46:55Z [17,334ms] [Warning] [omni.usd] Warning: in _ReportErrors at line 3172 of C:\g\201060795\USD\pxr\usd\usd\stage.cpp -- In </World/TaskArea/Stations/CentriMini/body/rotor/visuals/rotor_visual_0.material:binding>: The relationship target </Instrument/Looks/material_body_4> from </visuals/rotor/rotor_visual_0.material:binding> in layer @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/instruments/configuration/centrifuge_tiangen_tgear_mini_base.usd@ refers to a path outside the scope of the reference from </World/TaskArea/Stations/CentriMini/body/rotor/visuals>.  Ignoring. (getting targets for relationship </World/TaskArea/Stations/CentriMini/body/rotor/visuals/rotor_visual_0.material:binding> on stage @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/scenes/biolab_main_v09.usda@ <000001D99F42E240>)
+
+2026-12-01T04:46:55Z [17,337ms] [Warning] [omni.usd] Warning: in _ReportErrors at line 3172 of C:\g\201060795\USD\pxr\usd\usd\stage.cpp -- In </World/TaskArea/Stations/ThermalCycler/body/lid/visuals/lid_visual_0.material:binding>: The relationship target </Instrument/Looks/material_body_2> from </visuals/lid/lid_visual_0.material:binding> in layer @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/instruments/configuration/thermal_cycler_biorad_c1000_base.usd@ refers to a path outside the scope of the reference from </World/TaskArea/Stations/ThermalCycler/body/lid/visuals>.  Ignoring. (getting targets for relationship </World/TaskArea/Stations/ThermalCycler/body/lid/visuals/lid_visual_0.material:binding> on stage @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/scenes/biolab_main_v09.usda@ <000001D99F42E240>)
+
+2026-12-01T04:46:55Z [17,337ms] [Warning] [omni.usd] Warning: in _ReportErrors at line 3172 of C:\g\201060795\USD\pxr\usd\usd\stage.cpp -- In </World/TaskArea/Stations/ThermalCycler/body/lid/visuals/lid_visual_1.material:binding>: The relationship target </Instrument/Looks/material_body_0> from </visuals/lid/lid_visual_1.material:binding> in layer @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/instruments/configuration/thermal_cycler_biorad_c1000_base.usd@ refers to a path outside the scope of the reference from </World/TaskArea/Stations/ThermalCycler/body/lid/visuals>.  Ignoring. (getting targets for relationship </World/TaskArea/Stations/ThermalCycler/body/lid/visuals/lid_visual_1.material:binding> on stage @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/scenes/biolab_main_v09.usda@ <000001D99F42E240>)
+
+2026-12-01T04:46:55Z [17,338ms] [Warning] [omni.usd] Warning: in _ReportErrors at line 3172 of C:\g\201060795\USD\pxr\usd\usd\stage.cpp -- In </World/TaskArea/Stations/ThermalCycler/body/lid_force_knob/visuals/lid_force_knob_visual_0.material:binding>: The relationship target </Instrument/Looks/material_body_2> from </visuals/lid_force_knob/lid_force_knob_visual_0.material:binding> in layer @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/instruments/configuration/thermal_cycler_biorad_c1000_base.usd@ refers to a path outside the scope of the reference from </World/TaskArea/Stations/ThermalCycler/body/lid_force_knob/visuals>.  Ignoring. (getting targets for relationship </World/TaskArea/Stations/ThermalCycler/body/lid_force_knob/visuals/lid_force_knob_visual_0.material:binding> on stage @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/scenes/biolab_main_v09.usda@ <000001D99F42E240>)
+
+2026-12-01T04:46:55Z [17,338ms] [Warning] [omni.usd] Warning: in _ReportErrors at line 3172 of C:\g\201060795\USD\pxr\usd\usd\stage.cpp -- In </World/TaskArea/Stations/ThermalCycler/body/lid_lever/visuals/lid_lever_visual_0.material:binding>: The relationship target </Instrument/Looks/material_body_1> from </visuals/lid_lever/lid_lever_visual_0.material:binding> in layer @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/instruments/configuration/thermal_cycler_biorad_c1000_base.usd@ refers to a path outside the scope of the reference from </World/TaskArea/Stations/ThermalCycler/body/lid_lever/visuals>.  Ignoring. (getting targets for relationship </World/TaskArea/Stations/ThermalCycler/body/lid_lever/visuals/lid_lever_visual_0.material:binding> on stage @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/scenes/biolab_main_v09.usda@ <000001D99F42E240>)
+
+2026-12-01T04:46:55Z [17,338ms] [Warning] [omni.usd] Warning: in _ReportErrors at line 3172 of C:\g\201060795\USD\pxr\usd\usd\stage.cpp -- In </World/TaskArea/Stations/ThermalCycler/body/lid_lever/visuals/lid_lever_visual_1.material:binding>: The relationship target </Instrument/Looks/material_body_2> from </visuals/lid_lever/lid_lever_visual_1.material:binding> in layer @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/instruments/configuration/thermal_cycler_biorad_c1000_base.usd@ refers to a path outside the scope of the reference from </World/TaskArea/Stations/ThermalCycler/body/lid_lever/visuals>.  Ignoring. (getting targets for relationship </World/TaskArea/Stations/ThermalCycler/body/lid_lever/visuals/lid_lever_visual_1.material:binding> on stage @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/scenes/biolab_main_v09.usda@ <000001D99F42E240>)
+
+2026-12-01T04:46:55Z [17,339ms] [Warning] [omni.usd] Warning: in _ReportErrors at line 3172 of C:\g\201060795\USD\pxr\usd\usd\stage.cpp -- In </World/TaskArea/Stations/ThermalCycler/body/reaction_block/visuals/reaction_block_visual_0.material:binding>: The relationship target </Instrument/Looks/material_body_0> from </visuals/reaction_block/reaction_block_visual_0.material:binding> in layer @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/instruments/configuration/thermal_cycler_biorad_c1000_base.usd@ refers to a path outside the scope of the reference from </World/TaskArea/Stations/ThermalCycler/body/reaction_block/visuals>.  Ignoring. (getting targets for relationship </World/TaskArea/Stations/ThermalCycler/body/reaction_block/visuals/reaction_block_visual_0.material:binding> on stage @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/scenes/biolab_main_v09.usda@ <000001D99F42E240>)
+
+2026-12-01T04:46:55Z [17,341ms] [Warning] [omni.usd] Warning: in _ReportErrors at line 3172 of C:\g\201060795\USD\pxr\usd\usd\stage.cpp -- In </World/TaskArea/Stations/VortexGenie2/body/switch/visuals/switch_visual_0.material:binding>: The relationship target </Instrument/Looks/material_switch_0> from </visuals/switch/switch_visual_0.material:binding> in layer @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/instruments/configuration/vortex_mixer_genie_2_base.usd@ refers to a path outside the scope of the reference from </World/TaskArea/Stations/VortexGenie2/body/switch/visuals>.  Ignoring. (getting targets for relationship </World/TaskArea/Stations/VortexGenie2/body/switch/visuals/switch_visual_0.material:binding> on stage @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/scenes/biolab_main_v09.usda@ <000001D99F42E240>)
+
+2026-12-01T04:46:55Z [17,410ms] [Error] [omni.physx.plugin] PhysX error: The application needs to increase PxGpuDynamicsMemoryConfig::foundLostAggregatePairsCapacity to 2325, otherwise, the simulation will miss interactions, FILE C:\g\216946694\physx\source\gpubroadphase\src\PxgAABBManager.cpp, LINE 1273
+2026-12-01T04:46:55Z [17,962ms] [Warning] [omni.fabric.plugin] getAttributeCount called on non-existent path /World/TaskArea/Stations/ThermalCycler/body/lid_force_knob/collisions/_geom_33
+2026-12-01T04:46:55Z [17,962ms] [Warning] [omni.fabric.plugin] getTypes called on non-existent path /World/TaskArea/Stations/ThermalCycler/body/lid_force_knob/collisions/_geom_33
+2026-12-01T04:47:49Z [72,002ms] [Error] [omni.physx.plugin] PhysX error: The application needs to increase PxGpuDynamicsMemoryConfig::totalAggregatePairsCapacity to 1025 , otherwise, the simulation will miss interactions
+, FILE C:\g\216946694\physx\source\gpubroadphase\src\PxgAABBManager.cpp, LINE 1291
+2026-12-01T04:47:50Z [72,331ms] [Error] [omni.physx.plugin] PhysX error: The application needs to increase PxGpuDynamicsMemoryConfig::totalAggregatePairsCapacity to 1025 , otherwise, the simulation will miss interactions
+, FILE C:\g\216946694\physx\source\gpubroadphase\src\PxgAABBManager.cpp, LINE 1291
+2026-12-01T04:47:50Z [72,422ms] [Error] [omni.physx.plugin] PhysX error: The application needs to increase PxGpuDynamicsMemoryConfig::totalAggregatePairsCapacity to 1025 , otherwise, the simulation will miss interactions
+, FILE C:\g\216946694\physx\source\gpubroadphase\src\PxgAABBManager.cpp, LINE 1291
+rotation 原始返回：type=Float4 repr=carb.Float4(0,0,0,1)
+PhysX 分量排列判为 xyz（与 USD 作者位姿差 0.0000 m）
+已存静止姿态的盖子：1 / 1 个关节
+   机位自选：global_centrifuge_camera（目标 cnt_lid）
+   特写：global_centrifuge_camera 挪到距目标 3.11 m，焦距 186.9 mm（画面半幅 0.30 m）
+2026-12-01T04:47:50Z [73,193ms] [Warning] [isaacsim.sensors.camera.camera] 'verticalAperture' (1.5290800094604493) and 'horizontalAperture' (2.0954999923706055) are inconsistent with the pixel resolution aspect ratio (1.5). Setting 'verticalAperture' to 1.396999994913737 to ensure square pixels.
+2026-12-01T04:47:50Z [73,243ms] [Warning] [omni.usd] Warning: in _ReportErrors at line 3172 of C:\g\201060795\USD\pxr\usd\usd\stage.cpp -- In </World/TaskArea/Stations/CentriMini/body/rotor/visuals/rotor_visual_0.material:binding>: The relationship target </Instrument/Looks/material_body_4> from </visuals/rotor/rotor_visual_0.material:binding> in layer @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/instruments/configuration/centrifuge_tiangen_tgear_mini_base.usd@ refers to a path outside the scope of the reference from </World/TaskArea/Stations/CentriMini/body/rotor/visuals>.  Ignoring. (getting targets for relationship </World/TaskArea/Stations/CentriMini/body/rotor/visuals/rotor_visual_0.material:binding> on stage @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/scenes/biolab_main_v09.usda@ <000001D99F42E240>)
+
+2026-12-01T04:47:50Z [73,244ms] [Warning] [omni.usd] Warning: in _ReportErrors at line 3172 of C:\g\201060795\USD\pxr\usd\usd\stage.cpp -- In </World/TaskArea/Stations/ThermalCycler/body/lid/visuals/lid_visual_0.material:binding>: The relationship target </Instrument/Looks/material_body_2> from </visuals/lid/lid_visual_0.material:binding> in layer @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/instruments/configuration/thermal_cycler_biorad_c1000_base.usd@ refers to a path outside the scope of the reference from </World/TaskArea/Stations/ThermalCycler/body/lid/visuals>.  Ignoring. (getting targets for relationship </World/TaskArea/Stations/ThermalCycler/body/lid/visuals/lid_visual_0.material:binding> on stage @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/scenes/biolab_main_v09.usda@ <000001D99F42E240>)
+
+2026-12-01T04:47:50Z [73,244ms] [Warning] [omni.usd] Warning: in _ReportErrors at line 3172 of C:\g\201060795\USD\pxr\usd\usd\stage.cpp -- In </World/TaskArea/Stations/ThermalCycler/body/lid/visuals/lid_visual_1.material:binding>: The relationship target </Instrument/Looks/material_body_0> from </visuals/lid/lid_visual_1.material:binding> in layer @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/instruments/configuration/thermal_cycler_biorad_c1000_base.usd@ refers to a path outside the scope of the reference from </World/TaskArea/Stations/ThermalCycler/body/lid/visuals>.  Ignoring. (getting targets for relationship </World/TaskArea/Stations/ThermalCycler/body/lid/visuals/lid_visual_1.material:binding> on stage @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/scenes/biolab_main_v09.usda@ <000001D99F42E240>)
+
+2026-12-01T04:47:50Z [73,245ms] [Warning] [omni.usd] Warning: in _ReportErrors at line 3172 of C:\g\201060795\USD\pxr\usd\usd\stage.cpp -- In </World/TaskArea/Stations/ThermalCycler/body/lid_lever/visuals/lid_lever_visual_0.material:binding>: The relationship target </Instrument/Looks/material_body_1> from </visuals/lid_lever/lid_lever_visual_0.material:binding> in layer @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/instruments/configuration/thermal_cycler_biorad_c1000_base.usd@ refers to a path outside the scope of the reference from </World/TaskArea/Stations/ThermalCycler/body/lid_lever/visuals>.  Ignoring. (getting targets for relationship </World/TaskArea/Stations/ThermalCycler/body/lid_lever/visuals/lid_lever_visual_0.material:binding> on stage @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/scenes/biolab_main_v09.usda@ <000001D99F42E240>)
+
+2026-12-01T04:47:50Z [73,245ms] [Warning] [omni.usd] Warning: in _ReportErrors at line 3172 of C:\g\201060795\USD\pxr\usd\usd\stage.cpp -- In </World/TaskArea/Stations/ThermalCycler/body/lid_lever/visuals/lid_lever_visual_1.material:binding>: The relationship target </Instrument/Looks/material_body_2> from </visuals/lid_lever/lid_lever_visual_1.material:binding> in layer @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/instruments/configuration/thermal_cycler_biorad_c1000_base.usd@ refers to a path outside the scope of the reference from </World/TaskArea/Stations/ThermalCycler/body/lid_lever/visuals>.  Ignoring. (getting targets for relationship </World/TaskArea/Stations/ThermalCycler/body/lid_lever/visuals/lid_lever_visual_1.material:binding> on stage @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/scenes/biolab_main_v09.usda@ <000001D99F42E240>)
+
+2026-12-01T04:47:50Z [73,245ms] [Warning] [omni.usd] Warning: in _ReportErrors at line 3172 of C:\g\201060795\USD\pxr\usd\usd\stage.cpp -- In </World/TaskArea/Stations/ThermalCycler/body/lid_force_knob/visuals/lid_force_knob_visual_0.material:binding>: The relationship target </Instrument/Looks/material_body_2> from </visuals/lid_force_knob/lid_force_knob_visual_0.material:binding> in layer @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/instruments/configuration/thermal_cycler_biorad_c1000_base.usd@ refers to a path outside the scope of the reference from </World/TaskArea/Stations/ThermalCycler/body/lid_force_knob/visuals>.  Ignoring. (getting targets for relationship </World/TaskArea/Stations/ThermalCycler/body/lid_force_knob/visuals/lid_force_knob_visual_0.material:binding> on stage @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/scenes/biolab_main_v09.usda@ <000001D99F42E240>)
+
+2026-12-01T04:47:50Z [73,246ms] [Warning] [omni.usd] Warning: in _ReportErrors at line 3172 of C:\g\201060795\USD\pxr\usd\usd\stage.cpp -- In </World/TaskArea/Stations/ThermalCycler/body/reaction_block/visuals/reaction_block_visual_0.material:binding>: The relationship target </Instrument/Looks/material_body_0> from </visuals/reaction_block/reaction_block_visual_0.material:binding> in layer @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/instruments/configuration/thermal_cycler_biorad_c1000_base.usd@ refers to a path outside the scope of the reference from </World/TaskArea/Stations/ThermalCycler/body/reaction_block/visuals>.  Ignoring. (getting targets for relationship </World/TaskArea/Stations/ThermalCycler/body/reaction_block/visuals/reaction_block_visual_0.material:binding> on stage @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/scenes/biolab_main_v09.usda@ <000001D99F42E240>)
+
+2026-12-01T04:47:50Z [73,246ms] [Warning] [omni.usd] Warning: in _ReportErrors at line 3172 of C:\g\201060795\USD\pxr\usd\usd\stage.cpp -- In </World/TaskArea/Stations/VortexGenie2/body/switch/visuals/switch_visual_0.material:binding>: The relationship target </Instrument/Looks/material_switch_0> from </visuals/switch/switch_visual_0.material:binding> in layer @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/instruments/configuration/vortex_mixer_genie_2_base.usd@ refers to a path outside the scope of the reference from </World/TaskArea/Stations/VortexGenie2/body/switch/visuals>.  Ignoring. (getting targets for relationship </World/TaskArea/Stations/VortexGenie2/body/switch/visuals/switch_visual_0.material:binding> on stage @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/scenes/biolab_main_v09.usda@ <000001D99F42E240>)
+
+2026-12-01T04:47:51Z [73,344ms] [Warning] [omni.usd] Warning: in _ReportErrors at line 3172 of C:\g\201060795\USD\pxr\usd\usd\stage.cpp -- In </World/TaskArea/Fixtures/PipetteRack/PipetteRack/collision_045.material:binding:physics>: The relationship target </Materials/Contact> from </Root/PipetteRack/collision_045.material:binding:physics> in layer @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/precision_tasks/pipette_tip_200ul/PipetteRack.usd@ refers to a path outside the scope of the reference from </World/TaskArea/Fixtures/PipetteRack>.  Ignoring. (getting targets for relationship </World/TaskArea/Fixtures/PipetteRack/PipetteRack/collision_045.material:binding:physics> on stage @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/scenes/biolab_main_v09.usda@ <000001D99F42E240>)
+
+2026-12-01T04:47:51Z [73,344ms] [Warning] [omni.usd] Warning: in _ReportErrors at line 3172 of C:\g\201060795\USD\pxr\usd\usd\stage.cpp -- In </World/TaskArea/Fixtures/PipetteRack/PipetteRack/collision_046.material:binding:physics>: The relationship target </Materials/Contact> from </Root/PipetteRack/collision_046.material:binding:physics> in layer @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/precision_tasks/pipette_tip_200ul/PipetteRack.usd@ refers to a path outside the scope of the reference from </World/TaskArea/Fixtures/PipetteRack>.  Ignoring. (getting targets for relationship </World/TaskArea/Fixtures/PipetteRack/PipetteRack/collision_046.material:binding:physics> on stage @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/scenes/biolab_main_v09.usda@ <000001D99F42E240>)
+
+2026-12-01T04:47:51Z [73,344ms] [Warning] [omni.usd] Warning: in _ReportErrors at line 3172 of C:\g\201060795\USD\pxr\usd\usd\stage.cpp -- In </World/TaskArea/Fixtures/PipetteRack/PipetteRack/collision_047.material:binding:physics>: The relationship target </Materials/Contact> from </Root/PipetteRack/collision_047.material:binding:physics> in layer @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/precision_tasks/pipette_tip_200ul/PipetteRack.usd@ refers to a path outside the scope of the reference from </World/TaskArea/Fixtures/PipetteRack>.  Ignoring. (getting targets for relationship </World/TaskArea/Fixtures/PipetteRack/PipetteRack/collision_047.material:binding:physics> on stage @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/scenes/biolab_main_v09.usda@ <000001D99F42E240>)
+
+2026-12-01T04:47:51Z [73,594ms] [Warning] [omni.physx.plugin] PhysicsUSD: CreateJoint - found a joint with disjointed body transforms, the simulation will most likely snap objects together: /World/Robot/Robot1Mount/ur5e/joints/robot_gripper_joint
+2026-12-01T04:47:51Z [73,594ms] [Warning] [omni.physx.plugin] PhysicsUSD: CreateJoint - found a joint with disjointed body transforms, the simulation will most likely snap objects together: /World/Robot/Robot2Mount/ur5e/joints/robot_gripper_joint
+2026-12-01T04:47:51Z [73,649ms] [Warning] [omni.usd] Warning: in _ReportErrors at line 3172 of C:\g\201060795\USD\pxr\usd\usd\stage.cpp -- In </World/TaskArea/Stations/CentriMini/body/rotor/visuals/rotor_visual_0.material:binding>: The relationship target </Instrument/Looks/material_body_4> from </visuals/rotor/rotor_visual_0.material:binding> in layer @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/instruments/configuration/centrifuge_tiangen_tgear_mini_base.usd@ refers to a path outside the scope of the reference from </World/TaskArea/Stations/CentriMini/body/rotor/visuals>.  Ignoring. (getting targets for relationship </World/TaskArea/Stations/CentriMini/body/rotor/visuals/rotor_visual_0.material:binding> on stage @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/scenes/biolab_main_v09.usda@ <000001D99F42E240>)
+
+2026-12-01T04:47:51Z [73,650ms] [Warning] [omni.usd] Warning: in _ReportErrors at line 3172 of C:\g\201060795\USD\pxr\usd\usd\stage.cpp -- In </World/TaskArea/Stations/ThermalCycler/body/lid/visuals/lid_visual_0.material:binding>: The relationship target </Instrument/Looks/material_body_2> from </visuals/lid/lid_visual_0.material:binding> in layer @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/instruments/configuration/thermal_cycler_biorad_c1000_base.usd@ refers to a path outside the scope of the reference from </World/TaskArea/Stations/ThermalCycler/body/lid/visuals>.  Ignoring. (getting targets for relationship </World/TaskArea/Stations/ThermalCycler/body/lid/visuals/lid_visual_0.material:binding> on stage @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/scenes/biolab_main_v09.usda@ <000001D99F42E240>)
+
+2026-12-01T04:47:51Z [73,650ms] [Warning] [omni.usd] Warning: in _ReportErrors at line 3172 of C:\g\201060795\USD\pxr\usd\usd\stage.cpp -- In </World/TaskArea/Stations/ThermalCycler/body/lid/visuals/lid_visual_1.material:binding>: The relationship target </Instrument/Looks/material_body_0> from </visuals/lid/lid_visual_1.material:binding> in layer @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/instruments/configuration/thermal_cycler_biorad_c1000_base.usd@ refers to a path outside the scope of the reference from </World/TaskArea/Stations/ThermalCycler/body/lid/visuals>.  Ignoring. (getting targets for relationship </World/TaskArea/Stations/ThermalCycler/body/lid/visuals/lid_visual_1.material:binding> on stage @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/scenes/biolab_main_v09.usda@ <000001D99F42E240>)
+
+2026-12-01T04:47:51Z [73,651ms] [Warning] [omni.usd] Warning: in _ReportErrors at line 3172 of C:\g\201060795\USD\pxr\usd\usd\stage.cpp -- In </World/TaskArea/Stations/ThermalCycler/body/lid_force_knob/visuals/lid_force_knob_visual_0.material:binding>: The relationship target </Instrument/Looks/material_body_2> from </visuals/lid_force_knob/lid_force_knob_visual_0.material:binding> in layer @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/instruments/configuration/thermal_cycler_biorad_c1000_base.usd@ refers to a path outside the scope of the reference from </World/TaskArea/Stations/ThermalCycler/body/lid_force_knob/visuals>.  Ignoring. (getting targets for relationship </World/TaskArea/Stations/ThermalCycler/body/lid_force_knob/visuals/lid_force_knob_visual_0.material:binding> on stage @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/scenes/biolab_main_v09.usda@ <000001D99F42E240>)
+
+2026-12-01T04:47:51Z [73,651ms] [Warning] [omni.usd] Warning: in _ReportErrors at line 3172 of C:\g\201060795\USD\pxr\usd\usd\stage.cpp -- In </World/TaskArea/Stations/ThermalCycler/body/lid_lever/visuals/lid_lever_visual_0.material:binding>: The relationship target </Instrument/Looks/material_body_1> from </visuals/lid_lever/lid_lever_visual_0.material:binding> in layer @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/instruments/configuration/thermal_cycler_biorad_c1000_base.usd@ refers to a path outside the scope of the reference from </World/TaskArea/Stations/ThermalCycler/body/lid_lever/visuals>.  Ignoring. (getting targets for relationship </World/TaskArea/Stations/ThermalCycler/body/lid_lever/visuals/lid_lever_visual_0.material:binding> on stage @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/scenes/biolab_main_v09.usda@ <000001D99F42E240>)
+
+2026-12-01T04:47:51Z [73,651ms] [Warning] [omni.usd] Warning: in _ReportErrors at line 3172 of C:\g\201060795\USD\pxr\usd\usd\stage.cpp -- In </World/TaskArea/Stations/ThermalCycler/body/lid_lever/visuals/lid_lever_visual_1.material:binding>: The relationship target </Instrument/Looks/material_body_2> from </visuals/lid_lever/lid_lever_visual_1.material:binding> in layer @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/instruments/configuration/thermal_cycler_biorad_c1000_base.usd@ refers to a path outside the scope of the reference from </World/TaskArea/Stations/ThermalCycler/body/lid_lever/visuals>.  Ignoring. (getting targets for relationship </World/TaskArea/Stations/ThermalCycler/body/lid_lever/visuals/lid_lever_visual_1.material:binding> on stage @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/scenes/biolab_main_v09.usda@ <000001D99F42E240>)
+
+2026-12-01T04:47:51Z [73,651ms] [Warning] [omni.usd] Warning: in _ReportErrors at line 3172 of C:\g\201060795\USD\pxr\usd\usd\stage.cpp -- In </World/TaskArea/Stations/ThermalCycler/body/reaction_block/visuals/reaction_block_visual_0.material:binding>: The relationship target </Instrument/Looks/material_body_0> from </visuals/reaction_block/reaction_block_visual_0.material:binding> in layer @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/instruments/configuration/thermal_cycler_biorad_c1000_base.usd@ refers to a path outside the scope of the reference from </World/TaskArea/Stations/ThermalCycler/body/reaction_block/visuals>.  Ignoring. (getting targets for relationship </World/TaskArea/Stations/ThermalCycler/body/reaction_block/visuals/reaction_block_visual_0.material:binding> on stage @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/scenes/biolab_main_v09.usda@ <000001D99F42E240>)
+
+2026-12-01T04:47:51Z [73,651ms] [Warning] [omni.usd] Warning: in _ReportErrors at line 3172 of C:\g\201060795\USD\pxr\usd\usd\stage.cpp -- In </World/TaskArea/Stations/VortexGenie2/body/switch/visuals/switch_visual_0.material:binding>: The relationship target </Instrument/Looks/material_switch_0> from </visuals/switch/switch_visual_0.material:binding> in layer @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/instruments/configuration/vortex_mixer_genie_2_base.usd@ refers to a path outside the scope of the reference from </World/TaskArea/Stations/VortexGenie2/body/switch/visuals>.  Ignoring. (getting targets for relationship </World/TaskArea/Stations/VortexGenie2/body/switch/visuals/switch_visual_0.material:binding> on stage @C:/Users/17690/Documents/FeiyangChen/30-Learing_by_Myself/Research/In_myResearch/VLA/Building_simulation_environment/CellCultureLab/assets/scenes/biolab_main_v09.usda@ <000001D99F42E240>)
+
+2026-12-01T04:47:51Z [73,693ms] [Error] [omni.physx.plugin] PhysX error: The application needs to increase PxGpuDynamicsMemoryConfig::foundLostAggregatePairsCapacity to 2325, otherwise, the simulation will miss interactions, FILE C:\g\216946694\physx\source\gpubroadphase\src\PxgAABBManager.cpp, LINE 1273
+2026-12-01T04:47:51Z [74,087ms] [Error] [omni.physx.plugin] SimulationInterface function could did not locate any objects at the specified path.
+2026-12-01T04:47:51Z [74,087ms] [Error] [omni.physx.plugin] Error executing getRigidBodyTransformation.
+2026-12-01T04:47:51Z [74,087ms] [Error] [omni.physx.plugin] SimulationInterface function could did not locate any objects at the specified path.
+2026-12-01T04:47:51Z [74,087ms] [Error] [omni.physx.plugin] Error executing getRigidBodyTransformation.
+2026-12-01T04:47:51Z [74,091ms] [Warning] [carb] Plugin interface for a client: omni.hydratexture.plugin was already released.
+2026-12-01T04:47:51Z [74,187ms] [Warning] [omni.syntheticdata.plugin] OgnSdPostRenderVarToHost : rendervar copy from texture directly to host buffer is counter-performant. Please use copy from texture to device buffer first.
+2026-12-01T04:47:52Z [74,336ms] [Error] [omni.physx.plugin] PhysX error: The application needs to increase PxGpuDynamicsMemoryConfig::totalAggregatePairsCapacity to 1025 , otherwise, the simulation will miss interactions
+, FILE C:\g\216946694\physx\source\gpubroadphase\src\PxgAABBManager.cpp, LINE 1291
+2026-12-01T04:47:52Z [74,712ms] [Error] [omni.physx.plugin] PhysX error: The application needs to increase PxGpuDynamicsMemoryConfig::totalAggregatePairsCapacity to 1025 , otherwise, the simulation will miss interactions
+, FILE C:\g\216946694\physx\source\gpubroadphase\src\PxgAABBManager.cpp, LINE 1291
+2026-12-01T04:47:52Z [74,845ms] [Error] [omni.physx.plugin] PhysX error: The application needs to increase PxGpuDynamicsMemoryConfig::totalAggregatePairsCapacity to 1025 , otherwise, the simulation will miss interactions
+, FILE C:\g\216946694\physx\source\gpubroadphase\src\PxgAABBManager.cpp, LINE 1291
+2026-12-01T04:47:55Z [78,102ms] [Warning] [carb] Client gpu.foundation.plugin has acquired [gpu::unstable::IMemoryBudgetManagerFactory v0.1] 100 times. Consider accessing this interface with carb::getCachedInterface() (Performance warning)
+long_horizon_00    long_horizon   well-formed            {"ok": true, "result": "last_step", "n_steps": 3, "all_steps_ok": true, "first": {"ok": true, "result": "measured", "angle_deg": -5.77, "expect_deg": 
+   视频 → docs/汇报_20261201/videos_hd\reachable_long_horizon_00.mp4（147 帧 / 1200x800）
+   !! 本机没装 h5py，只出视频帧，hdf5 不落盘（要到台式机上跑 --record 才有）
+
+模式 reachable  判读汇总：{"well-formed": 1}
+→ outputs/task_suite/eval_reachable_v01.4_seed0.json
+2026-12-01T04:48:05Z [87,448ms] [Warning] [carb] Plugin interface for a client: omni.hydratexture.plugin was already released.
+[87.633s] Simulation App Shutting Down

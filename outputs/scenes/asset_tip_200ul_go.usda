@@ -1,0 +1,58 @@
+#usda 1.0
+(
+    # 官方 2F-85 换装场景：gripper_official_v01 停用旧 Gripper1/2Temp 并在
+    # 同一腕部焊上 vendor/isaacsim_assets 官方夹爪（无 PadBox/CAD 指片烘焙）。
+    # 枪头 200µL 躺倒（2026-12-04 定版）：站姿颈口顶向下两次实测随闭合
+    # 下沉 −4.2/−13mm（楔逃，环顶滑出垫带）→ 躺倒沿赤道线径向捏，与管件
+    # 同类稳定几何。轴心 0.8766 = 台垫 0.8737 + 环半径 2.9mm。
+    metersPerUnit = 1
+    subLayers = [
+        @../../assets/scenes/gripper_official_v01.usda@,
+        @./asset_tip_200ul.usda@
+    ]
+    upAxis = "Z"
+)
+
+# 躺倒位姿（cad11w 定版）：T(-1.6,-1.5,0.8835)·Rz(-65.7°)·Ry(-90°)，颈环
+# 搁在 8.3mm 静态导轨座上。证据链：cad11u/v 占用图+剖面 证明可抓窗口只有
+# z∈[0.881,0.905]（垫面平面下沿离指体底 6mm，而指体底被桌面钉在 0.8747），
+# 躺地颈环顶 0.8795 差 1.5mm 永远捏空（gap 5.3/4.0 两档均 fj 精确达 cmd）。
+# 导轨顶 0.8800 → 颈环带 [0.8800,0.8858] 与垫面上沿重叠 4.8mm；导轨宽 5mm
+# 落在两指下段内侧倒角（±3-4mm）之间的空档，合爪时互不相碰。
+# 该臂姿下 YAWCAL 实测 q5 滚 0.95rad 只动 u 约 2°（u 卡 24.3°，腕滚轴近
+# 平行于钳轴，扭不动），故把件轴转 −65.7° 使管轴 ⊥ u=(cos24.3°,sin24.3°)
+# —— 真正的赤道径向捏 Ø5.8 颈环（无锥度楔逃）。local −Z（锥尖方向）→
+# 世界 (0.411,−0.911)；环带中线距原点 (+6.4mm 沿件轴) → plan grasp_xy_off
+# (0.0026,−0.0058) 对准。carry 后释放到台面，落点 z 判据 0.8761±0.02 相容。
+over "World"
+{
+    over "TaskArea"
+    {
+        over "Objects"
+        {
+            over "Tips"
+            {
+                over "RackPool"
+                {
+                    over "Tip_B04"
+                    {
+                        matrix4d xformOp:transform = ( (0, 0, 1, 0), (0.911403, 0.411514, 0, 0), (-0.411514, 0.911403, 0, 0), (-1.6, -1.5, 0.8835, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform"]
+                    }
+                    def Cube "CollarRest" (
+                        prepend apiSchemas = ["PhysicsCollisionAPI"]
+                    )
+                    {
+                        double size = 1
+                        bool physics:collisionEnabled = 1
+                        float physics:staticFriction = 1.0
+                        float physics:dynamicFriction = 1.0
+                        color3f[] primvars:displayColor = [(0.85, 0.85, 0.82)]
+                        matrix4d xformOp:transform = ( (0.004557, 0.002058, 0, 0), (-0.019753, 0.043747, 0, 0), (0, 0, 0.0083, 0), (-1.59737, -1.50583, 0.87585, 1) )
+                        uniform token[] xformOpOrder = ["xformOp:transform"]
+                    }
+                }
+            }
+        }
+    }
+}

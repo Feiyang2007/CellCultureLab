@@ -1,0 +1,2076 @@
+#usda 1.0
+
+over "World"
+{
+    over "TaskArea"
+    {
+        over "Objects"
+        {
+            over "Tubes"
+            {
+                over "RackPoolLarge"
+                {
+                    over "Tube_A01"
+                    {
+                        over "TubeWithCap"
+                        {
+                            over "Tube"
+                            {
+                                over "Tube"
+                                {
+                                    custom float3 physics:centerOfMass = (0, 0, 0.0574)
+                                    custom float physics:mass = 0.0125
+                                    custom bool physics:rigidBodyEnabled = 1
+
+                                    over "visual_101"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_102"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_103"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_104"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_105"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_106"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_107"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_108"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_109"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_110"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_111"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_112"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_113"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_114"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_115"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_116"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_117"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_118"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_119"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_120"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_121"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_122"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_123"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_124"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_125"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_126"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_127"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_128"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_129"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_130"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_131"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_132"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_133"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_134"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "ThreadCollision_Male"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "ClosedStop_TubeLip"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "BodyCollision_Main"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "BodyCollision_Tip"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+                                }
+                            }
+                        }
+                    }
+
+                    over "Tube_A02"
+                    {
+                        over "TubeWithCap"
+                        {
+                            over "Tube"
+                            {
+                                over "Tube"
+                                {
+                                    custom float3 physics:centerOfMass = (0, 0, 0.0574)
+                                    custom float physics:mass = 0.0125
+                                    custom bool physics:rigidBodyEnabled = 1
+
+                                    over "visual_101"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_102"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_103"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_104"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_105"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_106"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_107"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_108"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_109"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_110"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_111"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_112"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_113"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_114"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_115"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_116"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_117"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_118"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_119"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_120"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_121"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_122"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_123"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_124"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_125"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_126"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_127"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_128"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_129"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_130"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_131"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_132"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_133"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_134"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "ThreadCollision_Male"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "ClosedStop_TubeLip"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "BodyCollision_Main"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "BodyCollision_Tip"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+                                }
+                            }
+                        }
+                    }
+
+                    over "Tube_A03"
+                    {
+                        over "TubeWithCap"
+                        {
+                            over "Tube"
+                            {
+                                over "Tube"
+                                {
+                                    custom float3 physics:centerOfMass = (0, 0, 0.0574)
+                                    custom float physics:mass = 0.0125
+                                    custom bool physics:rigidBodyEnabled = 1
+
+                                    over "visual_101"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_102"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_103"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_104"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_105"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_106"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_107"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_108"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_109"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_110"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_111"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_112"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_113"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_114"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_115"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_116"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_117"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_118"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_119"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_120"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_121"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_122"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_123"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_124"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_125"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_126"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_127"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_128"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_129"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_130"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_131"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_132"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_133"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_134"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "ThreadCollision_Male"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "ClosedStop_TubeLip"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "BodyCollision_Main"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "BodyCollision_Tip"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+                                }
+                            }
+                        }
+                    }
+
+                    over "Tube_A04"
+                    {
+                        over "TubeWithCap"
+                        {
+                            over "Tube"
+                            {
+                                over "Tube"
+                                {
+                                    custom float3 physics:centerOfMass = (0, 0, 0.0574)
+                                    custom float physics:mass = 0.0125
+                                    custom bool physics:rigidBodyEnabled = 1
+
+                                    over "visual_101"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_102"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_103"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_104"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_105"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_106"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_107"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_108"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_109"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_110"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_111"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_112"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_113"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_114"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_115"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_116"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_117"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_118"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_119"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_120"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_121"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_122"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_123"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_124"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_125"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_126"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_127"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_128"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_129"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_130"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_131"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_132"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_133"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_134"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "ThreadCollision_Male"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "ClosedStop_TubeLip"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "BodyCollision_Main"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "BodyCollision_Tip"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+                                }
+                            }
+                        }
+                    }
+
+                    over "Tube_A05"
+                    {
+                        over "TubeWithCap"
+                        {
+                            over "Tube"
+                            {
+                                over "Tube"
+                                {
+                                    custom float3 physics:centerOfMass = (0, 0, 0.0574)
+                                    custom float physics:mass = 0.0125
+                                    custom bool physics:rigidBodyEnabled = 1
+
+                                    over "visual_101"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_102"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_103"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_104"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_105"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_106"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_107"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_108"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_109"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_110"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_111"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_112"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_113"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_114"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_115"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_116"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_117"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_118"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_119"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_120"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_121"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_122"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_123"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_124"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_125"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_126"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_127"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_128"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_129"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_130"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_131"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_132"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_133"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_134"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "ThreadCollision_Male"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "ClosedStop_TubeLip"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "BodyCollision_Main"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "BodyCollision_Tip"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+                                }
+                            }
+                        }
+                    }
+
+                    over "Tube_B01"
+                    {
+                        over "TubeWithCap"
+                        {
+                            over "Tube"
+                            {
+                                over "Tube"
+                                {
+                                    custom float3 physics:centerOfMass = (0, 0, 0.0574)
+                                    custom float physics:mass = 0.0125
+                                    custom bool physics:rigidBodyEnabled = 1
+
+                                    over "visual_101"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_102"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_103"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_104"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_105"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_106"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_107"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_108"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_109"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_110"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_111"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_112"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_113"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_114"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_115"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_116"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_117"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_118"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_119"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_120"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_121"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_122"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_123"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_124"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_125"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_126"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_127"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_128"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_129"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_130"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_131"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_132"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_133"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_134"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "ThreadCollision_Male"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "ClosedStop_TubeLip"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "BodyCollision_Main"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "BodyCollision_Tip"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+                                }
+                            }
+                        }
+                    }
+
+                    over "Tube_B02"
+                    {
+                        over "TubeWithCap"
+                        {
+                            over "Tube"
+                            {
+                                over "Tube"
+                                {
+                                    custom float3 physics:centerOfMass = (0, 0, 0.0574)
+                                    custom float physics:mass = 0.0125
+                                    custom bool physics:rigidBodyEnabled = 1
+
+                                    over "visual_101"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_102"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_103"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_104"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_105"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_106"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_107"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_108"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_109"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_110"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_111"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_112"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_113"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_114"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_115"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_116"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_117"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_118"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_119"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_120"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_121"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_122"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_123"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_124"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_125"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_126"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_127"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_128"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_129"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_130"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_131"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_132"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_133"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_134"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "ThreadCollision_Male"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "ClosedStop_TubeLip"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "BodyCollision_Main"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "BodyCollision_Tip"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+                                }
+                            }
+                        }
+                    }
+
+                    over "Tube_B03"
+                    {
+                        over "TubeWithCap"
+                        {
+                            over "Tube"
+                            {
+                                over "Tube"
+                                {
+                                    custom float3 physics:centerOfMass = (0, 0, 0.0574)
+                                    custom float physics:mass = 0.0125
+                                    custom bool physics:rigidBodyEnabled = 1
+
+                                    over "visual_101"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_102"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_103"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_104"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_105"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_106"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_107"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_108"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_109"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_110"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_111"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_112"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_113"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_114"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_115"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_116"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_117"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_118"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_119"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_120"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_121"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_122"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_123"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_124"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_125"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_126"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_127"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_128"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_129"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_130"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_131"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_132"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_133"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_134"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "ThreadCollision_Male"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "ClosedStop_TubeLip"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "BodyCollision_Main"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "BodyCollision_Tip"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+                                }
+                            }
+                        }
+                    }
+
+                    over "Tube_B04"
+                    {
+                        over "TubeWithCap"
+                        {
+                            over "Tube"
+                            {
+                                over "Tube"
+                                {
+                                    custom float3 physics:centerOfMass = (0, 0, 0.0574)
+                                    custom float physics:mass = 0.0125
+                                    custom bool physics:rigidBodyEnabled = 1
+
+                                    over "visual_101"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_102"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_103"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_104"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_105"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_106"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_107"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_108"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_109"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_110"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_111"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_112"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_113"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_114"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_115"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_116"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_117"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_118"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_119"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_120"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_121"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_122"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_123"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_124"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_125"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_126"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_127"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_128"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_129"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_130"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_131"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_132"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_133"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_134"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "ThreadCollision_Male"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "ClosedStop_TubeLip"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "BodyCollision_Main"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "BodyCollision_Tip"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+                                }
+                            }
+                        }
+                    }
+
+                    over "Tube_B05"
+                    {
+                        over "TubeWithCap"
+                        {
+                            over "Tube"
+                            {
+                                over "Tube"
+                                {
+                                    custom float3 physics:centerOfMass = (0, 0, 0.0574)
+                                    custom float physics:mass = 0.0125
+                                    custom bool physics:rigidBodyEnabled = 1
+
+                                    over "visual_101"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_102"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_103"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_104"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_105"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_106"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_107"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_108"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_109"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_110"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_111"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_112"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_113"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_114"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_115"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_116"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_117"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_118"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_119"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_120"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_121"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_122"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_123"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_124"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_125"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_126"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_127"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_128"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_129"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_130"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_131"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_132"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_133"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "collision_134"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "ThreadCollision_Male"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "ClosedStop_TubeLip"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "BodyCollision_Main"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+
+                                    over "BodyCollision_Tip"
+                                    {
+                                        custom bool physics:collisionEnabled = 1
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
